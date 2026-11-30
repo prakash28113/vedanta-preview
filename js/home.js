@@ -82,7 +82,7 @@ $("#famTiles").innerHTML = FAMS.map(f => `<a class="ft" href="parts.html#${f.h}"
 /* ---------- manufacturing ---------- */
 const CAPS = [
  {t: "CNC machining", p: "Turning, milling and precision components to drawing.", img: U("1717386255773-1e3037c81788")},
- {t: "Water-jet & laser cutting", p: "Clean profile cutting in steel, stainless and more.", img: U("1735494033576-9c882e80504c")},
+ {t: "Water-jet & laser cutting", p: "Clean profile cutting in steel, stainless and more.", img: U("1764114235891-66ff86abaf87")},
  {t: "Welding & fabrication", p: "Mechanical fabrication from brackets to full assemblies.", img: U("1504328345606-18bbc8c9d7d1")},
  {t: "Heavy structural & erection", p: "Structures, roofing sheds and on-site erection.", img: U("1563391017873-6e6beab67fed")},
  {t: "Gears & special fasteners", p: "Gear cutting and special bolts and nuts made to order.", img: U("1643933874388-fbb0efe17ca8")},
