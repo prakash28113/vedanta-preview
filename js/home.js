@@ -4,21 +4,23 @@ const {$, $$, esc, RM, GROUPS, watch} = window.VD;
 const U = (id, w = 900) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=72`;
 
 /* ---------- hero slider ---------- */
-const slides = $$(".slide"), dots = $("#dots");
-dots.innerHTML = slides.map((_, i) => `<button aria-label="Slide ${i + 1}"${i ? "" : ' aria-current="true"'}></button>`).join("");
+const hero = $(".hero"), slides = $$(".slide"), thumbs = $("#thumbs");
+thumbs.innerHTML = slides.map((s, i) => `<button class="th" role="tab" aria-selected="${!i}" aria-label="${esc(s.dataset.label)}"><img src="${s.dataset.thumb}" alt="" loading="lazy"><span>${esc(s.dataset.label)}</span><i></i></button>`).join("");
+const ths = $$(".th");
 let cur = 0, timer;
 function go(i) {
  cur = (i + slides.length) % slides.length;
- slides.forEach((s, k) => { s.classList.toggle("on", k === cur); s.setAttribute("aria-hidden", k !== cur); const im = s.querySelector("img"); if (k === cur) im.loading = "eager"; });
- $$("button", dots).forEach((d, k) => d.setAttribute("aria-current", k === cur));
- $("#counter").textContent = `0${cur + 1} / 0${slides.length}`;
+ slides.forEach((s, k) => { s.classList.toggle("on", k === cur); s.setAttribute("aria-hidden", k !== cur); if (k === cur || k === (cur + 1) % slides.length) s.querySelector("img").loading = "eager"; });
+ ths.forEach((t, k) => { t.setAttribute("aria-selected", k === cur); const bar = t.querySelector("i"); bar.style.animation = "none"; void bar.offsetWidth; bar.style.animation = ""; });
 }
-const auto = () => { clearInterval(timer); if (!RM) timer = setInterval(() => go(cur + 1), 6500); };
+const auto = () => { clearInterval(timer); if (!RM) timer = setInterval(() => go(cur + 1), 7000); };
 $("#next").onclick = () => { go(cur + 1); auto(); }; $("#prev").onclick = () => { go(cur - 1); auto(); };
-dots.addEventListener("click", e => { const b = e.target.closest("button"); if (b) { go($$("button", dots).indexOf(b)); auto(); } });
-const hero = $(".hero"); hero.addEventListener("mouseenter", () => clearInterval(timer)); hero.addEventListener("mouseleave", auto);
+ths.forEach((t, k) => t.addEventListener("click", () => { go(k); auto(); }));
+hero.addEventListener("mouseenter", () => { clearInterval(timer); hero.classList.add("paused"); });
+hero.addEventListener("mouseleave", () => { hero.classList.remove("paused"); go(cur); auto(); });
 let sx = null; hero.addEventListener("touchstart", e => sx = e.touches[0].clientX, {passive: true});
 hero.addEventListener("touchend", e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) { go(cur + (dx < 0 ? 1 : -1)); auto(); } sx = null; });
+document.addEventListener("keydown", e => { if (e.target.closest("input,textarea")) return; const r = hero.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; if (e.key === "ArrowRight") { go(cur + 1); auto(); } if (e.key === "ArrowLeft") { go(cur - 1); auto(); } });
 go(0); auto();
 
 /* ---------- lifts & cranes showcase ---------- */
