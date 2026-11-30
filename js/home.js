@@ -21,19 +21,37 @@ let sx = null; hero.addEventListener("touchstart", e => sx = e.touches[0].client
 hero.addEventListener("touchend", e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) { go(cur + (dx < 0 ? 1 : -1)); auto(); } sx = null; });
 go(0); auto();
 
-/* ---------- lifts & cranes carousel ---------- */
+/* ---------- lifts & cranes showcase ---------- */
 const LIFTS = [
- {t: "Passenger elevators", p: "Smooth, safe passenger lifts for offices, apartments and hospitals.", img: U("1719463814218-52e17f720e8a"), l: "Passenger"},
- {t: "Residential lifts", p: "Compact home lifts sized to the shaft you have.", img: U("1746702475459-89ff401cafd8"), l: "Home"},
- {t: "Goods lifts", p: "Heavy-duty material lifts for factories, warehouses and godowns.", img: U("1554283329-071a1ca2caef"), l: "Industrial"},
- {t: "Hydraulic lifts", p: "Hydraulic goods and passenger lifts with our own cylinders and power packs.", img: U("1585293878107-569e3ebdab53"), l: "Hydraulic"},
- {t: "Mechanical lifts", p: "Mechanical goods-lifting machines where hydraulics aren't practical.", img: U("1785005670379-88abacb8a6cf"), l: "Mechanical"},
- {t: "Gantry & jib cranes", p: "Gantry, pillar and wall-mounted jib cranes for yards and workstations.", img: U("1759390304892-dfb3cae59a1f"), l: "Cranes"},
- {t: "Overhead cranes", p: "Overhead travelling cranes for workshops and production bays.", img: U("1722842895153-ba7bf9d53dfb"), l: "Cranes"},
- {t: "Hoists & winches", p: "Motorised goods hoists and winch assemblies for plant and site use.", img: "img/work/winch-assembly.jpg", l: "Our work"}
+ {t: "Passenger elevators", s: "Offices, apartments, hospitals", p: "Smooth, safe passenger lifts with custom cabin finishes, automatic doors and dependable controls.", f: ["Custom cabin finishes", "Automatic doors", "Installation & AMC"], img: "1566096650255-98ba2641071e"},
+ {t: "Residential lifts", s: "Villas and small buildings", p: "Compact home lifts sized to the shaft you have, with a quiet ride and an elegant cabin.", f: ["Compact shaft", "Glass or steel cabin", "Quiet ride"], img: "1719266076518-a382624987fb"},
+ {t: "Goods lifts", s: "Factories, warehouses, godowns", p: "Heavy-duty material lifts built for daily loading, with strong platforms and safe gates.", f: ["Heavy-duty platform", "Collapsible or auto gates", "Built to your load"], img: "1698622543340-78e25a611a07"},
+ {t: "Hydraulic lifts", s: "Goods and passenger", p: "Hydraulic lifts driven by cylinders and power packs that we design and manufacture in-house.", f: ["In-house cylinders", "Own power packs", "No machine room"], img: "1596711684682-2f3ea5d2d739"},
+ {t: "Mechanical lifts", s: "Goods lifting machines", p: "Mechanical goods-lifting machines for sites where hydraulics aren't practical.", f: ["Rope or chain drive", "Simple maintenance", "Custom capacity"], img: "1684466198117-f589d2a4edde"},
+ {t: "Gantry & overhead cranes", s: "Workshops and yards", p: "Gantry and overhead cranes fabricated in our works and erected on your site.", f: ["Fabricated in-house", "Workshop & yard use", "On-site erection"], img: "1787374412732-f863ecb18c7c"},
+ {t: "Jib cranes", s: "Workstations and bays", p: "Pillar and wall-mounted jib cranes for fast lifting right where the work happens.", f: ["Pillar or wall-mounted", "Slewing arm", "Workstation lifting"], img: "1606836277487-3fc59b51683d"},
+ {t: "Hoists & winches", s: "Plant and site use", p: "Chain hoists, motorised goods hoists and winch assemblies built for tough daily use.", f: ["Chain & wire-rope", "Motorised winches", "Plant & site use"], img: "1652837135986-d737901cc7d7"}
 ];
-$("#liftTrack").innerHTML = LIFTS.map(l => `<article class="pcard"><div class="im"><img src="${l.img}" alt="${esc(l.t)}" loading="lazy"><span class="lbl">${esc(l.l)}</span></div><div class="tx"><h3>${esc(l.t)}</h3><a class="go" href="#enquiry" aria-label="Enquire about ${esc(l.t)}">→</a></div><p>${esc(l.p)}</p></article>`).join("");
-$$(".cbtn").forEach(b => b.onclick = () => { const t = $("#liftTrack"); t.scrollBy({left: +b.dataset.dir * (t.firstElementChild.offsetWidth + 22), behavior: RM ? "auto" : "smooth"}); });
+$("#stage").innerHTML = `<div class="prog" id="prog"></div>` + LIFTS.map((l, i) => `<div class="st${i ? "" : " on"}" role="tabpanel" id="lp${i}" aria-hidden="${!!i}"><img src="${U(l.img, 1600)}" alt="${esc(l.t)}"${i ? ' loading="lazy"' : ""}><div class="info"><span class="num">0${i + 1} / 0${LIFTS.length} · ${esc(l.s)}</span><h3>${esc(l.t)}</h3><p>${esc(l.p)}</p><div class="feats">${l.f.map(x => `<span>${esc(x)}</span>`).join("")}</div><div class="acts"><a class="btn gold" href="#enquiry" data-lift="${esc(l.t)}">Enquire about ${esc(l.t.toLowerCase())}</a><a class="btn glass" href="tel:+917702001596">Call an engineer</a></div></div></div>`).join("");
+$("#liftTabs").innerHTML = LIFTS.map((l, i) => `<button class="tab" role="tab" aria-selected="${!i}" aria-controls="lp${i}"><span class="n">0${i + 1}</span><img src="${U(l.img, 200)}" alt="" loading="lazy"><span><b>${esc(l.t)}</b><small>${esc(l.s)}</small></span><i aria-hidden="true">→</i></button>`).join("");
+let li = 0, lt;
+const tabs = $$(".tab"), sts = $$(".st"), prog = $("#prog");
+function showLift(i, user) {
+ li = (i + LIFTS.length) % LIFTS.length;
+ sts.forEach((s, k) => { s.classList.toggle("on", k === li); s.setAttribute("aria-hidden", k !== li); });
+ tabs.forEach((t, k) => t.setAttribute("aria-selected", k === li));
+ if (user && innerWidth < 1000) tabs[li].scrollIntoView({block: "nearest", inline: "center", behavior: RM ? "auto" : "smooth"});
+ prog.classList.remove("run"); void prog.offsetWidth; if (!RM && !paused) prog.classList.add("run");
+}
+let paused = false, inView = false;
+const tick = () => { clearInterval(lt); if (!RM && !paused && inView) lt = setInterval(() => showLift(li + 1), 7000); };
+tabs.forEach((t, k) => t.addEventListener("click", () => { showLift(k, true); tick(); }));
+const showEl = $("#lifts .show-grid");
+showEl.addEventListener("mouseenter", () => { paused = true; clearInterval(lt); prog.classList.remove("run"); });
+showEl.addEventListener("mouseleave", () => { paused = false; showLift(li); tick(); });
+new IntersectionObserver(es => { inView = es[0].isIntersecting; if (inView) { showLift(li); tick(); } else clearInterval(lt); }, {threshold: .35}).observe(showEl);
+$("#liftTabs").addEventListener("keydown", e => { if (e.key === "ArrowDown" || e.key === "ArrowRight") { e.preventDefault(); showLift(li + 1, true); tabs[li].focus(); } if (e.key === "ArrowUp" || e.key === "ArrowLeft") { e.preventDefault(); showLift(li - 1, true); tabs[li].focus(); } });
+$("#stage").addEventListener("click", e => { const a = e.target.closest("[data-lift]"); if (!a) return; const m = $("#enqForm textarea"); if (m && !m.value) m.value = `Enquiry about ${a.dataset.lift}: `; const r = $(`#topics input[value="${/crane|hoist/i.test(a.dataset.lift) ? "Crane" : "New lift"}"]`); if (r) r.checked = true; });
 
 /* ---------- services gallery ---------- */
 const SVC = [
