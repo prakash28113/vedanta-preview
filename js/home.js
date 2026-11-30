@@ -25,12 +25,12 @@ go(0); auto();
 
 /* ---------- lifts & cranes showcase ---------- */
 const LIFTS = [
- {t: "Passenger elevators", s: "Offices, apartments, hospitals", p: "Smooth, safe passenger lifts with custom cabin finishes, automatic doors and dependable controls.", f: ["Custom cabin finishes", "Automatic doors", "Installation & AMC"], img: "1566096650255-98ba2641071e"},
+ {t: "Passenger elevators", s: "Offices, apartments, hospitals", p: "Smooth, safe passenger lifts with custom cabin finishes, automatic doors and dependable controls.", f: ["Custom cabin finishes", "Automatic doors", "Installation & AMC"], img: "1645500863298-859a4df01554"},
  {t: "Residential lifts", s: "Villas and small buildings", p: "Compact home lifts sized to the shaft you have, with a quiet ride and an elegant cabin.", f: ["Compact shaft", "Glass or steel cabin", "Quiet ride"], img: "1719266076518-a382624987fb"},
  {t: "Goods lifts", s: "Factories, warehouses, godowns", p: "Heavy-duty material lifts built for daily loading, with strong platforms and safe gates.", f: ["Heavy-duty platform", "Collapsible or auto gates", "Built to your load"], img: "1698622543340-78e25a611a07"},
  {t: "Hydraulic lifts", s: "Goods and passenger", p: "Hydraulic lifts driven by cylinders and power packs that we design and manufacture in-house.", f: ["In-house cylinders", "Own power packs", "No machine room"], img: "1596711684682-2f3ea5d2d739"},
  {t: "Mechanical lifts", s: "Goods lifting machines", p: "Mechanical goods-lifting machines for sites where hydraulics aren't practical.", f: ["Rope or chain drive", "Simple maintenance", "Custom capacity"], img: "1684466198117-f589d2a4edde"},
- {t: "Gantry & overhead cranes", s: "Workshops and yards", p: "Gantry and overhead cranes fabricated in our works and erected on your site.", f: ["Fabricated in-house", "Workshop & yard use", "On-site erection"], img: "1787374412732-f863ecb18c7c"},
+ {t: "Gantry & overhead cranes", s: "Workshops and yards", p: "Gantry and overhead cranes fabricated in our works and erected on your site.", f: ["Fabricated in-house", "Workshop & yard use", "On-site erection"], img: "1722842895153-ba7bf9d53dfb"},
  {t: "Jib cranes", s: "Workstations and bays", p: "Pillar and wall-mounted jib cranes for fast lifting right where the work happens.", f: ["Pillar or wall-mounted", "Slewing arm", "Workstation lifting"], img: "1606836277487-3fc59b51683d"},
  {t: "Hoists & winches", s: "Plant and site use", p: "Chain hoists, motorised goods hoists and winch assemblies built for tough daily use.", f: ["Chain & wire-rope", "Motorised winches", "Plant & site use"], img: "1652837135986-d737901cc7d7"}
 ];
@@ -82,7 +82,7 @@ $("#famTiles").innerHTML = FAMS.map(f => `<a class="ft" href="parts.html#${f.h}"
 /* ---------- manufacturing ---------- */
 const CAPS = [
  {t: "CNC machining", p: "Turning, milling and precision components to drawing.", img: U("1717386255773-1e3037c81788")},
- {t: "Water-jet & laser cutting", p: "Clean profile cutting in steel, stainless and more.", img: U("1764114235891-66ff86abaf87")},
+ {t: "Water-jet & laser cutting", p: "Clean profile cutting in steel, stainless and more.", img: U("1735494033576-9c882e80504c")},
  {t: "Welding & fabrication", p: "Mechanical fabrication from brackets to full assemblies.", img: U("1504328345606-18bbc8c9d7d1")},
  {t: "Heavy structural & erection", p: "Structures, roofing sheds and on-site erection.", img: U("1563391017873-6e6beab67fed")},
  {t: "Gears & special fasteners", p: "Gear cutting and special bolts and nuts made to order.", img: U("1643933874388-fbb0efe17ca8")},
