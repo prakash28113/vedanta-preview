@@ -424,6 +424,154 @@ def induction_motor(M):
     box("feet", (0.070, 0.070, 0.006), M["dark_paint"], loc=(0, 0.010, 0.003), bevel=0.001)
 MODELS["induction-motor"] = (induction_motor, C((0, -0.005, 0.038), 0.34, 22, -40))
 
+
+# ---------- round 2: distinct shapes ----------
+def wheel(M, R, W, tyre, z=None, groove=False, flat=False, bore=True, rot=(D(90), 0, 0), loc=(0, 0, None)):
+    z = R if loc[2] is None else loc[2]
+    if groove:
+        prof = [(R * 0.55, -W), (R, -W), (R, -W * 0.7), (R - W * 0.6, -W * 0.1), (R - W * 0.6, W * 0.1), (R, W * 0.7), (R, W), (R * 0.55, W)]
+    elif flat:
+        prof = [(R * 0.55, -W), (R - 0.002, -W), (R, -W + 0.002), (R, W - 0.002), (R - 0.002, W), (R * 0.55, W)]
+    else:
+        prof = [(R * 0.55, -W), (R * 0.8, -W), (R - 0.0015, -W * 0.92), (R, -W * 0.55), (R, W * 0.55), (R - 0.0015, W * 0.92), (R * 0.8, W), (R * 0.55, W)]
+    lathe("tyre", prof, M[tyre], loc=(loc[0], loc[1], z), rot=rot)
+    ri = R * 0.55
+    lathe("hub", [(ri, -W * 0.98), (ri, W * 0.98), (ri * 0.8, W * 0.98), (ri * 0.8, -W * 0.98)], M["steel"], loc=(loc[0], loc[1], z), rot=rot)
+    lathe("seal", [(ri * 0.8, W * 0.9), (ri * 0.45, W * 0.9), (ri * 0.45, -W * 0.9), (ri * 0.8, -W * 0.9)], M["black_plastic"], loc=(loc[0], loc[1], z), rot=rot)
+    if bore:
+        lathe("inner", [(ri * 0.45, W), (ri * 0.28, W), (ri * 0.28, -W), (ri * 0.45, -W)], M["steel"], loc=(loc[0], loc[1], z), rot=rot)
+
+def ecc_roller(M):
+    box("bracket", (0.070, 0.004, 0.060), M["zinc"], loc=(0, 0.014, 0.030), bevel=0.001)
+    for x in (-0.026, 0.026): box(f"sl{x}", (0.006, 0.0045, 0.018), M["shadow"], loc=(x, 0.014, 0.040), bevel=0.002)
+    wheel(M, 0.020, 0.008, "pu", loc=(0.006, 0.0, 0.026))
+    lathe("eccbush", [(0, 0), (0.008, 0), (0.008, 0.006), (0, 0.006)], M["brass"], loc=(0.006, -0.008, 0.026), rot=(D(90), 0, 0))
+    hexprism("nut", 0.013, 0.006, M["chrome"], loc=(0.006, -0.016, 0.026), rot=(D(90), 0, 0))
+
+def plain_bearing(M):
+    rot = (D(80), 0, D(-20)); z = 0.03
+    lathe("outer", [(0.024, -0.008), (0.030, -0.008), (0.030, 0.008), (0.024, 0.008)], M["steel"], loc=(0, 0, z), rot=rot)
+    lathe("shield", [(0.012, 0.0075), (0.024, 0.0075), (0.024, -0.0075), (0.012, -0.0075)], M["blackzinc"], loc=(0, 0, z), rot=rot)
+    lathe("inner", [(0.008, -0.008), (0.012, -0.008), (0.012, 0.008), (0.008, 0.008)], M["steel"], loc=(0, 0, z), rot=rot)
+
+def roller_6301(M):
+    wheel(M, 0.022, 0.009, "cream", rot=(D(70), 0, D(-15)), loc=(0, 0, 0.024))
+
+def step_roller(M):
+    wheel(M, 0.035, 0.0125, "red", loc=(0, 0, 0.035))
+    cyl("axle", 0.006, 0.070, M["chrome"], loc=(0, -0.020, 0.035), rot=(D(90), 0, 0))
+    lathe("clip", [(0.006, 0), (0.010, 0), (0.010, 0.002), (0.006, 0.002)], M["blackzinc"], loc=(0, -0.052, 0.035), rot=(D(90), 0, 0))
+
+def handrail_roller(M):
+    cyl("shaft", 0.006, 0.160, M["chrome"], loc=(0, 0, 0.032), rot=(0, D(90), D(-20)))
+    for dx in (-0.045, 0, 0.045):
+        wheel(M, 0.030, 0.012, "rubber", flat=True, rot=(0, D(90), D(-20)), loc=(dx * math.cos(D(-20)), dx * math.sin(D(-20)), 0.032))
+
+def osg_rubber_roller(M):
+    wheel(M, 0.035, 0.010, "rubber", groove=True, rot=(D(75), 0, D(-10)), loc=(0, 0, 0.036))
+    cyl("pin", 0.006, 0.040, M["chrome"], loc=(0, -0.010, 0.036), rot=(D(75), 0, D(-10)))
+
+def gate_roller(M):
+    wheel(M, 0.024, 0.008, "darksteel", groove=True, loc=(0, 0, 0.040), rot=(0, 0, 0))
+    thread_rod("bolt", 0.006, 0.050, 0.0012, M["chrome"], loc=(0, 0, 0.012), rot=(0, 0, 0))
+    hexprism("head", 0.016, 0.007, M["chrome"], loc=(0, 0, 0.060))
+    hexprism("nut", 0.016, 0.007, M["chrome"], loc=(0, 0, 0.022))
+
+def door_shoe2(M):
+    # L-shaped steel bracket on top, black nylon gib block sliding in the sill below
+    box("top", (0.080, 0.035, 0.004), M["darksteel"], loc=(0, 0.004, 0.046), bevel=0.0008)
+    box("upright", (0.080, 0.004, 0.030), M["darksteel"], loc=(0, 0.020, 0.062), bevel=0.0008)
+    for x in (-0.025, 0.025):
+        hexprism(f"b{x}", 0.012, 0.005, M["chrome"], loc=(x, 0.004, 0.0505))
+        cyl(f"h{x}", 0.004, 0.005, M["shadow"], loc=(x, 0.023, 0.066), rot=(D(90), 0, 0), bevel=0)
+    box("gib", (0.075, 0.010, 0.040), M["nylon_blue"], loc=(0, 0.0, 0.024), bevel=0.003)
+    box("gib_base", (0.080, 0.012, 0.006), M["nylon_blue"], loc=(0, 0.0, 0.004), bevel=0.002)
+
+def pit_switch(M):
+    box("box", (0.070, 0.050, 0.070), M["yellow"], loc=(0, 0, 0.035), bevel=0.004)
+    lathe("guard", [(0.020, 0), (0.024, 0), (0.024, 0.012), (0.020, 0.012)], M["yellow"], loc=(0, -0.025, 0.040), rot=(D(90), 0, 0))
+    lathe("mush", [(0, 0), (0.019, 0), (0.020, 0.006), (0.014, 0.014), (0, 0.015)], M["red"], loc=(0, -0.030, 0.040), rot=(D(90), 0, 0))
+    box("label", (0.040, 0.002, 0.008), M["black_plastic"], loc=(0, -0.026, 0.008), bevel=0)
+
+def osg_double(M):
+    box("base", (0.160, 0.100, 0.010), M["dark_paint"], loc=(0, 0, 0.005), bevel=0.002)
+    for x in (-0.055, 0.055): box(f"post{x}", (0.012, 0.050, 0.100), M["blue"], loc=(x, 0, 0.055), bevel=0.002)
+    R = 0.075; rot = (0, D(90), 0)
+    prof = [(0.015, -0.030), (R, -0.030), (R - 0.010, -0.018), (R, -0.006), (R, 0.006), (R - 0.010, 0.018), (R, 0.030), (0.015, 0.030)]
+    lathe("sheave", prof, M["steel"], loc=(0, 0, 0.100), rot=rot)
+    cyl("axle", 0.008, 0.130, M["chrome"], loc=(0, 0, 0.100), rot=rot)
+    for z0 in (-0.018, 0.018):
+        lathe(f"rope{z0}", [(R - 0.010, z0 - 0.004), (R - 0.004, z0 - 0.004), (R - 0.004, z0 + 0.004), (R - 0.010, z0 + 0.004)], M["darksteel"], loc=(0, 0, 0.100), rot=rot)
+
+def hanger_clip2(M):
+    pts = [(-0.020, 0, 0.003), (0.015, 0, 0.003), (0.022, 0, 0.010), (0.015, 0, 0.018), (-0.010, 0, 0.018), (-0.016, 0, 0.012)]
+    curve("clip", pts, 0.0018, M["blackzinc"]).rotation_euler = (0, 0, D(-25))
+    curve("clip2", [(p[0] + 0.030, p[1] - 0.025, p[2]) for p in pts], 0.0018, M["blackzinc"]).rotation_euler = (0, 0, D(15))
+
+def co_door2(M):
+    for i, x in enumerate((-0.062, 0.062)):
+        box(f"p{i}", (0.120, 0.010, 0.300), M["brushed_dark"], loc=(x, 0, 0.152), bevel=0.0015)
+    box("gap", (0.004, 0.011, 0.300), M["shadow"], loc=(0, 0, 0.152), bevel=0)
+    box("sill", (0.270, 0.040, 0.006), M["alu"], loc=(0, -0.005, 0.003), bevel=0.001)
+    box("frame", (0.270, 0.020, 0.012), M["blackzinc"], loc=(0, 0.002, 0.308), bevel=0.001)
+
+def blower2(M):
+    pts = [(-0.040, 0), (0.040, 0), (0.040, 0.060), (0.010, 0.080), (-0.040, 0.080)]
+    extrude("housing", pts, 0.220, M["dark_paint"], rot=(0, 0, D(-20)), bevel=0.002)
+    box("outlet", (0.020, 0.200, 0.040), M["shadow"], loc=(0.040 * math.cos(D(-20)) + 0.001, 0.040 * math.sin(D(-20)), 0.030), rot=(0, 0, D(-20)), bevel=0)
+    cyl("motor", 0.030, 0.050, M["black_plastic"], loc=(0.130 * math.sin(D(20)), -0.130 * math.cos(D(20)), 0.040), rot=(D(90), 0, D(-20)))
+
+def limit2(M):
+    box("body", (0.032, 0.032, 0.060), M["blue"], loc=(0, 0, 0.030), bevel=0.002)
+    box("head", (0.032, 0.032, 0.014), M["dark_paint"], loc=(0, 0, 0.067), bevel=0.002)
+    cyl("shaft", 0.005, 0.010, M["chrome"], loc=(0, -0.020, 0.067), rot=(D(90), 0, 0))
+    box("lever", (0.008, 0.004, 0.050), M["darksteel"], loc=(0, -0.027, 0.088), bevel=0.001)
+    cyl("roller", 0.011, 0.009, M["rubber"], loc=(0, -0.027, 0.112), rot=(D(90), 0, 0))
+    cyl("gland", 0.007, 0.012, M["black_plastic"], loc=(0, 0, -0.0))
+
+def gate_lock2(M):
+    box("plate", (0.080, 0.006, 0.160), M["blackzinc"], loc=(0, 0.010, 0.080), bevel=0.001)
+    cyl("rod", 0.007, 0.160, M["darksteel"], loc=(-0.020, -0.004, 0.090))
+    box("lever", (0.070, 0.008, 0.012), M["darksteel"], loc=(0.010, -0.010, 0.140), rot=(0, D(-20), 0), bevel=0.001)
+    cyl("rol", 0.012, 0.010, M["rubber"], loc=(0.042, -0.016, 0.152), rot=(D(90), 0, 0))
+    box("contact", (0.035, 0.025, 0.045), M["red"], loc=(0.020, -0.006, 0.060), bevel=0.003)
+    for zz in (0.020, 0.140): cyl(f"s{zz}", 0.004, 0.004, M["chrome"], loc=(-0.030, 0.006, zz), rot=(D(90), 0, 0))
+
+def key_switch2(M):
+    box("face", (0.050, 0.008, 0.070), M["black_plastic"], loc=(0, 0, 0.035), bevel=0.002)
+    lathe("bezel", [(0, 0), (0.012, 0), (0.012, 0.004), (0.008, 0.006), (0, 0.006)], M["chrome"], loc=(0, -0.004, 0.040), rot=(D(90), 0, 0))
+    box("key", (0.016, 0.003, 0.022), M["brass"], loc=(0, -0.012, 0.040), bevel=0.002)
+
+def d_lock_rod2(M):
+    curve("rod", [(-0.080, 0, 0.004), (0.030, 0, 0.004), (0.050, 0.020, 0.004), (0.060, 0.050, 0.004)], 0.0035, M["darksteel"])
+    cyl("tip", 0.008, 0.026, M["red"], loc=(-0.090, 0, 0.008), rot=(0, D(90), 0))
+
+def anchor2(M):
+    thread_rod("rod", 0.006, 0.100, 0.0012, M["darksteel"], loc=(0, 0, 0.007), rot=(0, D(90), D(-20)))
+    cyl("sleeve", 0.008, 0.050, M["zinc"], loc=(0.020 * math.cos(D(-20)), 0.020 * math.sin(D(-20)), 0.008), rot=(0, D(90), D(-20)))
+    hexprism("nut", 0.017, 0.008, M["darksteel"], loc=(0.090 * math.cos(D(-20)), 0.090 * math.sin(D(-20)), 0.008), rot=(0, D(90), D(-20)))
+
+MODELS.update({
+ "eccentric-roller": (ecc_roller, C((0.003, 0, 0.030), 0.24, 20, -35)),
+ "ms-bearing": (plain_bearing, C((0, 0, 0.030), 0.22, 22, -30)),
+ "6301-roller": (roller_6301, C((0, 0, 0.024), 0.20, 24, -30)),
+ "escalator-step-roller": (step_roller, C((0, -0.015, 0.035), 0.34, 20, -50)),
+ "handrail-roller": (handrail_roller, C((0, 0, 0.032), 0.42, 22, -35)),
+ "osg-rubber-roller": (osg_rubber_roller, C((0, -0.005, 0.036), 0.26, 18, -25)),
+ "roller": (gate_roller, C((0, 0, 0.038), 0.26, 22, -35)),
+ "door-shoe": (door_shoe2, C((0, 0, 0.040), 0.30, 18, -32)),
+ "pit-switch": (pit_switch, C((0, -0.010, 0.040), 0.30, 18, -30)),
+ "osg-double-groove": (osg_double, C((0, 0, 0.085), 0.55, 18, -55)),
+ "hanger-clip": (hanger_clip2, C((0.015, -0.010, 0.010), 0.18, 34, -25)),
+ "co-door": (co_door2, C((0, 0, 0.155), 0.95, 10, -28)),
+ "blower": (blower2, C((0.020, -0.040, 0.040), 0.62, 26, -30)),
+ "limit-switch": (limit2, C((0, -0.01, 0.060), 0.36, 16, -35)),
+ "gate-lock": (gate_lock2, C((0.010, 0, 0.085), 0.50, 14, -32)),
+ "auto-attendant-lock": (key_switch2, C((0, -0.005, 0.038), 0.24, 16, -28)),
+ "d-lock-rod": (d_lock_rod2, C((-0.010, 0.015, 0.004), 0.36, 44, -15)),
+ "anchor-fastener": (anchor2, C((0.040, -0.010, 0.008), 0.30, 30, -25)),
+})
+
 if __name__ == "__main__":
     kind = sys.argv[-2]; out = sys.argv[-1]
     reset(); M = materials()
@@ -431,7 +579,7 @@ if __name__ == "__main__":
                  "grey_plastic": ((0.35, 0.36, 0.38), 0, 0.45), "blackzinc": ((0.06, 0.06, 0.065), 0.8, 0.35), "darksteel": ((0.45, 0.46, 0.48), 1, 0.3),
                  "green": ((0.05, 0.45, 0.12), 0, 0.4), "blue": ((0.06, 0.25, 0.65), 0, 0.4), "pcb": ((0.05, 0.32, 0.12), 0, 0.5),
                  "ferrite": ((0.05, 0.05, 0.055), 0.2, 0.6), "red_lens": ((0.35, 0.02, 0.02), 0, 0.2), "shadow": ((0.02, 0.02, 0.02), 0, 0.9),
-                 "coil_tape": ((0.55, 0.32, 0.12), 0, 0.5), "brushed": ((0.70, 0.71, 0.72), 1, 0.32)}.items():
+                 "coil_tape": ((0.55, 0.32, 0.12), 0, 0.5), "brushed": ((0.70, 0.71, 0.72), 1, 0.32), "brushed_dark": ((0.42, 0.43, 0.45), 1, 0.3), "nylon_blue": ((0.08, 0.22, 0.55), 0, 0.4)}.items():
         M[k] = mat(k, *v)
     build, cam = MODELS[kind]
     build(M); studio(**cam)
