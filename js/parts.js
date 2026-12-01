@@ -12,7 +12,8 @@ $("#chips").addEventListener("click", e => { const c = e.target.closest(".chip2"
 const jump = () => { const t = $("#catalog").getBoundingClientRect().top + scrollY - 200; if (scrollY > t) scrollTo({top: t, behavior: RM ? "auto" : "smooth"}); };
 
 const TYPE = window.PART_TYPE || {};
-const photo = p => IMGS.has(p.id) ? p.id : IMGS.has(TYPE[p.id]) ? TYPE[p.id] : null;
+const PHOTOS = new Set(window.PART_PHOTOS || []);
+const photo = p => PHOTOS.has(p.id) ? "pdf/" + p.id : IMGS.has(p.id) ? p.id : IMGS.has(TYPE[p.id]) ? TYPE[p.id] : null;
 const card = p => `<article class="card"><div class="pic">${photo(p) ? `<img src="img/parts/${photo(p)}.webp" alt="${esc(p.name)}" loading="lazy">` : `<svg viewBox="0 0 120 120" role="img" aria-label="${esc(p.name)}">${window.partArt(p.name, p.variant)}</svg>`}<span class="code">${p.code}</span></div><div class="meta"><b>${esc(p.name)}</b><small>${esc(p.variant)}</small><button class="add" data-id="${p.id}">Add to enquiry</button></div></article>`;
 function render() {
  const terms = $("#q").value.toLowerCase().trim().split(/\s+/).filter(Boolean); let total = 0;

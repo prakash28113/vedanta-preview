@@ -70,14 +70,14 @@ $("#svc").addEventListener("click", e => { const a = e.target.closest(".sv"); if
 /* ---------- spare parts teaser ---------- */
 const count = re => GROUPS.flatMap(g => g.parts).filter(p => re.test(p.name.toLowerCase())).length;
 const FAMS = [
- {h: "rollers", t: "Door rollers", art: "Track Roller", re: /roller/},
- {h: "locks", t: "Locks & couplers", art: "D-Lock", re: /lock|coupler/},
- {h: "shoes", t: "Door & guide shoes", art: "Door Shoe", re: /shoe|liner/},
- {h: "switches", t: "Switches & sensors", art: "Limit Switch", re: /switch|sensor|reed/},
- {h: "cables", t: "Cables & wiring", art: "Travelling Cable", re: /cable|wire|trunking/},
- {h: "osg", t: "OSG & pulleys", art: "OSG Regular", re: /osg|pulley|buffer/}
+ {h: "rollers", t: "Door rollers", art: "Track Roller", ph: "other-door-kone-track-roller", re: /roller/},
+ {h: "locks", t: "Locks & couplers", art: "D-Lock", ph: "fermator-mechanical-lock", re: /lock|coupler/},
+ {h: "shoes", t: "Door & guide shoes", art: "Door Shoe", ph: "guide-shoe-guide-shoe-car-9-10-16-mm", re: /shoe|liner/},
+ {h: "switches", t: "Switches & sensors", art: "Limit Switch", ph: "switchgear-honeywell-limit-switch-no-and-nc", re: /switch|sensor|reed/},
+ {h: "cables", t: "Cables & wiring", art: "Travelling Cable", ph: "cables-pvc-cable-hanger-big", re: /cable|wire|trunking/},
+ {h: "osg", t: "OSG & pulleys", art: "OSG Regular", ph: "osg-diverter-pulley", re: /osg|pulley|buffer/}
 ];
-$("#famTiles").innerHTML = FAMS.map(f => `<a class="ft" href="parts.html#${f.h}"><span class="ic"><svg viewBox="0 0 120 120" aria-hidden="true">${window.partArt(f.art, "")}</svg></span><b>${f.t}</b><span>${count(f.re)} parts</span></a>`).join("");
+$("#famTiles").innerHTML = FAMS.map(f => `<a class="ft" href="parts.html#${f.h}"><span class="ic"><img src="img/parts/pdf/${f.ph}.webp" alt="" loading="lazy" style="width:82%;height:88%;object-fit:contain;mix-blend-mode:multiply"></span><b>${f.t}</b><span>${count(f.re)} parts</span></a>`).join("");
 
 /* ---------- manufacturing ---------- */
 const CAPS = [

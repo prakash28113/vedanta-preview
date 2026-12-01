@@ -1,0 +1,7702 @@
+[
+{
+"page": 2,
+"n": 0,
+"box": [
+101,
+278,
+243,
+190
+],
+"cap": "Track Roller",
+"best": [
+[
+1.0,
+"fermator-track-roller"
+],
+[
+0.7142857142857143,
+"fermator-gate-lock-roller"
+],
+[
+0.625,
+"fermator-car-eccentric-roller"
+]
+]
+},
+{
+"page": 2,
+"n": 1,
+"box": [
+481,
+278,
+243,
+190
+],
+"cap": "Car Eccentric Roller",
+"best": [
+[
+1.0,
+"fermator-car-eccentric-roller"
+],
+[
+0.8181818181818182,
+"fermator-landing-eccentric-roller"
+],
+[
+0.6857142857142857,
+"fermator-car-rope-roller"
+]
+]
+},
+{
+"page": 2,
+"n": 2,
+"box": [
+885,
+278,
+242,
+190
+],
+"cap": "Car Rope Roller",
+"best": [
+[
+1.0,
+"fermator-car-rope-roller"
+],
+[
+0.7647058823529411,
+"fermator-landing-rope-roller"
+],
+[
+0.6857142857142857,
+"fermator-car-eccentric-roller"
+]
+]
+},
+{
+"page": 2,
+"n": 3,
+"box": [
+1264,
+278,
+243,
+190
+],
+"cap": "Landing Rope Roller",
+"best": [
+[
+1.0,
+"fermator-landing-rope-roller"
+],
+[
+0.7647058823529411,
+"fermator-car-rope-roller"
+],
+[
+0.7441860465116279,
+"fermator-landing-eccentric-roller"
+]
+]
+},
+{
+"page": 2,
+"n": 4,
+"box": [
+100,
+591,
+243,
+190
+],
+"cap": "Landing Eccentric Roller",
+"best": [
+[
+1.0,
+"fermator-landing-eccentric-roller"
+],
+[
+0.8181818181818182,
+"fermator-car-eccentric-roller"
+],
+[
+0.7441860465116279,
+"fermator-landing-rope-roller"
+]
+]
+},
+{
+"page": 2,
+"n": 5,
+"box": [
+497,
+591,
+242,
+190
+],
+"cap": "Belt Lock 2 Screw",
+"best": [
+[
+1.0,
+"fermator-belt-lock-2-screw"
+],
+[
+0.9411764705882353,
+"fermator-belt-lock-4-screw"
+],
+[
+0.6875,
+"fermator-belt-lock-eagle"
+]
+]
+},
+{
+"page": 2,
+"n": 6,
+"box": [
+887,
+591,
+242,
+190
+],
+"cap": "Belt Lock 4 Screw",
+"best": [
+[
+1.0,
+"fermator-belt-lock-4-screw"
+],
+[
+0.9411764705882353,
+"fermator-belt-lock-2-screw"
+],
+[
+0.6875,
+"fermator-belt-lock-eagle"
+]
+]
+},
+{
+"page": 2,
+"n": 7,
+"box": [
+1276,
+591,
+243,
+190
+],
+"cap": "Belt Lock Eagle",
+"best": [
+[
+1.0,
+"fermator-belt-lock-eagle"
+],
+[
+0.7857142857142857,
+"fermator-belt-m5-eagle"
+],
+[
+0.6875,
+"fermator-belt-lock-4-screw"
+]
+]
+},
+{
+"page": 2,
+"n": 8,
+"box": [
+101,
+912,
+243,
+191
+],
+"cap": "Magnetic Motor Pulley",
+"best": [
+[
+1.0,
+"fermator-magnetic-motor-pulley"
+],
+[
+0.7,
+"fermator-pm-motor-pulley-htd"
+],
+[
+0.6666666666666666,
+"fermator-pm-motor-pulley-eagle"
+]
+]
+},
+{
+"page": 2,
+"n": 9,
+"box": [
+395,
+912,
+242,
+191
+],
+"cap": "PM Motor Pulley HTD",
+"best": [
+[
+1.0,
+"fermator-pm-motor-pulley-htd"
+],
+[
+0.8,
+"fermator-pm-motor-pulley-eagle"
+],
+[
+0.7111111111111111,
+"fermator-arkel-motor-pulley-d-shaft"
+]
+]
+},
+{
+"page": 2,
+"n": 10,
+"box": [
+689,
+912,
+242,
+191
+],
+"cap": "PM Motor Pulley Eagle = /",
+"best": [
+[
+1.0,
+"fermator-pm-motor-pulley-eagle"
+],
+[
+0.8,
+"fermator-pm-motor-pulley-htd"
+],
+[
+0.6808510638297872,
+"fermator-arkel-motor-pulley-key-way"
+]
+]
+},
+{
+"page": 2,
+"n": 11,
+"box": [
+983,
+912,
+242,
+191
+],
+"cap": "Arkel Motor Pulley Key Way",
+"best": [
+[
+1.0,
+"fermator-arkel-motor-pulley-key-way"
+],
+[
+0.8076923076923077,
+"fermator-arkel-motor-pulley-d-shaft"
+],
+[
+0.6808510638297872,
+"fermator-pm-motor-pulley-eagle"
+]
+]
+},
+{
+"page": 2,
+"n": 12,
+"box": [
+1276,
+912,
+243,
+191
+],
+"cap": "jy Arkel Motor Pulley D-Shaft",
+"best": [
+[
+0.9454545454545454,
+"fermator-arkel-motor-pulley-d-shaft"
+],
+[
+0.7636363636363637,
+"fermator-arkel-motor-pulley-key-way"
+],
+[
+0.625,
+"fermator-pm-motor-pulley-htd"
+]
+]
+},
+{
+"page": 2,
+"n": 13,
+"box": [
+101,
+1271,
+243,
+191
+],
+"cap": "Belt M5-HTD",
+"best": [
+[
+1.0,
+"fermator-belt-m5-htd"
+],
+[
+0.6666666666666666,
+"fermator-belt-m5-eagle"
+],
+[
+0.46153846153846156,
+"fermator-belt-lock-eagle"
+]
+]
+},
+{
+"page": 2,
+"n": 14,
+"box": [
+381,
+1234,
+256,
+228
+],
+"cap": "Belt M5-Eagle",
+"best": [
+[
+1.0,
+"fermator-belt-m5-eagle"
+],
+[
+0.7857142857142857,
+"fermator-belt-lock-eagle"
+],
+[
+0.6666666666666666,
+"fermator-belt-m5-htd"
+]
+]
+},
+{
+"page": 2,
+"n": 15,
+"box": [
+689,
+1271,
+242,
+191
+],
+"cap": "Idle Pulley",
+"best": [
+[
+1.0,
+"fermator-idle-pulley"
+],
+[
+0.6206896551724138,
+"fermator-door-hanger-pulley"
+],
+[
+0.5,
+"fermator-wire-rope"
+]
+]
+},
+{
+"page": 2,
+"n": 16,
+"box": [
+983,
+1271,
+242,
+191
+],
+"cap": "Retainer Clamp",
+"best": [
+[
+1.0,
+"fermator-retainer-clamp"
+],
+[
+0.6923076923076923,
+"fermator-spring-clamp"
+],
+[
+0.64,
+"fermator-hanger-clip"
+]
+]
+},
+{
+"page": 2,
+"n": 17,
+"box": [
+1276,
+1271,
+243,
+191
+],
+"cap": "Wire Rope",
+"best": [
+[
+1.0,
+"fermator-wire-rope"
+],
+[
+0.5,
+"fermator-idle-pulley"
+],
+[
+0.5,
+"fermator-car-rope-roller"
+]
+]
+},
+{
+"page": 2,
+"n": 18,
+"box": [
+101,
+1593,
+243,
+191
+],
+"cap": "Door Shoe",
+"best": [
+[
+1.0,
+"fermator-door-shoe"
+],
+[
+0.75,
+"fermator-door-shoe-heavy"
+],
+[
+0.6428571428571429,
+"fermator-door-shoe-butterfly"
+]
+]
+},
+{
+"page": 2,
+"n": 19,
+"box": [
+395,
+1593,
+242,
+191
+],
+"cap": "Door Shoe Heavy",
+"best": [
+[
+1.0,
+"fermator-door-shoe-heavy"
+],
+[
+0.75,
+"fermator-door-shoe"
+],
+[
+0.7058823529411765,
+"fermator-door-shoe-butterfly"
+]
+]
+},
+{
+"page": 2,
+"n": 20,
+"box": [
+689,
+1593,
+242,
+191
+],
+"cap": "Door Shoe Butterfly",
+"best": [
+[
+1.0,
+"fermator-door-shoe-butterfly"
+],
+[
+0.7058823529411765,
+"fermator-door-shoe-heavy"
+],
+[
+0.6428571428571429,
+"fermator-door-shoe"
+]
+]
+},
+{
+"page": 2,
+"n": 21,
+"box": [
+983,
+1593,
+242,
+191
+],
+"cap": "Rope Lock Pin",
+"best": [
+[
+1.0,
+"fermator-rope-lock-pin"
+],
+[
+0.5384615384615384,
+"fermator-d-lock-golden"
+],
+[
+0.5263157894736842,
+"fermator-d-lock"
+]
+]
+},
+{
+"page": 2,
+"n": 22,
+"box": [
+1276,
+1593,
+243,
+191
+],
+"cap": "Spring Clamp",
+"best": [
+[
+1.0,
+"fermator-spring-clamp"
+],
+[
+0.6923076923076923,
+"fermator-spring-catcher"
+],
+[
+0.6923076923076923,
+"fermator-retainer-clamp"
+]
+]
+},
+{
+"page": 3,
+"n": 0,
+"box": [
+101,
+292,
+243,
+191
+],
+"cap": "D - Lock",
+"best": [
+[
+1.0,
+"fermator-d-lock"
+],
+[
+0.75,
+"fermator-d-lock-rod"
+],
+[
+0.631578947368421,
+"fermator-d-lock-golden"
+]
+]
+},
+{
+"page": 3,
+"n": 1,
+"box": [
+395,
+292,
+242,
+191
+],
+"cap": "Auto Door Key",
+"best": [
+[
+1.0,
+"fermator-auto-door-key"
+],
+[
+0.7878787878787878,
+"fermator-auto-door-key-golden"
+],
+[
+0.7692307692307693,
+"fermator-auto-door-cam"
+]
+]
+},
+{
+"page": 3,
+"n": 2,
+"box": [
+689,
+292,
+242,
+191
+],
+"cap": "Auto Door Key (Rose Gold)",
+"best": [
+[
+1.0,
+"fermator-auto-door-key-rose-gold"
+],
+[
+0.8372093023255814,
+"fermator-auto-door-key-golden"
+],
+[
+0.7222222222222222,
+"fermator-auto-door-key"
+]
+]
+},
+{
+"page": 3,
+"n": 3,
+"box": [
+983,
+292,
+242,
+191
+],
+"cap": "Auto Door Key (Golden)",
+"best": [
+[
+1.0,
+"fermator-auto-door-key-golden"
+],
+[
+0.8372093023255814,
+"fermator-auto-door-key-rose-gold"
+],
+[
+0.7878787878787878,
+"fermator-auto-door-key"
+]
+]
+},
+{
+"page": 3,
+"n": 4,
+"box": [
+1276,
+292,
+243,
+191
+],
+"cap": "D - Lock (Golden)",
+"best": [
+[
+1.0,
+"fermator-d-lock-golden"
+],
+[
+0.782608695652174,
+"fermator-d-lock-rod"
+],
+[
+0.6428571428571429,
+"fermator-belt-lock-eagle"
+]
+]
+},
+{
+"page": 3,
+"n": 5,
+"box": [
+101,
+631,
+243,
+191
+],
+"cap": "D - Lock Rod",
+"best": [
+[
+1.0,
+"fermator-d-lock-rod"
+],
+[
+0.782608695652174,
+"fermator-d-lock-golden"
+],
+[
+0.75,
+"fermator-d-lock"
+]
+]
+},
+{
+"page": 3,
+"n": 6,
+"box": [
+395,
+631,
+242,
+191
+],
+"cap": "Coupler Spacer Pad",
+"best": [
+[
+1.0,
+"fermator-coupler-spacer-pad"
+],
+[
+0.8333333333333334,
+"fermator-coupler-centre-pad"
+],
+[
+0.6875,
+"fermator-coupler-hammer"
+]
+]
+},
+{
+"page": 3,
+"n": 7,
+"box": [
+689,
+631,
+242,
+191
+],
+"cap": "Coupler Center Pad",
+"best": [
+[
+0.9444444444444444,
+"fermator-coupler-centre-pad"
+],
+[
+0.8333333333333334,
+"fermator-coupler-spacer-pad"
+],
+[
+0.723404255319149,
+"fermator-coupler-security-retainer-pad"
+]
+]
+},
+{
+"page": 3,
+"n": 8,
+"box": [
+983,
+631,
+242,
+191
+],
+"cap": "Coupler Lock Clamp",
+"best": [
+[
+1.0,
+"fermator-coupler-lock-clamp"
+],
+[
+0.6451612903225806,
+"fermator-rope-lock-pin"
+],
+[
+0.625,
+"fermator-coupler-hammer"
+]
+]
+},
+{
+"page": 3,
+"n": 9,
+"box": [
+1276,
+631,
+243,
+191
+],
+"cap": "Coupler Center Pad",
+"best": [
+[
+0.9444444444444444,
+"fermator-coupler-centre-pad"
+],
+[
+0.8333333333333334,
+"fermator-coupler-spacer-pad"
+],
+[
+0.723404255319149,
+"fermator-coupler-security-retainer-pad"
+]
+]
+},
+{
+"page": 3,
+"n": 10,
+"box": [
+101,
+937,
+243,
+191
+],
+"cap": "Coupler Security Retainer Pad",
+"best": [
+[
+1.0,
+"fermator-coupler-security-retainer-pad"
+],
+[
+0.7391304347826086,
+"fermator-security-retainer"
+],
+[
+0.6808510638297872,
+"fermator-coupler-spacer-pad"
+]
+]
+},
+{
+"page": 3,
+"n": 11,
+"box": [
+395,
+937,
+242,
+191
+],
+"cap": "Coupler Hammer",
+"best": [
+[
+1.0,
+"fermator-coupler-hammer"
+],
+[
+0.6875,
+"fermator-coupler-spacer-pad"
+],
+[
+0.625,
+"fermator-coupler-lock-clamp"
+]
+]
+},
+{
+"page": 3,
+"n": 12,
+"box": [
+689,
+937,
+242,
+191
+],
+"cap": "Belt Tightening Knob",
+"best": [
+[
+1.0,
+"fermator-belt-tightening-knob"
+],
+[
+0.45161290322580644,
+"fermator-belt-m5-htd"
+],
+[
+0.42424242424242425,
+"fermator-belt-m5-eagle"
+]
+]
+},
+{
+"page": 3,
+"n": 13,
+"box": [
+983,
+937,
+242,
+191
+],
+"cap": "Auto Door Cam New",
+"best": [
+[
+1.0,
+"fermator-auto-door-cam-new"
+],
+[
+0.8666666666666667,
+"fermator-auto-door-cam"
+],
+[
+0.8333333333333334,
+"fermator-auto-door-cam-heavy"
+]
+]
+},
+{
+"page": 3,
+"n": 14,
+"box": [
+1276,
+937,
+243,
+191
+],
+"cap": "Auto Door Cam Aluminium",
+"best": [
+[
+1.0,
+"fermator-auto-door-cam-aluminium"
+],
+[
+0.75,
+"fermator-auto-door-cam-new"
+],
+[
+0.7222222222222222,
+"fermator-auto-door-cam"
+]
+]
+},
+{
+"page": 3,
+"n": 15,
+"box": [
+101,
+1271,
+243,
+190
+],
+"cap": "Auto Door Cam",
+"best": [
+[
+1.0,
+"fermator-auto-door-cam"
+],
+[
+0.8666666666666667,
+"fermator-auto-door-cam-new"
+],
+[
+0.8125,
+"fermator-auto-door-cam-heavy"
+]
+]
+},
+{
+"page": 3,
+"n": 16,
+"box": [
+395,
+1271,
+242,
+190
+],
+"cap": "Auto Door Cam Anti Bending",
+"best": [
+[
+1.0,
+"fermator-auto-door-cam-anti-bending"
+],
+[
+0.7441860465116279,
+"fermator-auto-door-cam-new"
+],
+[
+0.6938775510204082,
+"fermator-auto-door-cam-aluminium"
+]
+]
+},
+{
+"page": 3,
+"n": 17,
+"box": [
+689,
+1271,
+242,
+190
+],
+"cap": "Auto Door Cam Heavy",
+"best": [
+[
+1.0,
+"fermator-auto-door-cam-heavy"
+],
+[
+0.8333333333333334,
+"fermator-auto-door-cam-new"
+],
+[
+0.8125,
+"fermator-auto-door-cam"
+]
+]
+},
+{
+"page": 3,
+"n": 18,
+"box": [
+983,
+1271,
+242,
+190
+],
+"cap": "Mechanical Lock Full Set",
+"best": [
+[
+1.0,
+"fermator-mechanical-lock-full-set"
+],
+[
+0.7692307692307693,
+"fermator-mechanical-lock"
+],
+[
+0.5365853658536586,
+"fermator-belt-lock-4-screw"
+]
+]
+},
+{
+"page": 3,
+"n": 19,
+"box": [
+1291,
+1271,
+242,
+190
+],
+"cap": "Mechanical Lock",
+"best": [
+[
+1.0,
+"fermator-mechanical-lock"
+],
+[
+0.7692307692307693,
+"fermator-mechanical-lock-full-set"
+],
+[
+0.47619047619047616,
+"fermator-d-lock"
+]
+]
+},
+{
+"page": 3,
+"n": 20,
+"box": [
+101,
+1610,
+243,
+190
+],
+"cap": "Spring Catcher",
+"best": [
+[
+1.0,
+"fermator-spring-catcher"
+],
+[
+0.6923076923076923,
+"fermator-spring-clamp"
+],
+[
+0.6,
+"fermator-spring"
+]
+]
+},
+{
+"page": 3,
+"n": 21,
+"box": [
+395,
+1610,
+242,
+190
+],
+"cap": "Gate Lock Roller",
+"best": [
+[
+1.0,
+"fermator-gate-lock-roller"
+],
+[
+0.7142857142857143,
+"fermator-track-roller"
+],
+[
+0.6206896551724138,
+"fermator-d-lock-golden"
+]
+]
+},
+{
+"page": 3,
+"n": 22,
+"box": [
+689,
+1610,
+242,
+190
+],
+"cap": "Security Retainer",
+"best": [
+[
+1.0,
+"fermator-security-retainer"
+],
+[
+0.7391304347826086,
+"fermator-coupler-security-retainer-pad"
+],
+[
+0.5161290322580645,
+"fermator-retainer-clamp"
+]
+]
+},
+{
+"page": 3,
+"n": 23,
+"box": [
+983,
+1610,
+242,
+190
+],
+"cap": "Lock Stopper",
+"best": [
+[
+1.0,
+"fermator-lock-stopper"
+],
+[
+0.5714285714285714,
+"fermator-gate-lock-roller"
+],
+[
+0.56,
+"fermator-d-lock-golden"
+]
+]
+},
+{
+"page": 3,
+"n": 24,
+"box": [
+1276,
+1610,
+243,
+190
+],
+"cap": "Spring",
+"best": [
+[
+1.0,
+"fermator-spring"
+],
+[
+0.6666666666666666,
+"fermator-spring-clamp"
+],
+[
+0.6,
+"fermator-spring-catcher"
+]
+]
+},
+{
+"page": 4,
+"n": 0,
+"box": [
+101,
+284,
+243,
+191
+],
+"cap": "Contact Switch U-Type",
+"best": [
+[
+1.0,
+"fermator-contact-switch-u-type"
+],
+[
+0.9523809523809523,
+"fermator-contact-switch-v-type"
+],
+[
+0.8,
+"fermator-contact-switch-suns"
+]
+]
+},
+{
+"page": 4,
+"n": 1,
+"box": [
+395,
+284,
+242,
+191
+],
+"cap": "Contact Switch V-Type",
+"best": [
+[
+1.0,
+"fermator-contact-switch-v-type"
+],
+[
+0.9523809523809523,
+"fermator-contact-switch-u-type"
+],
+[
+0.7692307692307693,
+"fermator-contact-switch-car"
+]
+]
+},
+{
+"page": 4,
+"n": 2,
+"box": [
+689,
+284,
+242,
+191
+],
+"cap": "Contact Switch Suns",
+"best": [
+[
+1.0,
+"fermator-contact-switch-suns"
+],
+[
+0.8108108108108109,
+"fermator-contact-switch-car"
+],
+[
+0.8,
+"fermator-contact-switch-u-type"
+]
+]
+},
+{
+"page": 4,
+"n": 3,
+"box": [
+983,
+284,
+242,
+191
+],
+"cap": "Contact Switch Car",
+"best": [
+[
+1.0,
+"fermator-contact-switch-car"
+],
+[
+0.8108108108108109,
+"fermator-contact-switch-suns"
+],
+[
+0.8,
+"fermator-contact-switch-landing"
+]
+]
+},
+{
+"page": 4,
+"n": 4,
+"box": [
+1276,
+284,
+243,
+191
+],
+"cap": "Contact Switch Landing",
+"best": [
+[
+1.0,
+"fermator-contact-switch-landing"
+],
+[
+0.8,
+"fermator-contact-switch-car"
+],
+[
+0.7804878048780488,
+"fermator-contact-switch-suns"
+]
+]
+},
+{
+"page": 4,
+"n": 5,
+"box": [
+101,
+625,
+243,
+191
+],
+"cap": "Induction Motor",
+"best": [
+[
+1.0,
+"fermator-induction-motor"
+],
+[
+0.5217391304347826,
+"fermator-pm-motor"
+],
+[
+0.5,
+"fermator-magnetic-motor-pulley"
+]
+]
+},
+{
+"page": 4,
+"n": 6,
+"box": [
+395,
+625,
+242,
+191
+],
+"cap": "PM Motor",
+"best": [
+[
+1.0,
+"fermator-pm-motor"
+],
+[
+0.5925925925925926,
+"fermator-pm-motor-pulley-htd"
+],
+[
+0.5517241379310345,
+"fermator-pm-motor-pulley-eagle"
+]
+]
+},
+{
+"page": 4,
+"n": 7,
+"box": [
+689,
+625,
+242,
+191
+],
+"cap": "Door Drive VF5+",
+"best": [
+[
+1.0,
+"fermator-door-drive-vf5"
+],
+[
+0.8333333333333334,
+"fermator-door-drive"
+],
+[
+0.75,
+"fermator-door-drive-24-v-dc"
+]
+]
+},
+{
+"page": 4,
+"n": 8,
+"box": [
+983,
+625,
+242,
+191
+],
+"cap": "Belt Reduction Pulley",
+"best": [
+[
+1.0,
+"fermator-belt-reduction-pulley"
+],
+[
+0.5238095238095238,
+"fermator-magnetic-motor-pulley"
+],
+[
+0.5,
+"fermator-idle-pulley"
+]
+]
+},
+{
+"page": 4,
+"n": 9,
+"box": [
+1276,
+625,
+243,
+191
+],
+"cap": "Door Hanger Bolt",
+"best": [
+[
+1.0,
+"fermator-door-hanger-bolt"
+],
+[
+0.7647058823529411,
+"fermator-door-hanger-pulley"
+],
+[
+0.5925925925925926,
+"fermator-hanger-clip"
+]
+]
+},
+{
+"page": 4,
+"n": 10,
+"box": [
+101,
+966,
+243,
+191
+],
+"cap": "Hanger Clip",
+"best": [
+[
+1.0,
+"fermator-hanger-clip"
+],
+[
+0.64,
+"fermator-retainer-clamp"
+],
+[
+0.5925925925925926,
+"fermator-door-hanger-bolt"
+]
+]
+},
+{
+"page": 4,
+"n": 11,
+"box": [
+395,
+966,
+242,
+191
+],
+"cap": "Door Hanger Bolt",
+"best": [
+[
+1.0,
+"fermator-door-hanger-bolt"
+],
+[
+0.7647058823529411,
+"fermator-door-hanger-pulley"
+],
+[
+0.5925925925925926,
+"fermator-hanger-clip"
+]
+]
+},
+{
+"page": 4,
+"n": 12,
+"box": [
+689,
+966,
+242,
+191
+],
+"cap": "Buffer Rubber",
+"best": [
+[
+1.0,
+"fermator-buffer-rubber"
+],
+[
+0.4444444444444444,
+"fermator-coupler-hammer"
+],
+[
+0.3870967741935484,
+"fermator-coupler-spacer-pad"
+]
+]
+},
+{
+"page": 4,
+"n": 13,
+"box": [
+983,
+966,
+242,
+191
+],
+"cap": "Door Drive 24V DC",
+"best": [
+[
+0.9714285714285714,
+"fermator-door-drive-24-v-dc"
+],
+[
+0.7741935483870968,
+"fermator-door-drive-vf5"
+],
+[
+0.7407407407407407,
+"fermator-door-drive"
+]
+]
+},
+{
+"page": 4,
+"n": 14,
+"box": [
+1276,
+966,
+243,
+191
+],
+"cap": "Encoder",
+"best": [
+[
+1.0,
+"fermator-encoder"
+],
+[
+0.5714285714285714,
+"fermator-co-door"
+],
+[
+0.47058823529411764,
+"fermator-car-header"
+]
+]
+},
+{
+"page": 4,
+"n": 15,
+"box": [
+101,
+1302,
+243,
+191
+],
+"cap": "Encoder",
+"best": [
+[
+1.0,
+"fermator-encoder"
+],
+[
+0.5714285714285714,
+"fermator-co-door"
+],
+[
+0.47058823529411764,
+"fermator-car-header"
+]
+]
+},
+{
+"page": 4,
+"n": 16,
+"box": [
+395,
+1302,
+242,
+191
+],
+"cap": "Bottom Sil (TC)",
+"best": [
+[
+0.9629629629629629,
+"fermator-bottom-sill-tc"
+],
+[
+0.8888888888888888,
+"fermator-bottom-sill-co"
+],
+[
+0.5161290322580645,
+"fermator-contact-switch-car"
+]
+]
+},
+{
+"page": 4,
+"n": 17,
+"box": [
+689,
+1302,
+242,
+191
+],
+"cap": "Bottom Sil (CO)",
+"best": [
+[
+0.9629629629629629,
+"fermator-bottom-sill-co"
+],
+[
+0.8888888888888888,
+"fermator-bottom-sill-tc"
+],
+[
+0.5161290322580645,
+"fermator-contact-switch-car"
+]
+]
+},
+{
+"page": 4,
+"n": 18,
+"box": [
+983,
+1302,
+242,
+191
+],
+"cap": "CO Door",
+"best": [
+[
+1.0,
+"fermator-co-door"
+],
+[
+0.8571428571428571,
+"fermator-tc-door"
+],
+[
+0.6,
+"fermator-auto-door-key"
+]
+]
+},
+{
+"page": 4,
+"n": 19,
+"box": [
+1276,
+1302,
+243,
+191
+],
+"cap": "Glass Door",
+"best": [
+[
+1.0,
+"fermator-glass-door"
+],
+[
+0.5882352941176471,
+"fermator-tc-door"
+],
+[
+0.5882352941176471,
+"fermator-co-door"
+]
+]
+},
+{
+"page": 4,
+"n": 20,
+"box": [
+101,
+1610,
+243,
+191
+],
+"cap": "TC Door",
+"best": [
+[
+1.0,
+"fermator-tc-door"
+],
+[
+0.8571428571428571,
+"fermator-co-door"
+],
+[
+0.6,
+"fermator-auto-door-key"
+]
+]
+},
+{
+"page": 4,
+"n": 21,
+"box": [
+361,
+1610,
+378,
+191
+],
+"cap": "Door Drive",
+"best": [
+[
+1.0,
+"fermator-door-drive"
+],
+[
+0.8333333333333334,
+"fermator-door-drive-vf5"
+],
+[
+0.7142857142857143,
+"fermator-door-drive-24-v-dc"
+]
+]
+},
+{
+"page": 4,
+"n": 22,
+"box": [
+755,
+1610,
+378,
+191
+],
+"cap": "Landing Header",
+"best": [
+[
+1.0,
+"fermator-landing-header"
+],
+[
+0.6666666666666666,
+"fermator-landing-rope-roller"
+],
+[
+0.6666666666666666,
+"fermator-car-header"
+]
+]
+},
+{
+"page": 4,
+"n": 23,
+"box": [
+1149,
+1610,
+379,
+191
+],
+"cap": "Car Header",
+"best": [
+[
+1.0,
+"fermator-car-header"
+],
+[
+0.6666666666666666,
+"fermator-landing-header"
+],
+[
+0.5833333333333334,
+"fermator-coupler-hammer"
+]
+]
+},
+{
+"page": 5,
+"n": 0,
+"box": [
+101,
+291,
+243,
+191
+],
+"cap": "Track Roller",
+"best": [
+[
+1.0,
+"synergy-track-roller"
+],
+[
+0.7142857142857143,
+"synergy-gate-lock-roller"
+],
+[
+0.7142857142857143,
+"synergy-eccentric-roller"
+]
+]
+},
+{
+"page": 5,
+"n": 1,
+"box": [
+395,
+291,
+242,
+191
+],
+"cap": "Rope Roller",
+"best": [
+[
+1.0,
+"synergy-rope-roller"
+],
+[
+0.6956521739130435,
+"synergy-track-roller"
+],
+[
+0.6363636363636364,
+"synergy-sill-roller"
+]
+]
+},
+{
+"page": 5,
+"n": 2,
+"box": [
+689,
+291,
+242,
+191
+],
+"cap": "Eccentric Roller",
+"best": [
+[
+1.0,
+"synergy-eccentric-roller"
+],
+[
+0.7142857142857143,
+"synergy-track-roller"
+],
+[
+0.5925925925925926,
+"synergy-sill-roller"
+]
+]
+},
+{
+"page": 5,
+"n": 3,
+"box": [
+983,
+291,
+242,
+191
+],
+"cap": "Belt M8",
+"best": [
+[
+1.0,
+"synergy-belt-m8"
+],
+[
+0.625,
+"synergy-belt-lock"
+],
+[
+0.4444444444444444,
+"synergy-pu-bolt-cap"
+]
+]
+},
+{
+"page": 5,
+"n": 4,
+"box": [
+1276,
+291,
+243,
+191
+],
+"cap": "Belt Lock",
+"best": [
+[
+1.0,
+"synergy-belt-lock"
+],
+[
+0.6666666666666666,
+"synergy-d-lock"
+],
+[
+0.625,
+"synergy-belt-m8"
+]
+]
+},
+{
+"page": 5,
+"n": 5,
+"box": [
+101,
+614,
+243,
+191
+],
+"cap": "D Lock",
+"best": [
+[
+1.0,
+"synergy-d-lock"
+],
+[
+0.6666666666666666,
+"synergy-belt-lock"
+],
+[
+0.47619047619047616,
+"synergy-mechanical-lock"
+]
+]
+},
+{
+"page": 5,
+"n": 6,
+"box": [
+395,
+614,
+242,
+191
+],
+"cap": "Mechanical Lock",
+"best": [
+[
+1.0,
+"synergy-mechanical-lock"
+],
+[
+0.5833333333333334,
+"synergy-belt-lock"
+],
+[
+0.47619047619047616,
+"synergy-d-lock"
+]
+]
+},
+{
+"page": 5,
+"n": 7,
+"box": [
+689,
+614,
+242,
+191
+],
+"cap": "Coupler",
+"best": [
+[
+1.0,
+"synergy-coupler"
+],
+[
+0.7,
+"synergy-coupler-knife"
+],
+[
+0.5555555555555556,
+"synergy-rope-roller"
+]
+]
+},
+{
+"page": 5,
+"n": 8,
+"box": [
+983,
+614,
+242,
+191
+],
+"cap": "Coupler Knife",
+"best": [
+[
+1.0,
+"synergy-coupler-knife"
+],
+[
+0.7,
+"synergy-coupler"
+],
+[
+0.4166666666666667,
+"synergy-rope-roller"
+]
+]
+},
+{
+"page": 5,
+"n": 9,
+"box": [
+1276,
+614,
+243,
+191
+],
+"cap": "Double Mould Bush",
+"best": [
+[
+1.0,
+"synergy-double-mould-bush"
+],
+[
+0.4375,
+"synergy-drive-motor-set"
+],
+[
+0.42857142857142855,
+"synergy-idle-pulley"
+]
+]
+},
+{
+"page": 5,
+"n": 10,
+"box": [
+101,
+937,
+243,
+191
+],
+"cap": "Door Shoe co",
+"best": [
+[
+1.0,
+"synergy-door-shoe-co"
+],
+[
+0.9166666666666666,
+"synergy-door-shoe-tc"
+],
+[
+0.5185185185185185,
+"synergy-drive-motor-set"
+]
+]
+},
+{
+"page": 5,
+"n": 11,
+"box": [
+395,
+937,
+242,
+191
+],
+"cap": "Door Shoe Tc",
+"best": [
+[
+1.0,
+"synergy-door-shoe-tc"
+],
+[
+0.9166666666666666,
+"synergy-door-shoe-co"
+],
+[
+0.5925925925925926,
+"synergy-drive-motor-set"
+]
+]
+},
+{
+"page": 5,
+"n": 12,
+"box": [
+689,
+937,
+242,
+191
+],
+"cap": "Gate Lock Roller",
+"best": [
+[
+1.0,
+"synergy-gate-lock-roller"
+],
+[
+0.7142857142857143,
+"synergy-track-roller"
+],
+[
+0.5925925925925926,
+"synergy-sill-roller"
+]
+]
+},
+{
+"page": 5,
+"n": 13,
+"box": [
+983,
+937,
+242,
+191
+],
+"cap": "Sil Roller",
+"best": [
+[
+0.9523809523809523,
+"synergy-sill-roller"
+],
+[
+0.6666666666666666,
+"synergy-rope-roller"
+],
+[
+0.6363636363636364,
+"synergy-track-roller"
+]
+]
+},
+{
+"page": 5,
+"n": 14,
+"box": [
+1276,
+937,
+243,
+191
+],
+"cap": "Idle Pulley",
+"best": [
+[
+1.0,
+"synergy-idle-pulley"
+],
+[
+0.5454545454545454,
+"synergy-sill-roller"
+],
+[
+0.45454545454545453,
+"synergy-rope-roller"
+]
+]
+},
+{
+"page": 5,
+"n": 15,
+"box": [
+101,
+1289,
+200,
+191
+],
+"cap": "PU Bolt Cap",
+"best": [
+[
+1.0,
+"synergy-pu-bolt-cap"
+],
+[
+0.5,
+"synergy-belt-lock"
+],
+[
+0.47619047619047616,
+"synergy-pu-stopper"
+]
+]
+},
+{
+"page": 5,
+"n": 16,
+"box": [
+316,
+1289,
+200,
+191
+],
+"cap": "| PU Stopper",
+"best": [
+[
+1.0,
+"synergy-pu-stopper"
+],
+[
+0.47619047619047616,
+"synergy-pu-bolt-cap"
+],
+[
+0.38095238095238093,
+"synergy-sill-roller"
+]
+]
+},
+{
+"page": 5,
+"n": 17,
+"box": [
+534,
+1289,
+221,
+191
+],
+"cap": "Contact Switch",
+"best": [
+[
+1.0,
+"synergy-contact-switch"
+],
+[
+0.48,
+"synergy-bottom-sill"
+],
+[
+0.38461538461538464,
+"synergy-door-shoe-tc"
+]
+]
+},
+{
+"page": 5,
+"n": 18,
+"box": [
+769,
+1289,
+243,
+191
+],
+"cap": "\u2019 Drive Motor Set",
+"best": [
+[
+1.0,
+"synergy-drive-motor-set"
+],
+[
+0.5925925925925926,
+"synergy-door-shoe-tc"
+],
+[
+0.5185185185185185,
+"synergy-door-shoe-co"
+]
+]
+},
+{
+"page": 5,
+"n": 19,
+"box": [
+1022,
+1289,
+243,
+191
+],
+"cap": "Bottom Sil (",
+"best": [
+[
+0.9523809523809523,
+"synergy-bottom-sill"
+],
+[
+0.5,
+"synergy-contact-switch"
+],
+[
+0.4,
+"synergy-drive-motor-set"
+]
+]
+},
+{
+"page": 5,
+"n": 20,
+"box": [
+1276,
+1289,
+243,
+191
+],
+"cap": "Car Hanger Bolt",
+"best": [
+[
+1.0,
+"synergy-car-hanger-bolt"
+],
+[
+0.7647058823529411,
+"synergy-landing-hanger-bolt"
+],
+[
+0.64,
+"synergy-car-header"
+]
+]
+},
+{
+"page": 5,
+"n": 21,
+"box": [
+95,
+1613,
+222,
+191
+],
+"cap": "Car Hanger Bolt La",
+"best": [
+[
+0.9090909090909091,
+"synergy-car-hanger-bolt"
+],
+[
+0.7027027027027027,
+"synergy-landing-hanger-bolt"
+],
+[
+0.5714285714285714,
+"synergy-car-header"
+]
+]
+},
+{
+"page": 5,
+"n": 22,
+"box": [
+332,
+1613,
+221,
+191
+],
+"cap": "It Landing Hanger Bolt",
+"best": [
+[
+0.926829268292683,
+"synergy-landing-hanger-bolt"
+],
+[
+0.7027027027027027,
+"synergy-car-hanger-bolt"
+],
+[
+0.6666666666666666,
+"synergy-landing-header"
+]
+]
+},
+{
+"page": 5,
+"n": 23,
+"box": [
+564,
+1613,
+476,
+191
+],
+"cap": "olt Landing Header",
+"best": [
+[
+0.875,
+"synergy-landing-header"
+],
+[
+0.6486486486486487,
+"synergy-landing-hanger-bolt"
+],
+[
+0.5714285714285714,
+"synergy-car-header"
+]
+]
+},
+{
+"page": 5,
+"n": 24,
+"box": [
+1049,
+1613,
+476,
+191
+],
+"cap": "Car Header",
+"best": [
+[
+1.0,
+"synergy-car-header"
+],
+[
+0.6666666666666666,
+"synergy-landing-header"
+],
+[
+0.64,
+"synergy-car-hanger-bolt"
+]
+]
+},
+{
+"page": 6,
+"n": 0,
+"box": [
+101,
+274,
+243,
+191
+],
+"cap": "Track Roller",
+"best": [
+[
+1.0,
+"wittur-track-roller"
+],
+[
+1.0,
+"genesis-track-roller"
+],
+[
+0.7142857142857143,
+"wittur-gate-lock-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 1,
+"box": [
+395,
+274,
+242,
+191
+],
+"cap": "Bottom Roller",
+"best": [
+[
+1.0,
+"wittur-bottom-roller"
+],
+[
+0.6666666666666666,
+"wittur-rope-roller"
+],
+[
+0.6666666666666666,
+"genesis-rope-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 2,
+"box": [
+689,
+274,
+242,
+191
+],
+"cap": "Gate Lock Roller",
+"best": [
+[
+1.0,
+"wittur-gate-lock-roller"
+],
+[
+1.0,
+"genesis-gate-lock-roller"
+],
+[
+0.7142857142857143,
+"wittur-track-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 3,
+"box": [
+983,
+274,
+242,
+191
+],
+"cap": "Door Shoe Cap",
+"best": [
+[
+1.0,
+"wittur-door-shoe-cap"
+],
+[
+0.8181818181818182,
+"wittur-door-shoe"
+],
+[
+0.8148148148148148,
+"wittur-door-shoe-core"
+]
+]
+},
+{
+"page": 6,
+"n": 4,
+"box": [
+1276,
+274,
+243,
+191
+],
+"cap": "Rope Roller",
+"best": [
+[
+1.0,
+"wittur-rope-roller"
+],
+[
+1.0,
+"genesis-rope-roller"
+],
+[
+0.6956521739130435,
+"wittur-track-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 5,
+"box": [
+89,
+595,
+228,
+191
+],
+"cap": "Door Shoe",
+"best": [
+[
+1.0,
+"wittur-door-shoe"
+],
+[
+0.8181818181818182,
+"wittur-door-shoe-cap"
+],
+[
+0.782608695652174,
+"wittur-door-shoe-core"
+]
+]
+},
+{
+"page": 6,
+"n": 6,
+"box": [
+332,
+595,
+228,
+191
+],
+"cap": "Door Spacer",
+"best": [
+[
+1.0,
+"wittur-door-spacer"
+],
+[
+0.7,
+"wittur-door-shoe"
+],
+[
+0.64,
+"wittur-door-shoe-core"
+]
+]
+},
+{
+"page": 6,
+"n": 7,
+"box": [
+574,
+595,
+229,
+191
+],
+"cap": "Belt M5",
+"best": [
+[
+1.0,
+"wittur-belt-m5"
+],
+[
+0.8571428571428571,
+"genesis-belt-m8"
+],
+[
+0.3333333333333333,
+"wittur-drive-and-motor"
+]
+]
+},
+{
+"page": 6,
+"n": 8,
+"box": [
+817,
+595,
+229,
+191
+],
+"cap": "Motor Pulley",
+"best": [
+[
+1.0,
+"wittur-motor-pulley"
+],
+[
+0.6086956521739131,
+"wittur-idle-pulley"
+],
+[
+0.5925925925925926,
+"genesis-car-rope-pulley"
+]
+]
+},
+{
+"page": 6,
+"n": 9,
+"box": [
+1060,
+595,
+228,
+191
+],
+"cap": "Idle Pulley",
+"best": [
+[
+1.0,
+"wittur-idle-pulley"
+],
+[
+0.6153846153846154,
+"genesis-car-rope-pulley"
+],
+[
+0.6086956521739131,
+"wittur-motor-pulley"
+]
+]
+},
+{
+"page": 6,
+"n": 10,
+"box": [
+1303,
+595,
+228,
+191
+],
+"cap": "Spring",
+"best": [
+[
+1.0,
+"wittur-spring"
+],
+[
+0.5217391304347826,
+"wittur-re-closing-spring"
+],
+[
+0.35294117647058826,
+"wittur-door-spacer"
+]
+]
+},
+{
+"page": 6,
+"n": 11,
+"box": [
+101,
+917,
+354,
+191
+],
+"cap": "Drive & Motor",
+"best": [
+[
+1.0,
+"wittur-drive-and-motor"
+],
+[
+0.48,
+"wittur-door-shoe-core"
+],
+[
+0.45454545454545453,
+"wittur-rope-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 12,
+"box": [
+476,
+917,
+243,
+191
+],
+"cap": "Coupler",
+"best": [
+[
+1.0,
+"wittur-coupler"
+],
+[
+0.5555555555555556,
+"wittur-rope-roller"
+],
+[
+0.5555555555555556,
+"genesis-rope-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 13,
+"box": [
+743,
+917,
+242,
+191
+],
+"cap": "Re-closing Spring",
+"best": [
+[
+1.0,
+"wittur-re-closing-spring"
+],
+[
+0.5217391304347826,
+"wittur-spring"
+],
+[
+0.3870967741935484,
+"wittur-door-shoe-core"
+]
+]
+},
+{
+"page": 6,
+"n": 14,
+"box": [
+1010,
+917,
+242,
+191
+],
+"cap": "Contact Switch",
+"best": [
+[
+1.0,
+"wittur-contact-switch"
+],
+[
+1.0,
+"genesis-contact-switch"
+],
+[
+0.41379310344827586,
+"genesis-door-shoe-white"
+]
+]
+},
+{
+"page": 6,
+"n": 15,
+"box": [
+1276,
+917,
+243,
+191
+],
+"cap": "Door Shoe Core",
+"best": [
+[
+1.0,
+"wittur-door-shoe-core"
+],
+[
+0.8148148148148148,
+"wittur-door-shoe-cap"
+],
+[
+0.782608695652174,
+"wittur-door-shoe"
+]
+]
+},
+{
+"page": 6,
+"n": 16,
+"box": [
+101,
+1297,
+228,
+191
+],
+"cap": "Track Roller",
+"best": [
+[
+1.0,
+"wittur-track-roller"
+],
+[
+1.0,
+"genesis-track-roller"
+],
+[
+0.7142857142857143,
+"wittur-gate-lock-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 17,
+"box": [
+339,
+1297,
+228,
+191
+],
+"cap": "Rope Roller |",
+"best": [
+[
+1.0,
+"wittur-rope-roller"
+],
+[
+1.0,
+"genesis-rope-roller"
+],
+[
+0.6956521739130435,
+"wittur-track-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 18,
+"box": [
+577,
+1297,
+228,
+191
+],
+"cap": "Eccentric Roller",
+"best": [
+[
+1.0,
+"genesis-eccentric-roller"
+],
+[
+0.7142857142857143,
+"wittur-track-roller"
+],
+[
+0.7142857142857143,
+"genesis-track-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 19,
+"box": [
+815,
+1297,
+228,
+191
+],
+"cap": "or Belt M8 lo",
+"best": [
+[
+0.7,
+"genesis-belt-m8"
+],
+[
+0.6,
+"wittur-belt-m5"
+],
+[
+0.4827586206896552,
+"genesis-door-shoe-yellow"
+]
+]
+},
+{
+"page": 6,
+"n": 20,
+"box": [
+1053,
+1297,
+228,
+191
+],
+"cap": "Gate Lock Roller \u00a2",
+"best": [
+[
+1.0,
+"wittur-gate-lock-roller"
+],
+[
+1.0,
+"genesis-gate-lock-roller"
+],
+[
+0.7142857142857143,
+"wittur-track-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 21,
+"box": [
+1291,
+1297,
+228,
+191
+],
+"cap": "er Contact Switch",
+"best": [
+[
+0.9032258064516129,
+"wittur-contact-switch"
+],
+[
+0.9032258064516129,
+"genesis-contact-switch"
+],
+[
+0.47058823529411764,
+"wittur-re-closing-spring"
+]
+]
+},
+{
+"page": 6,
+"n": 22,
+"box": [
+101,
+1619,
+228,
+190
+],
+"cap": "Car Rope Pulley Me",
+"best": [
+[
+0.9090909090909091,
+"genesis-car-rope-pulley"
+],
+[
+0.5517241379310345,
+"wittur-rope-roller"
+],
+[
+0.5517241379310345,
+"wittur-idle-pulley"
+]
+]
+},
+{
+"page": 6,
+"n": 23,
+"box": [
+330,
+1619,
+228,
+190
+],
+"cap": "ley Mechanical Lock",
+"best": [
+[
+0.8823529411764706,
+"genesis-mechanical-lock"
+],
+[
+0.4,
+"genesis-d-lock"
+],
+[
+0.34285714285714286,
+"wittur-gate-lock-roller"
+]
+]
+},
+{
+"page": 6,
+"n": 24,
+"box": [
+578,
+1619,
+228,
+190
+],
+"cap": "ok Door Shoe",
+"best": [
+[
+0.8571428571428571,
+"wittur-door-shoe"
+],
+[
+0.72,
+"wittur-door-shoe-cap"
+],
+[
+0.6923076923076923,
+"wittur-door-shoe-core"
+]
+]
+},
+{
+"page": 6,
+"n": 25,
+"box": [
+815,
+1619,
+229,
+190
+],
+"cap": "Door Shoe",
+"best": [
+[
+1.0,
+"wittur-door-shoe"
+],
+[
+0.8181818181818182,
+"wittur-door-shoe-cap"
+],
+[
+0.782608695652174,
+"wittur-door-shoe-core"
+]
+]
+},
+{
+"page": 6,
+"n": 26,
+"box": [
+1053,
+1619,
+228,
+190
+],
+"cap": "Hanger Bolt",
+"best": [
+[
+1.0,
+"genesis-hanger-bolt"
+],
+[
+0.38461538461538464,
+"genesis-mechanical-lock"
+],
+[
+0.38461538461538464,
+"genesis-car-rope-pulley"
+]
+]
+},
+{
+"page": 6,
+"n": 27,
+"box": [
+1291,
+1619,
+228,
+190
+],
+"cap": "D - Lock",
+"best": [
+[
+1.0,
+"genesis-d-lock"
+],
+[
+0.47619047619047616,
+"genesis-mechanical-lock"
+],
+[
+0.45454545454545453,
+"wittur-gate-lock-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 0,
+"box": [
+122,
+263,
+243,
+191
+],
+"cap": "Track Roller \u2014\u2014\u2014",
+"best": [
+[
+1.0,
+"selcom-track-roller"
+],
+[
+1.0,
+"schindler-track-roller"
+],
+[
+1.0,
+"johnson-track-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 1,
+"box": [
+405,
+263,
+243,
+191
+],
+"cap": "Belt Pulley re",
+"best": [
+[
+0.88,
+"schindler-belt-pulley"
+],
+[
+0.5517241379310345,
+"selcom-car-rope-pulley"
+],
+[
+0.48,
+"selcom-rope-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 2,
+"box": [
+689,
+263,
+242,
+191
+],
+"cap": "Contact Switch Ree.",
+"best": [
+[
+0.875,
+"schindler-contact-switch"
+],
+[
+0.875,
+"johnson-contact-switch"
+],
+[
+0.8205128205128205,
+"selcom-contact-switch-type-2"
+]
+]
+},
+{
+"page": 7,
+"n": 3,
+"box": [
+972,
+263,
+243,
+191
+],
+"cap": "Door Shoe Car >\u2014\u2014\u2014_x.",
+"best": [
+[
+0.9285714285714286,
+"schindler-door-shoe-car"
+],
+[
+0.75,
+"selcom-door-shoe"
+],
+[
+0.75,
+"johnson-door-shoe"
+]
+]
+},
+{
+"page": 7,
+"n": 4,
+"box": [
+1255,
+263,
+243,
+191
+],
+"cap": "Door Shoe Landing << \u2014>\u2014",
+"best": [
+[
+1.0,
+"schindler-door-shoe-landing"
+],
+[
+0.8125,
+"selcom-door-shoe-liner"
+],
+[
+0.7333333333333333,
+"schindler-door-shoe-car"
+]
+]
+},
+{
+"page": 7,
+"n": 5,
+"box": [
+122,
+529,
+243,
+191
+],
+"cap": "Track Roller",
+"best": [
+[
+1.0,
+"selcom-track-roller"
+],
+[
+1.0,
+"schindler-track-roller"
+],
+[
+1.0,
+"johnson-track-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 6,
+"box": [
+405,
+529,
+243,
+191
+],
+"cap": "6301 Roller",
+"best": [
+[
+1.0,
+"schindler-6301-roller"
+],
+[
+0.6363636363636364,
+"selcom-rope-roller"
+],
+[
+0.6086956521739131,
+"selcom-track-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 7,
+"box": [
+689,
+529,
+242,
+191
+],
+"cap": "Escalator Step Roller 70x25",
+"best": [
+[
+0.9629629629629629,
+"schindler-escalator-step-roller-70x25"
+],
+[
+0.6538461538461539,
+"schindler-escalator-handrail-roller"
+],
+[
+0.5116279069767442,
+"selcom-eccentric-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 8,
+"box": [
+972,
+529,
+243,
+191
+],
+"cap": "| Escalator Hand Rail Roller",
+"best": [
+[
+0.9803921568627451,
+"schindler-escalator-handrail-roller"
+],
+[
+0.6415094339622641,
+"schindler-escalator-step-roller-70x25"
+],
+[
+0.5714285714285714,
+"selcom-eccentric-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 9,
+"box": [
+1241,
+512,
+257,
+208
+],
+"cap": "V-Belt 8x900",
+"best": [
+[
+0.9166666666666666,
+"schindler-v-belt-8x900"
+],
+[
+0.631578947368421,
+"selcom-belt-m8"
+],
+[
+0.43478260869565216,
+"schindler-belt-pulley"
+]
+]
+},
+{
+"page": 7,
+"n": 10,
+"box": [
+116,
+902,
+243,
+191
+],
+"cap": "Track Roller",
+"best": [
+[
+1.0,
+"selcom-track-roller"
+],
+[
+1.0,
+"schindler-track-roller"
+],
+[
+1.0,
+"johnson-track-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 11,
+"box": [
+402,
+902,
+243,
+191
+],
+"cap": "Eccentric Roller",
+"best": [
+[
+1.0,
+"selcom-eccentric-roller"
+],
+[
+1.0,
+"johnson-eccentric-roller"
+],
+[
+0.7142857142857143,
+"selcom-track-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 12,
+"box": [
+689,
+902,
+242,
+191
+],
+"cap": "Door Shoe",
+"best": [
+[
+1.0,
+"selcom-door-shoe"
+],
+[
+1.0,
+"johnson-door-shoe"
+],
+[
+0.8181818181818182,
+"schindler-door-shoe-car"
+]
+]
+},
+{
+"page": 7,
+"n": 13,
+"box": [
+975,
+902,
+243,
+191
+],
+"cap": "Contact Switch",
+"best": [
+[
+1.0,
+"schindler-contact-switch"
+],
+[
+1.0,
+"johnson-contact-switch"
+],
+[
+0.8,
+"selcom-contact-switch-type-2"
+]
+]
+},
+{
+"page": 7,
+"n": 14,
+"box": [
+1261,
+902,
+243,
+191
+],
+"cap": "Spring",
+"best": [
+[
+1.0,
+"johnson-spring"
+],
+[
+0.34782608695652173,
+"schindler-door-shoe-landing"
+],
+[
+0.2857142857142857,
+"selcom-door-shoe-liner"
+]
+]
+},
+{
+"page": 7,
+"n": 15,
+"box": [
+101,
+1280,
+221,
+191
+],
+"cap": "Track Roller E",
+"best": [
+[
+0.9230769230769231,
+"selcom-track-roller"
+],
+[
+0.9230769230769231,
+"schindler-track-roller"
+],
+[
+0.9230769230769231,
+"johnson-track-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 16,
+"box": [
+340,
+1280,
+222,
+191
+],
+"cap": "Eccentric Roller",
+"best": [
+[
+1.0,
+"selcom-eccentric-roller"
+],
+[
+1.0,
+"johnson-eccentric-roller"
+],
+[
+0.7142857142857143,
+"selcom-track-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 17,
+"box": [
+580,
+1280,
+221,
+191
+],
+"cap": "Rope Roller fe",
+"best": [
+[
+0.88,
+"selcom-rope-roller"
+],
+[
+0.625,
+"schindler-track-roller-white"
+],
+[
+0.6153846153846154,
+"selcom-track-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 18,
+"box": [
+819,
+1280,
+221,
+191
+],
+"cap": "Gate Lock Roller",
+"best": [
+[
+1.0,
+"selcom-gate-lock-roller"
+],
+[
+0.7142857142857143,
+"selcom-track-roller"
+],
+[
+0.7142857142857143,
+"schindler-track-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 19,
+"box": [
+1058,
+1280,
+222,
+191
+],
+"cap": "4 Belt M8",
+"best": [
+[
+0.875,
+"selcom-belt-m8"
+],
+[
+0.6666666666666666,
+"schindler-v-belt-8x900"
+],
+[
+0.5,
+"schindler-belt-pulley"
+]
+]
+},
+{
+"page": 7,
+"n": 20,
+"box": [
+1298,
+1280,
+221,
+191
+],
+"cap": "D - Lock",
+"best": [
+[
+1.0,
+"selcom-d-lock"
+],
+[
+0.47619047619047616,
+"selcom-mechanical-lock"
+],
+[
+0.45454545454545453,
+"selcom-gate-lock-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 21,
+"box": [
+101,
+1567,
+221,
+191
+],
+"cap": "Car Rope Pulley M",
+"best": [
+[
+0.9375,
+"selcom-car-rope-pulley"
+],
+[
+0.5714285714285714,
+"selcom-rope-roller"
+],
+[
+0.5714285714285714,
+"schindler-belt-pulley"
+]
+]
+},
+{
+"page": 7,
+"n": 22,
+"box": [
+340,
+1567,
+222,
+191
+],
+"cap": "2y Mechanical Lock",
+"best": [
+[
+0.9090909090909091,
+"selcom-mechanical-lock"
+],
+[
+0.4166666666666667,
+"selcom-d-lock"
+],
+[
+0.4117647058823529,
+"selcom-eccentric-roller"
+]
+]
+},
+{
+"page": 7,
+"n": 23,
+"box": [
+580,
+1567,
+221,
+191
+],
+"cap": ">k Door Shoe |",
+"best": [
+[
+0.9,
+"selcom-door-shoe"
+],
+[
+0.9,
+"johnson-door-shoe"
+],
+[
+0.75,
+"schindler-door-shoe-car"
+]
+]
+},
+{
+"page": 7,
+"n": 24,
+"box": [
+819,
+1567,
+221,
+191
+],
+"cap": "Contact Switch",
+"best": [
+[
+1.0,
+"schindler-contact-switch"
+],
+[
+1.0,
+"johnson-contact-switch"
+],
+[
+0.8,
+"selcom-contact-switch-type-2"
+]
+]
+},
+{
+"page": 7,
+"n": 25,
+"box": [
+1058,
+1567,
+222,
+191
+],
+"cap": "Contact Switch OC",
+"best": [
+[
+0.9032258064516129,
+"schindler-contact-switch"
+],
+[
+0.9032258064516129,
+"johnson-contact-switch"
+],
+[
+0.7894736842105263,
+"selcom-contact-switch-type-2"
+]
+]
+},
+{
+"page": 7,
+"n": 26,
+"box": [
+1298,
+1567,
+221,
+191
+],
+"cap": ". Door Shoe Liner",
+"best": [
+[
+1.0,
+"selcom-door-shoe-liner"
+],
+[
+0.8125,
+"schindler-door-shoe-landing"
+],
+[
+0.7857142857142857,
+"schindler-door-shoe-car"
+]
+]
+},
+{
+"page": 8,
+"n": 0,
+"box": [
+101,
+284,
+243,
+191
+],
+"cap": "Track Roller",
+"best": [
+[
+1.0,
+"2sg-track-roller"
+],
+[
+0.8571428571428571,
+"other-door-ece-track-roller"
+],
+[
+0.8571428571428571,
+"other-door-bst-track-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 1,
+"box": [
+395,
+284,
+242,
+191
+],
+"cap": "Eccentric Roller",
+"best": [
+[
+1.0,
+"2sg-eccentric-roller"
+],
+[
+0.8888888888888888,
+"other-door-ece-eccentric-roller"
+],
+[
+0.8888888888888888,
+"other-door-bst-eccentric-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 2,
+"box": [
+689,
+284,
+242,
+191
+],
+"cap": "Rope Roller",
+"best": [
+[
+1.0,
+"2sg-rope-roller"
+],
+[
+0.8148148148148148,
+"other-door-trio-rope-roller"
+],
+[
+0.8148148148148148,
+"other-door-kone-rope-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 3,
+"box": [
+983,
+284,
+242,
+191
+],
+"cap": "Arm Link",
+"best": [
+[
+1.0,
+"2sg-arm-link"
+],
+[
+0.34782608695652173,
+"other-door-bst-hanger-bolt"
+],
+[
+0.3333333333333333,
+"2sg-door-hanger-bolt"
+]
+]
+},
+{
+"page": 8,
+"n": 4,
+"box": [
+1276,
+284,
+243,
+191
+],
+"cap": "Door Hanger Bolt",
+"best": [
+[
+1.0,
+"2sg-door-hanger-bolt"
+],
+[
+0.7741935483870968,
+"other-door-bst-hanger-bolt"
+],
+[
+0.6428571428571429,
+"2sg-door-shoe-tc"
+]
+]
+},
+{
+"page": 8,
+"n": 5,
+"box": [
+101,
+575,
+243,
+191
+],
+"cap": "Door Shoe CO",
+"best": [
+[
+1.0,
+"2sg-door-shoe-co"
+],
+[
+0.9166666666666666,
+"2sg-door-shoe-tc"
+],
+[
+0.6923076923076923,
+"other-door-trio-door-shoe"
+]
+]
+},
+{
+"page": 8,
+"n": 6,
+"box": [
+395,
+575,
+242,
+191
+],
+"cap": "Door Shoe TC",
+"best": [
+[
+1.0,
+"2sg-door-shoe-tc"
+],
+[
+0.9166666666666666,
+"2sg-door-shoe-co"
+],
+[
+0.6923076923076923,
+"other-door-trio-door-shoe"
+]
+]
+},
+{
+"page": 8,
+"n": 7,
+"box": [
+689,
+575,
+242,
+191
+],
+"cap": "Bottom Sil",
+"best": [
+[
+0.9523809523809523,
+"2sg-bottom-sill"
+],
+[
+0.4166666666666667,
+"other-door-otis-door-shoe"
+],
+[
+0.41379310344827586,
+"other-door-kone-contact-switch"
+]
+]
+},
+{
+"page": 8,
+"n": 8,
+"box": [
+983,
+575,
+242,
+191
+],
+"cap": "Rope Pulley",
+"best": [
+[
+1.0,
+"2sg-rope-pulley"
+],
+[
+0.7272727272727273,
+"2sg-rope-roller"
+],
+[
+0.5925925925925926,
+"other-door-trio-rope-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 9,
+"box": [
+1276,
+575,
+243,
+191
+],
+"cap": "Track Roller",
+"best": [
+[
+1.0,
+"2sg-track-roller"
+],
+[
+0.8571428571428571,
+"other-door-ece-track-roller"
+],
+[
+0.8571428571428571,
+"other-door-bst-track-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 10,
+"box": [
+121,
+974,
+242,
+191
+],
+"cap": "Trio Track Roller",
+"best": [
+[
+1.0,
+"other-door-trio-track-roller"
+],
+[
+0.8823529411764706,
+"other-door-otis-track-roller"
+],
+[
+0.8484848484848485,
+"other-door-bst-track-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 11,
+"box": [
+499,
+974,
+243,
+191
+],
+"cap": "Trio Eccentric Roller",
+"best": [
+[
+1.0,
+"other-door-trio-eccentric-roller"
+],
+[
+0.9047619047619048,
+"other-door-otis-eccentric-roller"
+],
+[
+0.8780487804878049,
+"other-door-bst-eccentric-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 12,
+"box": [
+878,
+974,
+243,
+191
+],
+"cap": "Trio Door Shoe",
+"best": [
+[
+1.0,
+"other-door-trio-door-shoe"
+],
+[
+0.8571428571428571,
+"other-door-otis-door-shoe"
+],
+[
+0.7857142857142857,
+"other-door-kone-door-shoe"
+]
+]
+},
+{
+"page": 8,
+"n": 13,
+"box": [
+1257,
+974,
+242,
+191
+],
+"cap": "Trio Rope Roller",
+"best": [
+[
+1.0,
+"other-door-trio-rope-roller"
+],
+[
+0.8148148148148148,
+"2sg-rope-roller"
+],
+[
+0.8125,
+"other-door-kone-rope-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 14,
+"box": [
+121,
+1284,
+242,
+191
+],
+"cap": "Manual Tel. Door Shoe",
+"best": [
+[
+0.851063829787234,
+"other-door-manual-telescopic-door-shoe"
+],
+[
+0.7058823529411765,
+"other-door-kone-door-shoe"
+],
+[
+0.6486486486486487,
+"other-door-simetic-door-shoe"
+]
+]
+},
+{
+"page": 8,
+"n": 15,
+"box": [
+499,
+1284,
+243,
+191
+],
+"cap": "Manual Tel. Rope Pulley",
+"best": [
+[
+0.8627450980392157,
+"other-door-manual-telescopic-rope-pulley"
+],
+[
+0.6666666666666666,
+"2sg-rope-pulley"
+],
+[
+0.6153846153846154,
+"other-door-manual-telescopic-track-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 16,
+"box": [
+878,
+1284,
+243,
+191
+],
+"cap": "Manval Tel. Track Roller",
+"best": [
+[
+0.8301886792452831,
+"other-door-manual-telescopic-track-roller"
+],
+[
+0.75,
+"other-door-kone-track-roller"
+],
+[
+0.717948717948718,
+"other-door-ece-track-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 17,
+"box": [
+1257,
+1284,
+242,
+191
+],
+"cap": "E-Shine Track Roller",
+"best": [
+[
+1.0,
+"other-door-e-shine-track-roller"
+],
+[
+0.8333333333333334,
+"other-door-ece-track-roller"
+],
+[
+0.8205128205128205,
+"other-door-sebiem-track-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 18,
+"box": [
+121,
+1599,
+242,
+191
+],
+"cap": "BST Track Roller",
+"best": [
+[
+1.0,
+"other-door-bst-track-roller"
+],
+[
+0.8571428571428571,
+"2sg-track-roller"
+],
+[
+0.8484848484848485,
+"other-door-trio-track-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 19,
+"box": [
+499,
+1599,
+243,
+191
+],
+"cap": "BST Hanger Bolt",
+"best": [
+[
+1.0,
+"other-door-bst-hanger-bolt"
+],
+[
+0.7741935483870968,
+"2sg-door-hanger-bolt"
+],
+[
+0.46153846153846156,
+"other-door-bst-coupler"
+]
+]
+},
+{
+"page": 8,
+"n": 20,
+"box": [
+878,
+1599,
+243,
+191
+],
+"cap": "BST Coupler",
+"best": [
+[
+1.0,
+"other-door-bst-coupler"
+],
+[
+0.6666666666666666,
+"other-door-bst-track-roller"
+],
+[
+0.5806451612903226,
+"other-door-bst-eccentric-roller"
+]
+]
+},
+{
+"page": 8,
+"n": 21,
+"box": [
+1257,
+1599,
+242,
+191
+],
+"cap": "BST Eccentric Roller",
+"best": [
+[
+1.0,
+"other-door-bst-eccentric-roller"
+],
+[
+0.8888888888888888,
+"2sg-eccentric-roller"
+],
+[
+0.8780487804878049,
+"other-door-trio-eccentric-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 0,
+"box": [
+121,
+230,
+242,
+186
+],
+"cap": "Kone Track Roller",
+"best": [
+[
+1.0,
+"other-door-kone-track-roller"
+],
+[
+0.8484848484848485,
+"other-door-ece-track-roller"
+],
+[
+0.8235294117647058,
+"other-door-trio-track-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 1,
+"box": [
+499,
+230,
+243,
+186
+],
+"cap": "Kone Eccentric Roller",
+"best": [
+[
+1.0,
+"other-door-kone-eccentric-roller"
+],
+[
+0.8780487804878049,
+"other-door-ece-eccentric-roller"
+],
+[
+0.8571428571428571,
+"other-door-trio-eccentric-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 2,
+"box": [
+878,
+230,
+243,
+186
+],
+"cap": "Kone Rope Roller",
+"best": [
+[
+1.0,
+"other-door-kone-rope-roller"
+],
+[
+0.8125,
+"other-door-trio-rope-roller"
+],
+[
+0.7878787878787878,
+"other-door-kone-track-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 3,
+"box": [
+1257,
+230,
+242,
+186
+],
+"cap": "Kone Door Shoe",
+"best": [
+[
+1.0,
+"other-door-kone-door-shoe"
+],
+[
+0.7857142857142857,
+"other-door-trio-door-shoe"
+],
+[
+0.7857142857142857,
+"other-door-otis-door-shoe"
+]
+]
+},
+{
+"page": 9,
+"n": 4,
+"box": [
+121,
+465,
+242,
+187
+],
+"cap": "Kone Contact Switch",
+"best": [
+[
+1.0,
+"other-door-kone-contact-switch"
+],
+[
+0.5454545454545454,
+"other-door-kone-door-shoe"
+],
+[
+0.5,
+"other-door-kone-track-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 5,
+"box": [
+499,
+465,
+243,
+187
+],
+"cap": "Sebiem Track Roller Ug",
+"best": [
+[
+0.926829268292683,
+"other-door-sebiem-track-roller"
+],
+[
+0.7894736842105263,
+"other-door-ece-track-roller"
+],
+[
+0.7368421052631579,
+"other-door-bst-track-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 6,
+"box": [
+878,
+465,
+243,
+187
+],
+"cap": "Prolift Door Shoe",
+"best": [
+[
+1.0,
+"other-door-prolift-door-shoe"
+],
+[
+0.7741935483870968,
+"other-door-trio-door-shoe"
+],
+[
+0.7741935483870968,
+"other-door-otis-door-shoe"
+]
+]
+},
+{
+"page": 9,
+"n": 7,
+"box": [
+1257,
+465,
+242,
+187
+],
+"cap": "Prolift Track Roller",
+"best": [
+[
+1.0,
+"other-door-prolift-track-roller"
+],
+[
+0.8108108108108109,
+"other-door-trio-track-roller"
+],
+[
+0.8108108108108109,
+"other-door-otis-track-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 8,
+"box": [
+139,
+696,
+242,
+186
+],
+"cap": "Otis Track Roller",
+"best": [
+[
+1.0,
+"other-door-otis-track-roller"
+],
+[
+0.85,
+"other-door-otis-track-roller-heavy"
+],
+[
+0.8484848484848485,
+"other-door-bst-track-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 9,
+"box": [
+517,
+696,
+243,
+186
+],
+"cap": "Otis Eccentric Roller eo)",
+"best": [
+[
+0.9333333333333333,
+"other-door-otis-eccentric-roller"
+],
+[
+0.8181818181818182,
+"other-door-bst-eccentric-roller"
+],
+[
+0.8,
+"other-door-trio-eccentric-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 10,
+"box": [
+896,
+696,
+243,
+186
+],
+"cap": "Otis Door Shoe",
+"best": [
+[
+1.0,
+"other-door-otis-door-shoe"
+],
+[
+0.7857142857142857,
+"other-door-trio-door-shoe"
+],
+[
+0.7857142857142857,
+"other-door-kone-door-shoe"
+]
+]
+},
+{
+"page": 9,
+"n": 11,
+"box": [
+1275,
+696,
+242,
+186
+],
+"cap": "Otis Track Roller",
+"best": [
+[
+1.0,
+"other-door-otis-track-roller"
+],
+[
+0.85,
+"other-door-otis-track-roller-heavy"
+],
+[
+0.8484848484848485,
+"other-door-bst-track-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 12,
+"box": [
+121,
+928,
+242,
+186
+],
+"cap": "ECE Track Roller , ee a ee a ee fF",
+"best": [
+[
+0.6666666666666666,
+"other-door-ece-track-roller"
+],
+[
+0.5882352941176471,
+"other-door-sebiem-track-roller"
+],
+[
+0.5818181818181818,
+"other-door-otis-track-roller-heavy"
+]
+]
+},
+{
+"page": 9,
+"n": 13,
+"box": [
+499,
+928,
+243,
+186
+],
+"cap": "ECE Eccentric Roller",
+"best": [
+[
+1.0,
+"other-door-ece-eccentric-roller"
+],
+[
+0.8780487804878049,
+"other-door-kone-eccentric-roller"
+],
+[
+0.85,
+"other-door-bst-eccentric-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 14,
+"box": [
+878,
+928,
+243,
+186
+],
+"cap": "Semetic Spring",
+"best": [
+[
+0.9285714285714286,
+"other-door-simetic-spring"
+],
+[
+0.5161290322580645,
+"other-door-simetic-door-shoe"
+],
+[
+0.47058823529411764,
+"other-door-bst-eccentric-roller"
+]
+]
+},
+{
+"page": 9,
+"n": 15,
+"box": [
+1257,
+928,
+242,
+186
+],
+"cap": "Simetic Door Shoe",
+"best": [
+[
+1.0,
+"other-door-simetic-door-shoe"
+],
+[
+0.7741935483870968,
+"other-door-otis-door-shoe"
+],
+[
+0.7096774193548387,
+"other-door-trio-door-shoe"
+]
+]
+},
+{
+"page": 9,
+"n": 16,
+"box": [
+122,
+1231,
+271,
+260
+],
+"cap": "Gate Lock (O) Fan & Blower",
+"best": [
+[
+0.6857142857142857,
+"gate-lock-gate-lock-bbl"
+],
+[
+0.6666666666666666,
+"gate-lock-gate-lock-o"
+],
+[
+0.6470588235294118,
+"gate-lock-gate-lock-ex"
+]
+]
+},
+{
+"page": 9,
+"n": 17,
+"box": [
+490,
+1231,
+271,
+260
+],
+"cap": "Gate Lock (Ex)",
+"best": [
+[
+1.0,
+"gate-lock-gate-lock-ex"
+],
+[
+0.8695652173913043,
+"gate-lock-gate-lock-o"
+],
+[
+0.8,
+"gate-lock-gate-lock-imp"
+]
+]
+},
+{
+"page": 9,
+"n": 18,
+"box": [
+859,
+1231,
+271,
+260
+],
+"cap": "Gate Lock (IMP)",
+"best": [
+[
+1.0,
+"gate-lock-gate-lock-imp"
+],
+[
+0.8333333333333334,
+"gate-lock-gate-lock-o"
+],
+[
+0.8,
+"gate-lock-gate-lock-ex"
+]
+]
+},
+{
+"page": 9,
+"n": 19,
+"box": [
+1227,
+1231,
+271,
+260
+],
+"cap": "Gate Lock (BBL)",
+"best": [
+[
+1.0,
+"gate-lock-gate-lock-bbl"
+],
+[
+0.8333333333333334,
+"gate-lock-gate-lock-o"
+],
+[
+0.8,
+"gate-lock-gate-lock-ex"
+]
+]
+},
+{
+"page": 9,
+"n": 20,
+"box": [
+102,
+1604,
+271,
+266
+],
+"cap": "Fan 12\" ny",
+"best": [
+[
+0.8,
+"fan-fan-12in"
+],
+[
+0.5,
+"fan-fan-grill-round"
+],
+[
+0.4,
+"fan-fan-grill-square"
+]
+]
+},
+{
+"page": 9,
+"n": 21,
+"box": [
+389,
+1604,
+271,
+266
+],
+"cap": "Blower 330mm _ ee",
+"best": [
+[
+0.7857142857142857,
+"fan-blower-300-mm"
+],
+[
+0.5185185185185185,
+"fan-blower-grill"
+],
+[
+0.3448275862068966,
+"other-door-kone-door-shoe"
+]
+]
+},
+{
+"page": 9,
+"n": 22,
+"box": [
+677,
+1604,
+271,
+266
+],
+"cap": "Fan Grill Round OO",
+"best": [
+[
+0.9090909090909091,
+"fan-fan-grill-round"
+],
+[
+0.6470588235294118,
+"fan-fan-grill-square"
+],
+[
+0.41379310344827586,
+"gate-lock-gate-lock-o"
+]
+]
+},
+{
+"page": 9,
+"n": 23,
+"box": [
+965,
+1604,
+271,
+266
+],
+"cap": "Fan Grill Square Be",
+"best": [
+[
+0.9142857142857143,
+"fan-fan-grill-square"
+],
+[
+0.6470588235294118,
+"fan-fan-grill-round"
+],
+[
+0.3870967741935484,
+"fan-blower-grill"
+]
+]
+},
+{
+"page": 9,
+"n": 24,
+"box": [
+1253,
+1604,
+271,
+266
+],
+"cap": "Blower Grill \u2014",
+"best": [
+[
+1.0,
+"fan-blower-grill"
+],
+[
+0.56,
+"fan-blower-300-mm"
+],
+[
+0.4444444444444444,
+"fan-fan-grill-round"
+]
+]
+},
+{
+"page": 10,
+"n": 0,
+"box": [
+99,
+302,
+271,
+266
+],
+"cap": "Junction Box STP, 4TP, STP, 6TP",
+"best": [
+[
+0.9285714285714286,
+"electric-junction-box-3tp-4tp-5tp-6tp"
+],
+[
+0.47619047619047616,
+"electric-inspection-box"
+],
+[
+0.47058823529411764,
+"electric-inspection-junction-box"
+]
+]
+},
+{
+"page": 10,
+"n": 1,
+"box": [
+387,
+302,
+271,
+266
+],
+"cap": "Inspection + Junction Box",
+"best": [
+[
+1.0,
+"electric-inspection-junction-box"
+],
+[
+0.7567567567567568,
+"electric-inspection-box"
+],
+[
+0.47058823529411764,
+"electric-junction-box-3tp-4tp-5tp-6tp"
+]
+]
+},
+{
+"page": 10,
+"n": 2,
+"box": [
+675,
+302,
+270,
+266
+],
+"cap": "Inspection Box",
+"best": [
+[
+1.0,
+"electric-inspection-box"
+],
+[
+0.7567567567567568,
+"electric-inspection-junction-box"
+],
+[
+0.47619047619047616,
+"electric-junction-box-3tp-4tp-5tp-6tp"
+]
+]
+},
+{
+"page": 10,
+"n": 3,
+"box": [
+962,
+302,
+271,
+266
+],
+"cap": "Pit Switch",
+"best": [
+[
+1.0,
+"electric-pit-switch"
+],
+[
+0.5806451612903226,
+"electric-pencil-reed-switch-no"
+],
+[
+0.5806451612903226,
+"electric-pencil-reed-switch-nc"
+]
+]
+},
+{
+"page": 10,
+"n": 4,
+"box": [
+1250,
+302,
+271,
+266
+],
+"cap": "Auto Attendant Lock",
+"best": [
+[
+1.0,
+"electric-auto-attendant-lock"
+],
+[
+0.45714285714285713,
+"electric-magnet-patta-set"
+],
+[
+0.4,
+"electric-limit-patta"
+]
+]
+},
+{
+"page": 10,
+"n": 5,
+"box": [
+99,
+723,
+271,
+266
+],
+"cap": "Emergency Alarm with Battery",
+"best": [
+[
+1.0,
+"electric-emergency-alarm-with-battery"
+],
+[
+0.4583333333333333,
+"electric-fireman-s-switch-box"
+],
+[
+0.4489795918367347,
+"electric-pencil-reed-switch-no"
+]
+]
+},
+{
+"page": 10,
+"n": 6,
+"box": [
+387,
+723,
+271,
+266
+],
+"cap": "\u2019 Fireman's Switch (SS)",
+"best": [
+[
+1.0,
+"electric-fireman-s-switch-ss"
+],
+[
+0.9473684210526315,
+"electric-fireman-s-switch-ms"
+],
+[
+0.8717948717948718,
+"electric-fireman-s-switch-box"
+]
+]
+},
+{
+"page": 10,
+"n": 7,
+"box": [
+675,
+723,
+270,
+266
+],
+"cap": "Fireman's Switch (MS)",
+"best": [
+[
+1.0,
+"electric-fireman-s-switch-ms"
+],
+[
+0.9473684210526315,
+"electric-fireman-s-switch-ss"
+],
+[
+0.8717948717948718,
+"electric-fireman-s-switch-box"
+]
+]
+},
+{
+"page": 10,
+"n": 8,
+"box": [
+962,
+723,
+271,
+266
+],
+"cap": "Fireman's Switch _ Bi- (Box)",
+"best": [
+[
+0.9302325581395349,
+"electric-fireman-s-switch-box"
+],
+[
+0.8095238095238095,
+"electric-fireman-s-switch-ss"
+],
+[
+0.8095238095238095,
+"electric-fireman-s-switch-ms"
+]
+]
+},
+{
+"page": 10,
+"n": 9,
+"box": [
+1250,
+723,
+271,
+266
+],
+"cap": "Bi-Stable Reed Switch",
+"best": [
+[
+1.0,
+"electric-bi-stable-reed-switch"
+],
+[
+0.7222222222222222,
+"electric-box-reed-switch"
+],
+[
+0.6666666666666666,
+"electric-pencil-reed-switch-no"
+]
+]
+},
+{
+"page": 10,
+"n": 10,
+"box": [
+99,
+1147,
+271,
+266
+],
+"cap": "Pencil Reed Switch P (NO)",
+"best": [
+[
+0.9545454545454546,
+"electric-pencil-reed-switch-no"
+],
+[
+0.9090909090909091,
+"electric-pencil-reed-switch-nc"
+],
+[
+0.8936170212765957,
+"electric-pencil-reed-switch-no-and-nc"
+]
+]
+},
+{
+"page": 10,
+"n": 11,
+"box": [
+387,
+1147,
+271,
+266
+],
+"cap": "n Pencil Reed Switch P (NC)",
+"best": [
+[
+0.9130434782608695,
+"electric-pencil-reed-switch-nc"
+],
+[
+0.8979591836734694,
+"electric-pencil-reed-switch-no-and-nc"
+],
+[
+0.8695652173913043,
+"electric-pencil-reed-switch-no"
+]
+]
+},
+{
+"page": 10,
+"n": 12,
+"box": [
+675,
+1147,
+270,
+266
+],
+"cap": "1 Pencil Reed Switch (NO & NC)",
+"best": [
+[
+0.96,
+"electric-pencil-reed-switch-no-and-nc"
+],
+[
+0.8936170212765957,
+"electric-pencil-reed-switch-no"
+],
+[
+0.8936170212765957,
+"electric-pencil-reed-switch-nc"
+]
+]
+},
+{
+"page": 10,
+"n": 13,
+"box": [
+962,
+1147,
+271,
+266
+],
+"cap": "n Box Reed Switch PI",
+"best": [
+[
+0.8571428571428571,
+"electric-box-reed-switch"
+],
+[
+0.6829268292682927,
+"electric-pencil-reed-switch-no"
+],
+[
+0.6829268292682927,
+"electric-pencil-reed-switch-nc"
+]
+]
+},
+{
+"page": 10,
+"n": 14,
+"box": [
+1250,
+1147,
+271,
+266
+],
+"cap": "Photoelectric Switch (NPN / PNP)",
+"best": [
+[
+1.0,
+"electric-photoelectric-switch-npn-pnp"
+],
+[
+0.5384615384615384,
+"electric-pencil-reed-switch-no-and-nc"
+],
+[
+0.5306122448979592,
+"electric-pencil-reed-switch-no"
+]
+]
+},
+{
+"page": 10,
+"n": 15,
+"box": [
+104,
+1570,
+271,
+267
+],
+"cap": "Reed Patta",
+"best": [
+[
+1.0,
+"electric-reed-patta"
+],
+[
+0.75,
+"electric-reed-patti-set"
+],
+[
+0.5714285714285714,
+"electric-limit-patta"
+]
+]
+},
+{
+"page": 10,
+"n": 16,
+"box": [
+389,
+1570,
+271,
+267
+],
+"cap": "Reed Patti Set",
+"best": [
+[
+1.0,
+"electric-reed-patti-set"
+],
+[
+0.75,
+"electric-reed-patta"
+],
+[
+0.6666666666666666,
+"electric-magnet-patta-set"
+]
+]
+},
+{
+"page": 10,
+"n": 17,
+"box": [
+675,
+1570,
+270,
+267
+],
+"cap": "Limit Patta",
+"best": [
+[
+1.0,
+"electric-limit-patta"
+],
+[
+0.6956521739130435,
+"electric-j-bolt-patta"
+],
+[
+0.5925925925925926,
+"electric-magnet-patta-set"
+]
+]
+},
+{
+"page": 10,
+"n": 18,
+"box": [
+960,
+1570,
+271,
+267
+],
+"cap": "J Bolt Patta |",
+"best": [
+[
+1.0,
+"electric-j-bolt-patta"
+],
+[
+0.6956521739130435,
+"electric-limit-patta"
+],
+[
+0.5454545454545454,
+"electric-reed-patta"
+]
+]
+},
+{
+"page": 10,
+"n": 19,
+"box": [
+1245,
+1570,
+271,
+267
+],
+"cap": "Magnet Patta Set",
+"best": [
+[
+1.0,
+"electric-magnet-patta-set"
+],
+[
+0.6666666666666666,
+"electric-reed-patti-set"
+],
+[
+0.5925925925925926,
+"electric-magnet-tray"
+]
+]
+},
+{
+"page": 11,
+"n": 0,
+"box": [
+104,
+231,
+271,
+267
+],
+"cap": "Magnet Tray Pe",
+"best": [
+[
+0.88,
+"electric-magnet-tray"
+],
+[
+0.7333333333333333,
+"electric-magnet-patta-set"
+],
+[
+0.5517241379310345,
+"electric-magnet-40x25x10"
+]
+]
+},
+{
+"page": 11,
+"n": 1,
+"box": [
+389,
+231,
+271,
+267
+],
+"cap": "Pencil Reed Bracket",
+"best": [
+[
+1.0,
+"electric-pencil-reed-bracket"
+],
+[
+0.65,
+"electric-pencil-reed-switch-no"
+],
+[
+0.65,
+"electric-pencil-reed-switch-nc"
+]
+]
+},
+{
+"page": 11,
+"n": 2,
+"box": [
+675,
+231,
+270,
+267
+],
+"cap": "ot Lamp Grill F",
+"best": [
+[
+0.8,
+"electric-lamp-grill"
+],
+[
+0.34285714285714286,
+"cables-ms-flat-cable-hanger"
+],
+[
+0.32432432432432434,
+"cables-pvc-cable-hanger-small"
+]
+]
+},
+{
+"page": 11,
+"n": 3,
+"box": [
+960,
+231,
+271,
+267
+],
+"cap": "PVC Truffing 30x35 P",
+"best": [
+[
+0.7894736842105263,
+"cables-pvc-trunking-30x35"
+],
+[
+0.6842105263157895,
+"cables-pvc-trunking-45x45"
+],
+[
+0.3673469387755102,
+"cables-travelling-cable-0-50-x-12-core"
+]
+]
+},
+{
+"page": 11,
+"n": 4,
+"box": [
+1245,
+231,
+271,
+267
+],
+"cap": "5 \u00ab= PVC Truffing 45x45",
+"best": [
+[
+0.7894736842105263,
+"cables-pvc-trunking-45x45"
+],
+[
+0.631578947368421,
+"cables-pvc-trunking-30x35"
+],
+[
+0.35,
+"cables-pvc-cable-hanger-big"
+]
+]
+},
+{
+"page": 11,
+"n": 5,
+"box": [
+122,
+641,
+271,
+267
+],
+"cap": "Ribbon Wire",
+"best": [
+[
+1.0,
+"cables-ribbon-wire"
+],
+[
+0.38461538461538464,
+"electric-box-reed-switch"
+],
+[
+0.38095238095238093,
+"electric-pit-switch"
+]
+]
+},
+{
+"page": 11,
+"n": 6,
+"box": [
+459,
+612,
+302,
+296
+],
+"cap": "Round Cable 0.50 x 4 Core",
+"best": [
+[
+0.8888888888888888,
+"cables-round-cable-0-50-sq-mm-x-4-core"
+],
+[
+0.7037037037037037,
+"cables-travelling-cable-0-50-x-12-core"
+],
+[
+0.6363636363636364,
+"cables-travelling-cable-flat-0-50-0-75-x-4-12-core"
+]
+]
+},
+{
+"page": 11,
+"n": 7,
+"box": [
+822,
+604,
+308,
+304
+],
+"cap": "Wire Bundle 0.50 Sqmm",
+"best": [
+[
+0.9767441860465116,
+"cables-wire-bundle-0-50-sq-mm"
+],
+[
+0.64,
+"cables-round-cable-0-50-sq-mm-x-4-core"
+],
+[
+0.44,
+"cables-travelling-cable-0-50-x-12-core"
+]
+]
+},
+{
+"page": 11,
+"n": 8,
+"box": [
+1190,
+641,
+308,
+272
+],
+"cap": "Traveling Cable 0.50 x 12 Core",
+"best": [
+[
+0.9491525423728814,
+"cables-travelling-cable-0-50-x-12-core"
+],
+[
+0.8169014084507042,
+"cables-travelling-cable-flat-0-50-0-75-x-4-12-core"
+],
+[
+0.6779661016949152,
+"cables-round-cable-0-50-sq-mm-x-4-core"
+]
+]
+},
+{
+"page": 11,
+"n": 9,
+"box": [
+103,
+1037,
+271,
+266
+],
+"cap": "Traveling Cable Flat 0.50x12Core 1 Traveling Cable Flat 0.50 x 04 Core",
+"best": [
+[
+0.6126126126126126,
+"cables-travelling-cable-flat-0-50-0-75-x-4-12-core"
+],
+[
+0.5252525252525253,
+"cables-travelling-cable-0-50-x-12-core"
+],
+[
+0.42424242424242425,
+"cables-round-cable-0-50-sq-mm-x-4-core"
+]
+]
+},
+{
+"page": 11,
+"n": 10,
+"box": [
+387,
+1037,
+272,
+266
+],
+"cap": "xe Telephone Cable re 12 Core (7/38)",
+"best": [
+[
+0.9032258064516129,
+"cables-telephone-cable-12-core-7-38"
+],
+[
+0.6031746031746031,
+"cables-travelling-cable-0-50-x-12-core"
+],
+[
+0.5066666666666667,
+"cables-travelling-cable-flat-0-50-0-75-x-4-12-core"
+]
+]
+},
+{
+"page": 11,
+"n": 11,
+"box": [
+672,
+1037,
+271,
+266
+],
+"cap": "J PVC Cable Hanger Small",
+"best": [
+[
+0.9565217391304348,
+"cables-pvc-cable-hanger-small"
+],
+[
+0.7727272727272727,
+"cables-pvc-cable-hanger-big"
+],
+[
+0.6363636363636364,
+"cables-ms-flat-cable-hanger"
+]
+]
+},
+{
+"page": 11,
+"n": 12,
+"box": [
+957,
+1037,
+271,
+266
+],
+"cap": "PVC Cable Hanger Big",
+"best": [
+[
+1.0,
+"cables-pvc-cable-hanger-big"
+],
+[
+0.8095238095238095,
+"cables-pvc-cable-hanger-small"
+],
+[
+0.65,
+"cables-ms-flat-cable-hanger"
+]
+]
+},
+{
+"page": 11,
+"n": 13,
+"box": [
+1242,
+1037,
+271,
+266
+],
+"cap": "MS Flat Cable Hanger",
+"best": [
+[
+1.0,
+"cables-ms-flat-cable-hanger"
+],
+[
+0.65,
+"cables-pvc-cable-hanger-big"
+],
+[
+0.6190476190476191,
+"cables-pvc-cable-hanger-small"
+]
+]
+},
+{
+"page": 11,
+"n": 14,
+"box": [
+99,
+1499,
+271,
+267
+],
+"cap": "Magnet V (40x25x10)",
+"best": [
+[
+0.8125,
+"electric-magnet-40x25x10"
+],
+[
+0.5,
+"electric-magnet-tray"
+],
+[
+0.48484848484848486,
+"electric-magnet-patta-set"
+]
+]
+},
+{
+"page": 11,
+"n": 15,
+"box": [
+387,
+1499,
+271,
+267
+],
+"cap": "Weco Door Sensor",
+"best": [
+[
+1.0,
+"electric-weco-door-sensor"
+],
+[
+0.4666666666666667,
+"electric-door-announcer"
+],
+[
+0.43243243243243246,
+"electric-pencil-reed-switch-no"
+]
+]
+},
+{
+"page": 11,
+"n": 16,
+"box": [
+675,
+1499,
+270,
+267
+],
+"cap": "r Hooter (12V / 24V)",
+"best": [
+[
+0.875,
+"electric-hooter-12-v-24-v"
+],
+[
+0.3333333333333333,
+"electric-door-announcer"
+],
+[
+0.3181818181818182,
+"electric-photoelectric-switch-npn-pnp"
+]
+]
+},
+{
+"page": 11,
+"n": 17,
+"box": [
+962,
+1499,
+271,
+267
+],
+"cap": "4\" Speaker",
+"best": [
+[
+1.0,
+"electric-4in-speaker"
+],
+[
+0.35714285714285715,
+"electric-pencil-reed-bracket"
+],
+[
+0.34782608695652173,
+"electric-door-announcer"
+]
+]
+},
+{
+"page": 11,
+"n": 18,
+"box": [
+1250,
+1499,
+271,
+267
+],
+"cap": "Door Announcer",
+"best": [
+[
+1.0,
+"electric-door-announcer"
+],
+[
+0.5333333333333333,
+"electric-weco-door-sensor"
+],
+[
+0.42424242424242425,
+"electric-auto-attendant-lock"
+]
+]
+},
+{
+"page": 12,
+"n": 0,
+"box": [
+122,
+259,
+477,
+266
+],
+"cap": "Forged Clip",
+"best": [
+[
+1.0,
+"guide-clip-forged-clip"
+],
+[
+0.6086956521739131,
+"wire-rope-bulldog-clip"
+],
+[
+0.5,
+"wire-rope-rope-sturdy-clamp"
+]
+]
+},
+{
+"page": 12,
+"n": 1,
+"box": [
+633,
+259,
+271,
+266
+],
+"cap": "Guide Clip Set (Sheet Metal)",
+"best": [
+[
+1.0,
+"guide-clip-guide-clip-set-sheet-metal"
+],
+[
+0.6363636363636364,
+"guide-clip-guide-clip-shaping"
+],
+[
+0.5384615384615384,
+"wire-rope-i-bolt-thimble-sheet-metal"
+]
+]
+},
+{
+"page": 12,
+"n": 2,
+"box": [
+929,
+259,
+271,
+266
+],
+"cap": "Guide Clip Anc (Shaping) Anc",
+"best": [
+[
+0.8181818181818182,
+"guide-clip-guide-clip-shaping"
+],
+[
+0.5769230769230769,
+"guide-clip-guide-clip-set-sheet-metal"
+],
+[
+0.3783783783783784,
+"guide-clip-forged-clip"
+]
+]
+},
+{
+"page": 12,
+"n": 3,
+"box": [
+1227,
+259,
+271,
+266
+],
+"cap": "Anchor Fastener-12x100mm Anchor Fastener-16x100mm",
+"best": [
+[
+0.7160493827160493,
+"guide-clip-anchor-fastener-12x100-16x100-mm"
+],
+[
+0.3225806451612903,
+"rcam-r-cam-coil-ex"
+],
+[
+0.28169014084507044,
+"wire-rope-machine-rubber-pad-3x6"
+]
+]
+},
+{
+"page": 12,
+"n": 4,
+"box": [
+91,
+719,
+260,
+267
+],
+"cap": "Rope Sturdy Clamp",
+"best": [
+[
+1.0,
+"wire-rope-rope-sturdy-clamp"
+],
+[
+0.5,
+"guide-clip-forged-clip"
+],
+[
+0.4666666666666667,
+"rcam-r-cam-set-imp"
+]
+]
+},
+{
+"page": 12,
+"n": 5,
+"box": [
+363,
+719,
+632,
+267
+],
+"cap": "Te) Bulldog Clip",
+"best": [
+[
+0.8888888888888888,
+"wire-rope-bulldog-clip"
+],
+[
+0.5384615384615384,
+"guide-clip-forged-clip"
+],
+[
+0.5,
+"wire-rope-rope-sturdy-clamp"
+]
+]
+},
+{
+"page": 12,
+"n": 6,
+"box": [
+1004,
+719,
+260,
+267
+],
+"cap": "Thimble",
+"best": [
+[
+1.0,
+"wire-rope-thimble"
+],
+[
+0.4827586206896552,
+"wire-rope-i-bolt-thimble-welding"
+],
+[
+0.4827586206896552,
+"wire-rope-i-bolt-thimble-casting"
+]
+]
+},
+{
+"page": 12,
+"n": 7,
+"box": [
+1269,
+719,
+260,
+267
+],
+"cap": "| Bolt Thimble Casting",
+"best": [
+[
+0.9523809523809523,
+"wire-rope-i-bolt-thimble-casting"
+],
+[
+0.7619047619047619,
+"wire-rope-i-bolt-thimble-welding"
+],
+[
+0.6086956521739131,
+"wire-rope-i-bolt-thimble-sheet-metal"
+]
+]
+},
+{
+"page": 12,
+"n": 8,
+"box": [
+94,
+1086,
+271,
+267
+],
+"cap": "| Bolt Thimble Sheet Metal",
+"best": [
+[
+0.96,
+"wire-rope-i-bolt-thimble-sheet-metal"
+],
+[
+0.6521739130434783,
+"wire-rope-i-bolt-thimble-welding"
+],
+[
+0.6521739130434783,
+"wire-rope-i-bolt-thimble-casting"
+]
+]
+},
+{
+"page": 12,
+"n": 9,
+"box": [
+384,
+1086,
+271,
+267
+],
+"cap": "| Bolt Thimble Welding",
+"best": [
+[
+0.9523809523809523,
+"wire-rope-i-bolt-thimble-welding"
+],
+[
+0.7619047619047619,
+"wire-rope-i-bolt-thimble-casting"
+],
+[
+0.6521739130434783,
+"wire-rope-i-bolt-thimble-sheet-metal"
+]
+]
+},
+{
+"page": 12,
+"n": 10,
+"box": [
+675,
+1086,
+271,
+267
+],
+"cap": "Wire Rope Me",
+"best": [
+[
+0.8571428571428571,
+"wire-rope-wire-rope"
+],
+[
+0.42105263157894735,
+"guide-clip-guide-clip-set-sheet-metal"
+],
+[
+0.41379310344827586,
+"wire-rope-rope-sturdy-clamp"
+]
+]
+},
+{
+"page": 12,
+"n": 11,
+"box": [
+960,
+1086,
+271,
+267
+],
+"cap": "Machine Rubber Pad M 3x6",
+"best": [
+[
+0.9130434782608695,
+"wire-rope-machine-rubber-pad-3x6"
+],
+[
+0.9130434782608695,
+"wire-rope-machine-rubber-pad-3x3"
+],
+[
+0.3333333333333333,
+"rcam-r-cam-set-ex"
+]
+]
+},
+{
+"page": 12,
+"n": 12,
+"box": [
+1250,
+1086,
+271,
+267
+],
+"cap": "id Machine Rubber Pad 3x3",
+"best": [
+[
+0.8936170212765957,
+"wire-rope-machine-rubber-pad-3x3"
+],
+[
+0.851063829787234,
+"wire-rope-machine-rubber-pad-3x6"
+],
+[
+0.3404255319148936,
+"wire-rope-i-bolt-thimble-welding"
+]
+]
+},
+{
+"page": 12,
+"n": 13,
+"box": [
+99,
+1530,
+271,
+261
+],
+"cap": "R. Cam Set (O)",
+"best": [
+[
+1.0,
+"rcam-r-cam-set-o"
+],
+[
+0.9090909090909091,
+"rcam-r-cam-set-s"
+],
+[
+0.9090909090909091,
+"rcam-r-cam-set-j"
+]
+]
+},
+{
+"page": 12,
+"n": 14,
+"box": [
+387,
+1530,
+271,
+261
+],
+"cap": "R. Cam Set (J)",
+"best": [
+[
+1.0,
+"rcam-r-cam-set-j"
+],
+[
+0.9090909090909091,
+"rcam-r-cam-set-s"
+],
+[
+0.9090909090909091,
+"rcam-r-cam-set-o"
+]
+]
+},
+{
+"page": 12,
+"n": 15,
+"box": [
+675,
+1530,
+270,
+261
+],
+"cap": "R. Cam Set (S)",
+"best": [
+[
+1.0,
+"rcam-r-cam-set-s"
+],
+[
+0.9090909090909091,
+"rcam-r-cam-set-o"
+],
+[
+0.9090909090909091,
+"rcam-r-cam-set-j"
+]
+]
+},
+{
+"page": 12,
+"n": 16,
+"box": [
+962,
+1530,
+271,
+261
+],
+"cap": "R. Cam Set (IMP)",
+"best": [
+[
+1.0,
+"rcam-r-cam-set-imp"
+],
+[
+0.8333333333333334,
+"rcam-r-cam-set-s"
+],
+[
+0.8333333333333334,
+"rcam-r-cam-set-o"
+]
+]
+},
+{
+"page": 12,
+"n": 17,
+"box": [
+1250,
+1530,
+271,
+261
+],
+"cap": "R. Cam Set (Ex)",
+"best": [
+[
+1.0,
+"rcam-r-cam-set-ex"
+],
+[
+0.8695652173913043,
+"rcam-r-cam-set-s"
+],
+[
+0.8695652173913043,
+"rcam-r-cam-set-o"
+]
+]
+},
+{
+"page": 13,
+"n": 0,
+"box": [
+99,
+312,
+271,
+266
+],
+"cap": "Guide Shoe Car (9mm, 10mm, 16mm)",
+"best": [
+[
+0.9056603773584906,
+"guide-shoe-guide-shoe-car-9-10-16-mm"
+],
+[
+0.7924528301886793,
+"guide-shoe-guide-shoe-imp-9-10-16-mm"
+],
+[
+0.6440677966101694,
+"guide-shoe-guide-shoe-bracket-type-9-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 1,
+"box": [
+387,
+312,
+271,
+266
+],
+"cap": "Counter Shoe n) (",
+"best": [
+[
+0.75,
+"guide-shoe-counterweight-shoe"
+],
+[
+0.7027027027027027,
+"guide-shoe-counterweight-shoe-cast"
+],
+[
+0.6842105263157895,
+"guide-shoe-counterweight-shoe-white"
+]
+]
+},
+{
+"page": 13,
+"n": 2,
+"box": [
+675,
+312,
+270,
+266
+],
+"cap": "Guide Shoe (IMP) H (9mm, 10mm, 16mm)",
+"best": [
+[
+0.8727272727272727,
+"guide-shoe-guide-shoe-imp-9-10-16-mm"
+],
+[
+0.7636363636363637,
+"guide-shoe-guide-shoe-car-9-10-16-mm"
+],
+[
+0.6229508196721312,
+"guide-shoe-guide-shoe-bracket-type-9-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 3,
+"box": [
+962,
+312,
+271,
+266
+],
+"cap": "Hydraulic Guide Shoe G 1) (9mm, 16mm)",
+"best": [
+[
+0.8852459016393442,
+"guide-shoe-hydraulic-guide-shoe-9-16-mm"
+],
+[
+0.6206896551724138,
+"guide-shoe-guide-shoe-imp-9-10-16-mm"
+],
+[
+0.6206896551724138,
+"guide-shoe-guide-shoe-car-9-10-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 4,
+"box": [
+1250,
+312,
+271,
+266
+],
+"cap": "e Guide Shoe Bracket Type (9mm, 16mm)",
+"best": [
+[
+0.9230769230769231,
+"guide-shoe-guide-shoe-bracket-type-9-16-mm"
+],
+[
+0.6440677966101694,
+"guide-shoe-guide-shoe-imp-9-10-16-mm"
+],
+[
+0.6440677966101694,
+"guide-shoe-guide-shoe-car-9-10-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 5,
+"box": [
+99,
+699,
+271,
+267
+],
+"cap": "Counter Shoe",
+"best": [
+[
+0.8,
+"guide-shoe-counterweight-shoe"
+],
+[
+0.7,
+"guide-shoe-car-shoe"
+],
+[
+0.6857142857142857,
+"guide-shoe-counterweight-shoe-cast"
+]
+]
+},
+{
+"page": 13,
+"n": 6,
+"box": [
+387,
+699,
+271,
+267
+],
+"cap": "Counter Shoe C",
+"best": [
+[
+0.7567567567567568,
+"guide-shoe-counterweight-shoe-cast"
+],
+[
+0.75,
+"guide-shoe-counterweight-shoe"
+],
+[
+0.6842105263157895,
+"guide-shoe-counterweight-shoe-white"
+]
+]
+},
+{
+"page": 13,
+"n": 7,
+"box": [
+674,
+699,
+271,
+267
+],
+"cap": "Counter Shoe Liner (5mm)",
+"best": [
+[
+0.8627450980392157,
+"guide-shoe-counterweight-shoe-liner-5-mm"
+],
+[
+0.6521739130434783,
+"guide-shoe-counterweight-shoe-white"
+],
+[
+0.6486486486486487,
+"guide-shoe-kone-liner-9-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 8,
+"box": [
+962,
+699,
+271,
+267
+],
+"cap": "r Johnson Liner (10mm)",
+"best": [
+[
+0.9230769230769231,
+"guide-shoe-johnson-liner-10-mm"
+],
+[
+0.6285714285714286,
+"guide-shoe-kone-liner-9-mm"
+],
+[
+0.5853658536585366,
+"guide-shoe-orana-liner-5-9-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 9,
+"box": [
+1250,
+699,
+271,
+267
+],
+"cap": "Sebiem Liner (9mm, 16 mm)",
+"best": [
+[
+0.9523809523809523,
+"guide-shoe-sebiem-liner-9-16-mm"
+],
+[
+0.7804878048780488,
+"guide-shoe-imp-liner-5-9-16-mm"
+],
+[
+0.6666666666666666,
+"guide-shoe-liner-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 10,
+"box": [
+99,
+1087,
+271,
+266
+],
+"cap": "Orana Liner (5mm, 9mm, 16mm)",
+"best": [
+[
+0.8888888888888888,
+"guide-shoe-orana-liner-5-9-16-mm"
+],
+[
+0.6976744186046512,
+"guide-shoe-imp-liner-5-9-16-mm"
+],
+[
+0.5909090909090909,
+"guide-shoe-sebiem-liner-9-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 11,
+"box": [
+387,
+1087,
+271,
+266
+],
+"cap": "Liner 1) (16mm) (5",
+"best": [
+[
+0.8,
+"guide-shoe-liner-16-mm"
+],
+[
+0.6666666666666666,
+"guide-shoe-liner-9-mm-clear"
+],
+[
+0.6666666666666666,
+"guide-shoe-imp-liner-5-9-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 12,
+"box": [
+675,
+1087,
+270,
+266
+],
+"cap": "IMP Liner (5mm, 9mm, 16mm)",
+"best": [
+[
+0.8780487804878049,
+"guide-shoe-imp-liner-5-9-16-mm"
+],
+[
+0.7142857142857143,
+"guide-shoe-sebiem-liner-9-16-mm"
+],
+[
+0.6976744186046512,
+"guide-shoe-orana-liner-5-9-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 13,
+"box": [
+962,
+1087,
+271,
+266
+],
+"cap": "Liner 1) (9mm)",
+"best": [
+[
+0.9090909090909091,
+"guide-shoe-liner-16-mm"
+],
+[
+0.6923076923076923,
+"guide-shoe-kone-liner-9-mm"
+],
+[
+0.6666666666666666,
+"guide-shoe-liner-9-mm-clear"
+]
+]
+},
+{
+"page": 13,
+"n": 14,
+"box": [
+1250,
+1087,
+271,
+266
+],
+"cap": "Schindler Liner (9mm)",
+"best": [
+[
+0.9743589743589743,
+"guide-shoe-schindler-liner-9-mm"
+],
+[
+0.7058823529411765,
+"guide-shoe-kone-liner-9-mm"
+],
+[
+0.6666666666666666,
+"guide-shoe-sebiem-liner-9-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 15,
+"box": [
+99,
+1474,
+271,
+267
+],
+"cap": "Kone Liner (9mm)",
+"best": [
+[
+0.9655172413793104,
+"guide-shoe-kone-liner-9-mm"
+],
+[
+0.7058823529411765,
+"guide-shoe-schindler-liner-9-mm"
+],
+[
+0.6857142857142857,
+"guide-shoe-orana-liner-5-9-16-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 16,
+"box": [
+387,
+1474,
+271,
+267
+],
+"cap": "Liner (9mm)",
+"best": [
+[
+0.8,
+"guide-shoe-liner-16-mm"
+],
+[
+0.75,
+"guide-shoe-kone-liner-9-mm"
+],
+[
+0.72,
+"guide-shoe-liner-9-mm-clear"
+]
+]
+},
+{
+"page": 13,
+"n": 17,
+"box": [
+675,
+1474,
+270,
+267
+],
+"cap": "Liner (9mm)",
+"best": [
+[
+0.8,
+"guide-shoe-liner-16-mm"
+],
+[
+0.75,
+"guide-shoe-kone-liner-9-mm"
+],
+[
+0.72,
+"guide-shoe-liner-9-mm-clear"
+]
+]
+},
+{
+"page": 13,
+"n": 18,
+"box": [
+962,
+1474,
+271,
+267
+],
+"cap": "PVC Liner",
+"best": [
+[
+1.0,
+"guide-shoe-pvc-liner"
+],
+[
+0.5,
+"guide-shoe-liner-16-mm"
+],
+[
+0.5,
+"guide-shoe-kone-liner-9-mm"
+]
+]
+},
+{
+"page": 13,
+"n": 19,
+"box": [
+1250,
+1474,
+271,
+267
+],
+"cap": "Car Shoe",
+"best": [
+[
+1.0,
+"guide-shoe-car-shoe"
+],
+[
+0.5384615384615384,
+"guide-shoe-counterweight-shoe"
+],
+[
+0.45161290322580644,
+"guide-shoe-counterweight-shoe-cast"
+]
+]
+},
+{
+"page": 14,
+"n": 0,
+"box": [
+108,
+220,
+275,
+245
+],
+"cap": "Limit Switch + Bracket (NO / NC)",
+"best": [
+[
+1.0,
+"switchgear-limit-switch-bracket-no-nc"
+],
+[
+0.7346938775510204,
+"switchgear-cntd-limit-switch-no-and-nc"
+],
+[
+0.7,
+"switchgear-limit-switch-o"
+]
+]
+},
+{
+"page": 14,
+"n": 1,
+"box": [
+485,
+220,
+275,
+245
+],
+"cap": "CNTD Limit Switch (NO & NC)",
+"best": [
+[
+1.0,
+"switchgear-cntd-limit-switch-no-and-nc"
+],
+[
+0.7843137254901961,
+"switchgear-schmersal-limit-switch-no-and-nc"
+],
+[
+0.7843137254901961,
+"switchgear-honeywell-limit-switch-no-and-nc"
+]
+]
+},
+{
+"page": 14,
+"n": 2,
+"box": [
+859,
+220,
+275,
+245
+],
+"cap": "Schmersal Limit Switch (NO & NC)",
+"best": [
+[
+1.0,
+"switchgear-schmersal-limit-switch-no-and-nc"
+],
+[
+0.7857142857142857,
+"switchgear-honeywell-limit-switch-no-and-nc"
+],
+[
+0.7843137254901961,
+"switchgear-cntd-limit-switch-no-and-nc"
+]
+]
+},
+{
+"page": 14,
+"n": 3,
+"box": [
+1236,
+220,
+275,
+245
+],
+"cap": "Honeywell Limit Switch (NO & NC)",
+"best": [
+[
+1.0,
+"switchgear-honeywell-limit-switch-no-and-nc"
+],
+[
+0.7857142857142857,
+"switchgear-schmersal-limit-switch-no-and-nc"
+],
+[
+0.7843137254901961,
+"switchgear-cntd-limit-switch-no-and-nc"
+]
+]
+},
+{
+"page": 14,
+"n": 4,
+"box": [
+108,
+555,
+275,
+246
+],
+"cap": "OSG Limit Switch _\u2014_ )",
+"best": [
+[
+0.8888888888888888,
+"switchgear-osg-limit-switch-box"
+],
+[
+0.8648648648648649,
+"switchgear-osg-limit-switch-blue"
+],
+[
+0.8,
+"switchgear-limit-switch-o"
+]
+]
+},
+{
+"page": 14,
+"n": 5,
+"box": [
+485,
+555,
+275,
+246
+],
+"cap": "OSG Limit Switch ea \\",
+"best": [
+[
+0.9,
+"switchgear-osg-limit-switch-blue"
+],
+[
+0.8717948717948718,
+"switchgear-osg-limit-switch-box"
+],
+[
+0.7878787878787878,
+"switchgear-limit-switch-o"
+]
+]
+},
+{
+"page": 14,
+"n": 6,
+"box": [
+862,
+555,
+276,
+246
+],
+"cap": "Element Switch ~_ \\",
+"best": [
+[
+1.0,
+"switchgear-element-switch"
+],
+[
+0.7142857142857143,
+"switchgear-limit-switch-o"
+],
+[
+0.6206896551724138,
+"switchgear-safety-switch-o"
+]
+]
+},
+{
+"page": 14,
+"n": 7,
+"box": [
+1239,
+555,
+276,
+246
+],
+"cap": "Scissor Switch (O) Lp,",
+"best": [
+[
+0.9142857142857143,
+"switchgear-scissor-switch-o"
+],
+[
+0.6285714285714286,
+"switchgear-cargate-switch-o"
+],
+[
+0.6060606060606061,
+"switchgear-limit-switch-o"
+]
+]
+},
+{
+"page": 14,
+"n": 8,
+"box": [
+108,
+861,
+275,
+245
+],
+"cap": "Limit Switch (0)",
+"best": [
+[
+0.9285714285714286,
+"switchgear-limit-switch-o"
+],
+[
+0.7647058823529411,
+"switchgear-osg-limit-switch-box"
+],
+[
+0.7428571428571429,
+"switchgear-osg-limit-switch-blue"
+]
+]
+},
+{
+"page": 14,
+"n": 9,
+"box": [
+485,
+861,
+275,
+245
+],
+"cap": "Cargate Bracket + Roller",
+"best": [
+[
+1.0,
+"switchgear-cargate-bracket-roller"
+],
+[
+0.5789473684210527,
+"switchgear-cargate-switch-o"
+],
+[
+0.5128205128205128,
+"osg-osg-rubber-roller"
+]
+]
+},
+{
+"page": 14,
+"n": 10,
+"box": [
+862,
+861,
+276,
+245
+],
+"cap": "Cargate Switch (O)",
+"best": [
+[
+1.0,
+"switchgear-cargate-switch-o"
+],
+[
+0.7096774193548387,
+"switchgear-safety-switch-o"
+],
+[
+0.6875,
+"switchgear-scissor-switch-o"
+]
+]
+},
+{
+"page": 14,
+"n": 11,
+"box": [
+1239,
+861,
+276,
+245
+],
+"cap": "Safety Switch (0)",
+"best": [
+[
+0.9333333333333333,
+"switchgear-safety-switch-o"
+],
+[
+0.6451612903225806,
+"switchgear-cargate-switch-o"
+],
+[
+0.6206896551724138,
+"switchgear-limit-switch-o"
+]
+]
+},
+{
+"page": 14,
+"n": 12,
+"box": [
+99,
+1248,
+457,
+262
+],
+"cap": "OSG Regular \u2014_\u2014_\u2014_\u2014_\u2014_\u2014K\u2014X\u2014X\u2014X\u2014K\u00a7KR< SXK\u20acKEK\u2014xXKyryse| C=",
+"best": [
+[
+0.4074074074074074,
+"osg-osg-regular"
+],
+[
+0.36666666666666664,
+"osg-osg-rubber-roller"
+],
+[
+0.28125,
+"switchgear-osg-limit-switch-blue"
+]
+]
+},
+{
+"page": 14,
+"n": 13,
+"box": [
+576,
+1248,
+271,
+262
+],
+"cap": "OSG (DIA 200mm)",
+"best": [
+[
+0.5185185185185185,
+"osg-osg-200-mm-dia"
+],
+[
+0.4166666666666667,
+"osg-osg-regular"
+],
+[
+0.4,
+"osg-osg-double-groove"
+]
+]
+},
+{
+"page": 14,
+"n": 14,
+"box": [
+869,
+1248,
+358,
+262
+],
+"cap": "OSG Double Grove ee i... \"|",
+"best": [
+[
+0.8421052631578947,
+"osg-osg-double-groove"
+],
+[
+0.5161290322580645,
+"osg-osg-roller"
+],
+[
+0.47368421052631576,
+"osg-osg-rubber-roller"
+]
+]
+},
+{
+"page": 14,
+"n": 15,
+"box": [
+1254,
+1248,
+271,
+262
+],
+"cap": "OSG Roller \\..o.c-\"--\u2122!",
+"best": [
+[
+0.8333333333333334,
+"osg-osg-roller"
+],
+[
+0.6451612903225806,
+"osg-osg-rubber-roller"
+],
+[
+0.56,
+"osg-osg-regular"
+]
+]
+},
+{
+"page": 14,
+"n": 16,
+"box": [
+95,
+1589,
+406,
+262
+],
+"cap": "Diverter Pulley",
+"best": [
+[
+1.0,
+"osg-diverter-pulley"
+],
+[
+0.4375,
+"osg-osg-rubber-roller"
+],
+[
+0.43243243243243246,
+"switchgear-cargate-bracket-roller"
+]
+]
+},
+{
+"page": 14,
+"n": 17,
+"box": [
+524,
+1589,
+417,
+262
+],
+"cap": "Oil Tank & Collector",
+"best": [
+[
+1.0,
+"osg-oil-tank-and-collector"
+],
+[
+0.5,
+"osg-osg-roller"
+],
+[
+0.45714285714285713,
+"osg-osg-rubber-roller"
+]
+]
+},
+{
+"page": 14,
+"n": 18,
+"box": [
+960,
+1589,
+271,
+262
+],
+"cap": "Buffer Spring C",
+"best": [
+[
+0.9285714285714286,
+"osg-buffer-spring"
+],
+[
+0.4,
+"switchgear-safety-switch-o"
+],
+[
+0.37209302325581395,
+"switchgear-schmersal-limit-switch-no-and-nc"
+]
+]
+},
+{
+"page": 14,
+"n": 19,
+"box": [
+1247,
+1589,
+271,
+262
+],
+"cap": "OSG Rubber Roller",
+"best": [
+[
+1.0,
+"osg-osg-rubber-roller"
+],
+[
+0.7407407407407407,
+"osg-osg-roller"
+],
+[
+0.6470588235294118,
+"osg-osg-double-groove"
+]
+]
+},
+{
+"page": 15,
+"n": 0,
+"box": [
+237,
+268,
+271,
+267
+],
+"cap": "R Cam Coil (O)",
+"best": [
+[
+1.0,
+"rcam-r-cam-coil-o"
+],
+[
+0.9166666666666666,
+"rcam-r-cam-coil-j"
+],
+[
+0.88,
+"rcam-r-cam-coil-ex"
+]
+]
+},
+{
+"page": 15,
+"n": 1,
+"box": [
+719,
+268,
+271,
+267
+],
+"cap": "R Cam Coil (EX)",
+"best": [
+[
+1.0,
+"rcam-r-cam-coil-ex"
+],
+[
+0.88,
+"rcam-r-cam-coil-o"
+],
+[
+0.88,
+"rcam-r-cam-coil-j"
+]
+]
+},
+{
+"page": 15,
+"n": 2,
+"box": [
+1201,
+268,
+271,
+267
+],
+"cap": "R Cam Coil (J)",
+"best": [
+[
+1.0,
+"rcam-r-cam-coil-j"
+],
+[
+0.9166666666666666,
+"rcam-r-cam-coil-o"
+],
+[
+0.88,
+"rcam-r-cam-coil-ex"
+]
+]
+},
+{
+"page": 15,
+"n": 3,
+"box": [
+738,
+696,
+757,
+182
+],
+"cap": "Spring 11\" [OY \\",
+"best": [
+[
+0.8571428571428571,
+"collapsible-spring-11in"
+],
+[
+0.4827586206896552,
+"collapsible-ms-bearing-double"
+],
+[
+0.45454545454545453,
+"collapsible-ms-bearing"
+]
+]
+},
+{
+"page": 15,
+"n": 4,
+"box": [
+718,
+939,
+385,
+252
+],
+"cap": "Roller re",
+"best": [
+[
+0.8,
+"collapsible-roller"
+],
+[
+0.3076923076923077,
+"collapsible-ms-bearing-double"
+],
+[
+0.3,
+"rcam-r-cam-set-s"
+]
+]
+},
+{
+"page": 15,
+"n": 5,
+"box": [
+1126,
+939,
+393,
+252
+],
+"cap": "Gate Shoe \\ \\,",
+"best": [
+[
+1.0,
+"collapsible-gate-shoe"
+],
+[
+0.8571428571428571,
+"collapsible-gate-shoe-ms"
+],
+[
+0.8181818181818182,
+"collapsible-gate-shoe-pvc"
+]
+]
+},
+{
+"page": 15,
+"n": 6,
+"box": [
+718,
+1258,
+385,
+251
+],
+"cap": "Gate Shoe (PVC)",
+"best": [
+[
+1.0,
+"collapsible-gate-shoe-pvc"
+],
+[
+0.8181818181818182,
+"collapsible-gate-shoe"
+],
+[
+0.8,
+"collapsible-gate-shoe-ms"
+]
+]
+},
+{
+"page": 15,
+"n": 7,
+"box": [
+1126,
+1258,
+393,
+251
+],
+"cap": "Gate Shoe (MS)",
+"best": [
+[
+1.0,
+"collapsible-gate-shoe-ms"
+],
+[
+0.8571428571428571,
+"collapsible-gate-shoe"
+],
+[
+0.8,
+"collapsible-gate-shoe-pvc"
+]
+]
+},
+{
+"page": 15,
+"n": 8,
+"box": [
+102,
+1600,
+300,
+219
+],
+"cap": "MS Bearing",
+"best": [
+[
+1.0,
+"collapsible-ms-bearing"
+],
+[
+0.7407407407407407,
+"collapsible-ms-bearing-double"
+],
+[
+0.5263157894736842,
+"collapsible-spring-11in"
+]
+]
+},
+{
+"page": 15,
+"n": 9,
+"box": [
+440,
+1600,
+334,
+219
+],
+"cap": "MS Bearing",
+"best": [
+[
+1.0,
+"collapsible-ms-bearing"
+],
+[
+0.7407407407407407,
+"collapsible-ms-bearing-double"
+],
+[
+0.5263157894736842,
+"collapsible-spring-11in"
+]
+]
+},
+{
+"page": 15,
+"n": 10,
+"box": [
+836,
+1600,
+310,
+226
+],
+"cap": "Bottom Sil",
+"best": [
+[
+0.9523809523809523,
+"collapsible-bottom-sill"
+],
+[
+0.38095238095238093,
+"collapsible-door-handle"
+],
+[
+0.36363636363636365,
+"rcam-r-cam-coil-o"
+]
+]
+},
+{
+"page": 15,
+"n": 11,
+"box": [
+1208,
+1600,
+310,
+226
+],
+"cap": "Door Handle",
+"best": [
+[
+1.0,
+"collapsible-door-handle"
+],
+[
+0.4166666666666667,
+"rcam-r-cam-coil-ex"
+],
+[
+0.36363636363636365,
+"rcam-r-cam-set-s"
+]
+]
+}
+]
