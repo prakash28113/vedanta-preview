@@ -11,7 +11,9 @@ function setGroup(g) { group = g; $$(".chip2").forEach(c => c.setAttribute("aria
 $("#chips").addEventListener("click", e => { const c = e.target.closest(".chip2"); if (!c) return; setGroup(c.dataset.g); render(); c.scrollIntoView({block: "nearest", inline: "center", behavior: RM ? "auto" : "smooth"}); jump(); });
 const jump = () => { const t = $("#catalog").getBoundingClientRect().top + scrollY - 200; if (scrollY > t) scrollTo({top: t, behavior: RM ? "auto" : "smooth"}); };
 
-const card = p => `<article class="card"><div class="pic">${IMGS.has(p.id) ? `<img src="img/parts/${p.id}.webp" alt="${esc(p.name)}" loading="lazy">` : `<svg viewBox="0 0 120 120" role="img" aria-label="${esc(p.name)}">${window.partArt(p.name, p.variant)}</svg>`}<span class="code">${p.code}</span></div><div class="meta"><b>${esc(p.name)}</b><small>${esc(p.variant)}</small><button class="add" data-id="${p.id}">Add to enquiry</button></div></article>`;
+const TYPE = window.PART_TYPE || {};
+const photo = p => IMGS.has(p.id) ? p.id : IMGS.has(TYPE[p.id]) ? TYPE[p.id] : null;
+const card = p => `<article class="card"><div class="pic">${photo(p) ? `<img src="img/parts/${photo(p)}.webp" alt="${esc(p.name)}" loading="lazy">` : `<svg viewBox="0 0 120 120" role="img" aria-label="${esc(p.name)}">${window.partArt(p.name, p.variant)}</svg>`}<span class="code">${p.code}</span></div><div class="meta"><b>${esc(p.name)}</b><small>${esc(p.variant)}</small><button class="add" data-id="${p.id}">Add to enquiry</button></div></article>`;
 function render() {
  const terms = $("#q").value.toLowerCase().trim().split(/\s+/).filter(Boolean); let total = 0;
  const html = GROUPS.filter(g => group === "all" || g.id === group).map(g => {

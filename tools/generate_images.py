@@ -116,6 +116,7 @@ def describe(p):
     return f"an elevator spare part: {p['name']}"
 
 def prompt(p):
+    if p.get("_prompt"): return p["_prompt"]
     extra = f" Variant: {p['variant']}." if p["variant"] else ""
     return f"{STYLE} Subject: {describe(p)}.{extra}"
 
@@ -130,8 +131,12 @@ def main():
     ap.add_argument("--only", default="", help="comma-separated part ids")
     ap.add_argument("--redo", default="", help="comma-separated part ids to regenerate")
     ap.add_argument("--dry", action="store_true", help="print prompts only")
+    ap.add_argument("--groups", action="store_true", help="one photo per look-alike group (77 images, see tools/types.json) instead of one per part")
     a = ap.parse_args()
     parts = json.loads((ROOT / "tools" / "parts.json").read_text())
+    if a.groups:
+        types = json.loads((ROOT / "tools" / "types.json").read_text())
+        parts = [{"id": k, "name": v["desc"], "variant": "", "_prompt": v["prompt"]} for k, v in types.items()]
     want = set(filter(None, (a.only + "," + a.redo).split(",")))
     redo = set(filter(None, a.redo.split(",")))
     OUT.mkdir(parents=True, exist_ok=True)

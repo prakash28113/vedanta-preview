@@ -1,0 +1,769 @@
+{
+ "track-roller": {
+  "desc": "an elevator door hanger track roller: round polyurethane tyre about 60 mm diameter on a sealed steel ball bearing, with a threaded steel axle stud and hex nut",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door hanger track roller: round polyurethane tyre about 60 mm diameter on a sealed steel ball bearing, with a threaded steel axle stud and hex nut.",
+  "parts": [
+   "fermator-track-roller",
+   "synergy-track-roller",
+   "synergy-sill-roller",
+   "wittur-track-roller",
+   "wittur-bottom-roller",
+   "genesis-track-roller",
+   "schindler-track-roller",
+   "schindler-track-roller-white",
+   "johnson-track-roller",
+   "selcom-track-roller",
+   "2sg-track-roller",
+   "2sg-track-roller-white",
+   "other-door-trio-track-roller",
+   "other-door-manual-telescopic-track-roller",
+   "other-door-e-shine-track-roller",
+   "other-door-bst-track-roller",
+   "other-door-kone-track-roller",
+   "other-door-sebiem-track-roller",
+   "other-door-prolift-track-roller",
+   "other-door-otis-track-roller",
+   "other-door-otis-track-roller-heavy",
+   "other-door-ece-track-roller"
+  ]
+ },
+ "eccentric-roller": {
+  "desc": "an elevator door eccentric (up-thrust) roller: small polyurethane wheel on a ball bearing with an offset threaded steel stud and hex nut for adjustment",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door eccentric (up-thrust) roller: small polyurethane wheel on a ball bearing with an offset threaded steel stud and hex nut for adjustment.",
+  "parts": [
+   "fermator-car-eccentric-roller",
+   "fermator-landing-eccentric-roller",
+   "synergy-eccentric-roller",
+   "genesis-eccentric-roller",
+   "johnson-eccentric-roller",
+   "selcom-eccentric-roller",
+   "2sg-eccentric-roller",
+   "other-door-trio-eccentric-roller",
+   "other-door-bst-eccentric-roller",
+   "other-door-kone-eccentric-roller",
+   "other-door-otis-eccentric-roller",
+   "other-door-ece-eccentric-roller"
+  ]
+ },
+ "rope-roller": {
+  "desc": "an elevator door rope pulley: grooved polyamide pulley wheel with a centre ball bearing and a short steel axle",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door rope pulley: grooved polyamide pulley wheel with a centre ball bearing and a short steel axle.",
+  "parts": [
+   "fermator-car-rope-roller",
+   "fermator-landing-rope-roller",
+   "synergy-rope-roller",
+   "wittur-rope-roller",
+   "genesis-rope-roller",
+   "genesis-car-rope-pulley",
+   "selcom-rope-roller",
+   "selcom-car-rope-pulley",
+   "2sg-rope-roller",
+   "2sg-rope-pulley",
+   "other-door-trio-rope-roller",
+   "other-door-manual-telescopic-rope-pulley",
+   "other-door-kone-rope-roller"
+  ]
+ },
+ "belt-lock": {
+  "desc": "an elevator door belt clamp: black zinc-plated steel bracket with screws that clamps a toothed timing belt to the door hanger",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door belt clamp: black zinc-plated steel bracket with screws that clamps a toothed timing belt to the door hanger.",
+  "parts": [
+   "fermator-belt-lock-2-screw",
+   "fermator-belt-lock-4-screw",
+   "fermator-belt-lock-eagle",
+   "fermator-belt-tightening-knob",
+   "synergy-belt-lock"
+  ]
+ },
+ "motor-pulley": {
+  "desc": "an elevator door motor timing pulley: black toothed belt pulley with a bored hub and keyway/set screw",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door motor timing pulley: black toothed belt pulley with a bored hub and keyway/set screw.",
+  "parts": [
+   "fermator-magnetic-motor-pulley",
+   "fermator-pm-motor-pulley-htd",
+   "fermator-pm-motor-pulley-eagle",
+   "fermator-arkel-motor-pulley-key-way",
+   "fermator-arkel-motor-pulley-d-shaft",
+   "wittur-motor-pulley"
+  ]
+ },
+ "belt-m5": {
+  "desc": "a roll of black rubber elevator door timing belt with fine teeth, steel reinforced",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a roll of black rubber elevator door timing belt with fine teeth, steel reinforced.",
+  "parts": [
+   "fermator-belt-m5-htd",
+   "fermator-belt-m5-eagle",
+   "synergy-belt-m8",
+   "wittur-belt-m5",
+   "genesis-belt-m8",
+   "selcom-belt-m8"
+  ]
+ },
+ "idle-pulley": {
+  "desc": "an elevator door operator idler pulley: toothed timing-belt pulley in grey plastic with a bearing and mounting bolt",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door operator idler pulley: toothed timing-belt pulley in grey plastic with a bearing and mounting bolt.",
+  "parts": [
+   "fermator-idle-pulley",
+   "fermator-belt-reduction-pulley",
+   "fermator-door-hanger-pulley",
+   "synergy-idle-pulley",
+   "wittur-idle-pulley",
+   "schindler-belt-pulley"
+  ]
+ },
+ "hanger-clip": {
+  "desc": "a small zinc-plated pressed steel clip for an elevator door hanger",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a small zinc-plated pressed steel clip for an elevator door hanger.",
+  "parts": [
+   "fermator-retainer-clamp",
+   "fermator-spring-clamp",
+   "fermator-hanger-clip"
+  ]
+ },
+ "wire-rope": {
+  "desc": "a coil of steel wire rope",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a coil of steel wire rope.",
+  "parts": [
+   "fermator-wire-rope",
+   "wire-rope-wire-rope"
+  ]
+ },
+ "door-shoe": {
+  "desc": "an elevator door sill guide shoe (door gib): moulded nylon slider block with a steel mounting plate and screw",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door sill guide shoe (door gib): moulded nylon slider block with a steel mounting plate and screw.",
+  "parts": [
+   "fermator-door-shoe",
+   "fermator-door-shoe-heavy",
+   "fermator-door-shoe-butterfly",
+   "synergy-door-shoe-co",
+   "synergy-door-shoe-tc",
+   "wittur-door-shoe-cap",
+   "wittur-door-shoe",
+   "wittur-door-spacer",
+   "wittur-door-shoe-core",
+   "genesis-door-shoe-yellow",
+   "genesis-door-shoe-white",
+   "schindler-door-shoe-car",
+   "schindler-door-shoe-landing",
+   "johnson-door-shoe",
+   "selcom-door-shoe",
+   "2sg-door-shoe-co",
+   "2sg-door-shoe-tc",
+   "other-door-trio-door-shoe",
+   "other-door-manual-telescopic-door-shoe",
+   "other-door-kone-door-shoe",
+   "other-door-prolift-door-shoe",
+   "other-door-otis-door-shoe",
+   "other-door-simetic-door-shoe",
+   "collapsible-gate-shoe",
+   "collapsible-gate-shoe-pvc",
+   "collapsible-gate-shoe-ms"
+  ]
+ },
+ "rope-lock-pin": {
+  "desc": "a short brass-plated steel pin",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a short brass-plated steel pin.",
+  "parts": [
+   "fermator-rope-lock-pin"
+  ]
+ },
+ "d-lock": {
+  "desc": "an elevator landing door interlock (D-lock): steel and plastic lock body with a hook latch and electrical contact, zinc plated",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator landing door interlock (D-lock): steel and plastic lock body with a hook latch and electrical contact, zinc plated.",
+  "parts": [
+   "fermator-d-lock",
+   "fermator-d-lock-golden",
+   "synergy-d-lock",
+   "genesis-d-lock",
+   "selcom-d-lock"
+  ]
+ },
+ "auto-door-key": {
+  "desc": "an elevator landing door triangular emergency release key: T-shaped metal key with a triangular socket",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator landing door triangular emergency release key: T-shaped metal key with a triangular socket.",
+  "parts": [
+   "fermator-auto-door-key",
+   "fermator-auto-door-key-rose-gold",
+   "fermator-auto-door-key-golden"
+  ]
+ },
+ "d-lock-rod": {
+  "desc": "an elevator door D-lock release rod: bent steel wire rod with a black plastic end and a small bracket",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door D-lock release rod: bent steel wire rod with a black plastic end and a small bracket.",
+  "parts": [
+   "fermator-d-lock-rod"
+  ]
+ },
+ "coupler-knife": {
+  "desc": "an elevator car door coupler (clutch): black steel two-vane assembly with pivot links and rollers that engages the landing door lock",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator car door coupler (clutch): black steel two-vane assembly with pivot links and rollers that engages the landing door lock.",
+  "parts": [
+   "fermator-coupler-spacer-pad",
+   "fermator-coupler-centre-pad",
+   "fermator-coupler-lock-clamp",
+   "fermator-coupler-security-retainer-pad",
+   "fermator-coupler-hammer",
+   "synergy-coupler",
+   "synergy-coupler-knife",
+   "wittur-coupler",
+   "other-door-bst-coupler"
+  ]
+ },
+ "auto-door-cam": {
+  "desc": "an elevator retiring cam (door cam) assembly: long zinc-plated steel cam plate with linkage arms and a small motor or solenoid",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator retiring cam (door cam) assembly: long zinc-plated steel cam plate with linkage arms and a small motor or solenoid.",
+  "parts": [
+   "fermator-auto-door-cam-new",
+   "fermator-auto-door-cam-aluminium",
+   "fermator-auto-door-cam",
+   "fermator-auto-door-cam-anti-bending",
+   "fermator-auto-door-cam-heavy",
+   "rcam-r-cam-set-o",
+   "rcam-r-cam-set-j",
+   "rcam-r-cam-set-s",
+   "rcam-r-cam-set-imp",
+   "rcam-r-cam-set-ex"
+  ]
+ },
+ "mechanical-lock": {
+  "desc": "an elevator landing door mechanical lock assembly: zinc-plated steel plate with a hook latch, roller and spring",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator landing door mechanical lock assembly: zinc-plated steel plate with a hook latch, roller and spring.",
+  "parts": [
+   "fermator-mechanical-lock-full-set",
+   "fermator-mechanical-lock",
+   "synergy-mechanical-lock",
+   "genesis-mechanical-lock",
+   "selcom-mechanical-lock"
+  ]
+ },
+ "coupler-lock-clamp": {
+  "desc": "a small zinc-plated pressed steel elevator door lock component with holes and a bent tab",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a small zinc-plated pressed steel elevator door lock component with holes and a bent tab.",
+  "parts": [
+   "fermator-spring-catcher",
+   "fermator-security-retainer",
+   "fermator-lock-stopper"
+  ]
+ },
+ "gate-lock-roller": {
+  "desc": "an elevator landing door lock roller: small rubber roller on a ball bearing with a threaded steel pin",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator landing door lock roller: small rubber roller on a ball bearing with a threaded steel pin.",
+  "parts": [
+   "fermator-gate-lock-roller",
+   "synergy-gate-lock-roller",
+   "wittur-gate-lock-roller",
+   "genesis-gate-lock-roller",
+   "selcom-gate-lock-roller"
+  ]
+ },
+ "re-closing-spring": {
+  "desc": "an elevator door closing tension spring with hook ends",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door closing tension spring with hook ends.",
+  "parts": [
+   "fermator-spring",
+   "wittur-spring",
+   "wittur-re-closing-spring",
+   "johnson-spring",
+   "other-door-simetic-spring",
+   "collapsible-spring-11in"
+  ]
+ },
+ "contact-switch": {
+  "desc": "an elevator door contact switch: clear polycarbonate switch body with silver contacts and a black plastic contact blade (bridge)",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door contact switch: clear polycarbonate switch body with silver contacts and a black plastic contact blade (bridge).",
+  "parts": [
+   "fermator-contact-switch-u-type",
+   "fermator-contact-switch-v-type",
+   "fermator-contact-switch-suns",
+   "fermator-contact-switch-car",
+   "fermator-contact-switch-landing",
+   "synergy-contact-switch",
+   "wittur-contact-switch",
+   "genesis-contact-switch",
+   "schindler-contact-switch",
+   "johnson-contact-switch",
+   "selcom-contact-switch-type-1",
+   "selcom-contact-switch-type-2",
+   "other-door-kone-contact-switch"
+  ]
+ },
+ "induction-motor": {
+  "desc": "a small elevator door operator electric motor with a pulley",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a small elevator door operator electric motor with a pulley.",
+  "parts": [
+   "fermator-induction-motor",
+   "fermator-pm-motor"
+  ]
+ },
+ "door-drive": {
+  "desc": "an elevator door operator drive: small electric motor with a gearbox and an electronic control board",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door operator drive: small electric motor with a gearbox and an electronic control board.",
+  "parts": [
+   "fermator-door-drive-vf5",
+   "fermator-door-drive-24-v-dc",
+   "fermator-door-drive",
+   "synergy-drive-motor-set",
+   "wittur-drive-and-motor"
+  ]
+ },
+ "hanger-bolt": {
+  "desc": "an elevator door hanger bolt: threaded steel bolt with an eccentric head and nuts",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator door hanger bolt: threaded steel bolt with an eccentric head and nuts.",
+  "parts": [
+   "fermator-door-hanger-bolt",
+   "synergy-car-hanger-bolt",
+   "synergy-landing-hanger-bolt",
+   "genesis-hanger-bolt",
+   "2sg-arm-link",
+   "2sg-door-hanger-bolt",
+   "other-door-bst-hanger-bolt"
+  ]
+ },
+ "buffer-rubber": {
+  "desc": "a small black rubber buffer stopper for an elevator door with a threaded mounting stud",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a small black rubber buffer stopper for an elevator door with a threaded mounting stud.",
+  "parts": [
+   "fermator-buffer-rubber"
+  ]
+ },
+ "encoder": {
+  "desc": "a small rotary encoder with a cable and connector",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a small rotary encoder with a cable and connector.",
+  "parts": [
+   "fermator-encoder"
+  ]
+ },
+ "bottom-sill": {
+  "desc": "an extruded aluminium elevator door sill with grooves",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an extruded aluminium elevator door sill with grooves.",
+  "parts": [
+   "fermator-bottom-sill-tc",
+   "fermator-bottom-sill-co",
+   "synergy-bottom-sill",
+   "2sg-bottom-sill",
+   "collapsible-bottom-sill"
+  ]
+ },
+ "co-door": {
+  "desc": "an elevator automatic door panel in brushed stainless steel",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator automatic door panel in brushed stainless steel.",
+  "parts": [
+   "fermator-co-door",
+   "fermator-glass-door",
+   "fermator-tc-door"
+  ]
+ },
+ "landing-header": {
+  "desc": "an elevator automatic door hanger header: long steel track with hanger plates, rollers and drive belt",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator automatic door hanger header: long steel track with hanger plates, rollers and drive belt.",
+  "parts": [
+   "fermator-landing-header",
+   "fermator-car-header",
+   "synergy-landing-header",
+   "synergy-car-header"
+  ]
+ },
+ "pu-bolt-cap": {
+  "desc": "a small white polyurethane bush or stopper",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a small white polyurethane bush or stopper.",
+  "parts": [
+   "synergy-double-mould-bush",
+   "synergy-pu-bolt-cap",
+   "synergy-pu-stopper"
+  ]
+ },
+ "6301-roller": {
+  "desc": "a small elevator door roller: white nylon wheel moulded around a 6301 ball bearing",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a small elevator door roller: white nylon wheel moulded around a 6301 ball bearing.",
+  "parts": [
+   "schindler-6301-roller"
+  ]
+ },
+ "escalator-step-roller": {
+  "desc": "an escalator step roller: solid polyurethane wheel about 70 mm diameter and 25 mm wide on a steel ball bearing",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an escalator step roller: solid polyurethane wheel about 70 mm diameter and 25 mm wide on a steel ball bearing.",
+  "parts": [
+   "schindler-escalator-step-roller-70x25"
+  ]
+ },
+ "handrail-roller": {
+  "desc": "an escalator handrail drive roller: wide rubber-tyred wheel with a sealed bearing",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an escalator handrail drive roller: wide rubber-tyred wheel with a sealed bearing.",
+  "parts": [
+   "schindler-escalator-handrail-roller"
+  ]
+ },
+ "v-belt": {
+  "desc": "a black rubber V-belt loop",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a black rubber V-belt loop.",
+  "parts": [
+   "schindler-v-belt-8x900"
+  ]
+ },
+ "counterweight-shoe-liner": {
+  "desc": "an elevator guide shoe liner (gib): moulded nylon U-channel insert",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator guide shoe liner (gib): moulded nylon U-channel insert.",
+  "parts": [
+   "selcom-door-shoe-liner",
+   "guide-shoe-counterweight-shoe-liner-5-mm",
+   "guide-shoe-johnson-liner-10-mm",
+   "guide-shoe-sebiem-liner-9-16-mm",
+   "guide-shoe-orana-liner-5-9-16-mm",
+   "guide-shoe-liner-16-mm",
+   "guide-shoe-imp-liner-5-9-16-mm",
+   "guide-shoe-liner-9-mm-yellow",
+   "guide-shoe-schindler-liner-9-mm",
+   "guide-shoe-kone-liner-9-mm",
+   "guide-shoe-liner-9-mm-orange",
+   "guide-shoe-liner-9-mm-clear",
+   "guide-shoe-pvc-liner"
+  ]
+ },
+ "gate-lock": {
+  "desc": "an elevator collapsible gate lock assembly: vertical steel rod mechanism with a lever arm and an electrical contact box on a base plate",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator collapsible gate lock assembly: vertical steel rod mechanism with a lever arm and an electrical contact box on a base plate.",
+  "parts": [
+   "gate-lock-gate-lock-o",
+   "gate-lock-gate-lock-ex",
+   "gate-lock-gate-lock-imp",
+   "gate-lock-gate-lock-bbl"
+  ]
+ },
+ "junction-box": {
+  "desc": "an elevator car-top inspection box: yellow and black steel enclosure with red emergency stop, push buttons and sockets",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator car-top inspection box: yellow and black steel enclosure with red emergency stop, push buttons and sockets.",
+  "parts": [
+   "electric-junction-box-3tp-4tp-5tp-6tp",
+   "electric-inspection-junction-box",
+   "electric-inspection-box"
+  ]
+ },
+ "pit-switch": {
+  "desc": "an elevator pit stop switch: yellow box with a red mushroom emergency stop button",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator pit stop switch: yellow box with a red mushroom emergency stop button.",
+  "parts": [
+   "electric-pit-switch"
+  ]
+ },
+ "auto-attendant-lock": {
+  "desc": "a small chrome key switch lock with two keys",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a small chrome key switch lock with two keys.",
+  "parts": [
+   "electric-auto-attendant-lock"
+  ]
+ },
+ "emergency-alarm": {
+  "desc": "an elevator emergency alarm bell unit: stainless steel speaker grille box with battery",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator emergency alarm bell unit: stainless steel speaker grille box with battery.",
+  "parts": [
+   "electric-emergency-alarm-with-battery"
+  ]
+ },
+ "fireman": {
+  "desc": "an elevator fireman's switch box: red steel box with a 'break glass' window and a key switch",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator fireman's switch box: red steel box with a 'break glass' window and a key switch.",
+  "parts": [
+   "electric-fireman-s-switch-ss",
+   "electric-fireman-s-switch-ms",
+   "electric-fireman-s-switch-box"
+  ]
+ },
+ "reed-switch": {
+  "desc": "an elevator magnetic reed switch: plastic cylindrical sensor body with a two-core cable",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator magnetic reed switch: plastic cylindrical sensor body with a two-core cable.",
+  "parts": [
+   "electric-bi-stable-reed-switch",
+   "electric-pencil-reed-switch-no",
+   "electric-pencil-reed-switch-nc",
+   "electric-pencil-reed-switch-no-and-nc",
+   "electric-box-reed-switch"
+  ]
+ },
+ "photoelectric": {
+  "desc": "an orange U-shaped (fork) photoelectric slot sensor with a grey cable",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an orange U-shaped (fork) photoelectric slot sensor with a grey cable.",
+  "parts": [
+   "electric-photoelectric-switch-npn-pnp"
+  ]
+ },
+ "magnet-tray": {
+  "desc": "an elevator shaft mounting bracket: slotted zinc-plated steel strip with bolts",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator shaft mounting bracket: slotted zinc-plated steel strip with bolts.",
+  "parts": [
+   "electric-reed-patta",
+   "electric-reed-patti-set",
+   "electric-limit-patta",
+   "electric-j-bolt-patta",
+   "electric-magnet-patta-set",
+   "electric-magnet-tray",
+   "electric-pencil-reed-bracket"
+  ]
+ },
+ "lamp-grill": {
+  "desc": "an elevator pit lamp protective wire cage",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator pit lamp protective wire cage.",
+  "parts": [
+   "electric-lamp-grill"
+  ]
+ },
+ "magnet": {
+  "desc": "a rectangular black ferrite magnet block",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a rectangular black ferrite magnet block.",
+  "parts": [
+   "electric-magnet-40x25x10"
+  ]
+ },
+ "weco-door-sensor": {
+  "desc": "an elevator light curtain door sensor: two long slim black aluminium sensor bars with cables",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator light curtain door sensor: two long slim black aluminium sensor bars with cables.",
+  "parts": [
+   "electric-weco-door-sensor"
+  ]
+ },
+ "hooter": {
+  "desc": "a black cylindrical electronic hooter siren with mounting bracket",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a black cylindrical electronic hooter siren with mounting bracket.",
+  "parts": [
+   "electric-hooter-12-v-24-v"
+  ]
+ },
+ "speaker": {
+  "desc": "a 4 inch round loudspeaker with gold coloured frame",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a 4 inch round loudspeaker with gold coloured frame.",
+  "parts": [
+   "electric-4in-speaker"
+  ]
+ },
+ "door-announcer": {
+  "desc": "a small beige wall-mounted voice announcer box with a speaker grille",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a small beige wall-mounted voice announcer box with a speaker grille.",
+  "parts": [
+   "electric-door-announcer"
+  ]
+ },
+ "trunking": {
+  "desc": "a length of grey PVC cable trunking with lid",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a length of grey PVC cable trunking with lid.",
+  "parts": [
+   "cables-pvc-trunking-30x35",
+   "cables-pvc-trunking-45x45"
+  ]
+ },
+ "round-cable": {
+  "desc": "a coil of electrical cable",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a coil of electrical cable.",
+  "parts": [
+   "cables-ribbon-wire",
+   "cables-round-cable-0-50-sq-mm-x-4-core",
+   "cables-wire-bundle-0-50-sq-mm",
+   "cables-telephone-cable-12-core-7-38"
+  ]
+ },
+ "travelling-cable": {
+  "desc": "a coil of flat or round black elevator travelling cable with multicoloured cores visible at the end",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a coil of flat or round black elevator travelling cable with multicoloured cores visible at the end.",
+  "parts": [
+   "cables-travelling-cable-0-50-x-12-core",
+   "cables-travelling-cable-flat-0-50-0-75-x-4-12-core"
+  ]
+ },
+ "cable-hanger": {
+  "desc": "an orange moulded PVC elevator travelling cable hanger with slots",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an orange moulded PVC elevator travelling cable hanger with slots.",
+  "parts": [
+   "cables-pvc-cable-hanger-small",
+   "cables-pvc-cable-hanger-big",
+   "cables-ms-flat-cable-hanger"
+  ]
+ },
+ "forged-clip": {
+  "desc": "elevator guide rail clips: forged steel rail clamp with bolt and nut",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: elevator guide rail clips: forged steel rail clamp with bolt and nut.",
+  "parts": [
+   "guide-clip-forged-clip",
+   "guide-clip-guide-clip-set-sheet-metal",
+   "guide-clip-guide-clip-shaping"
+  ]
+ },
+ "anchor-fastener": {
+  "desc": "a zinc-plated steel anchor fastener bolt with sleeve, nut and washer",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a zinc-plated steel anchor fastener bolt with sleeve, nut and washer.",
+  "parts": [
+   "guide-clip-anchor-fastener-12x100-16x100-mm"
+  ]
+ },
+ "rope-sturdy-clamp": {
+  "desc": "an orange painted elevator rope clamp block with bolts",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an orange painted elevator rope clamp block with bolts.",
+  "parts": [
+   "wire-rope-rope-sturdy-clamp"
+  ]
+ },
+ "bulldog-clip": {
+  "desc": "galvanised wire rope bulldog grips (U-bolt clips) in several sizes",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: galvanised wire rope bulldog grips (U-bolt clips) in several sizes.",
+  "parts": [
+   "wire-rope-bulldog-clip"
+  ]
+ },
+ "thimble": {
+  "desc": "a galvanised steel wire rope thimble",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a galvanised steel wire rope thimble.",
+  "parts": [
+   "wire-rope-thimble"
+  ]
+ },
+ "i-bolt-thimble": {
+  "desc": "an elevator rope termination: threaded steel rod with an eye and a compression spring",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator rope termination: threaded steel rod with an eye and a compression spring.",
+  "parts": [
+   "wire-rope-i-bolt-thimble-casting",
+   "wire-rope-i-bolt-thimble-sheet-metal",
+   "wire-rope-i-bolt-thimble-welding"
+  ]
+ },
+ "machine-rubber-pad": {
+  "desc": "a thick black rubber anti-vibration pad with mounting holes",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a thick black rubber anti-vibration pad with mounting holes.",
+  "parts": [
+   "wire-rope-machine-rubber-pad-3x6",
+   "wire-rope-machine-rubber-pad-3x3"
+  ]
+ },
+ "cam-coil": {
+  "desc": "an elevator retiring cam solenoid coil: cylindrical copper coil wrapped in brown insulating tape with a label",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator retiring cam solenoid coil: cylindrical copper coil wrapped in brown insulating tape with a label.",
+  "parts": [
+   "rcam-r-cam-coil-o",
+   "rcam-r-cam-coil-ex",
+   "rcam-r-cam-coil-j"
+  ]
+ },
+ "guide-shoe": {
+  "desc": "an elevator sliding guide shoe: cast steel holder with a nylon liner channel that runs on the T-guide rail",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator sliding guide shoe: cast steel holder with a nylon liner channel that runs on the T-guide rail.",
+  "parts": [
+   "guide-shoe-guide-shoe-car-9-10-16-mm",
+   "guide-shoe-counterweight-shoe",
+   "guide-shoe-guide-shoe-imp-9-10-16-mm",
+   "guide-shoe-hydraulic-guide-shoe-9-16-mm",
+   "guide-shoe-guide-shoe-bracket-type-9-16-mm",
+   "guide-shoe-counterweight-shoe-cast",
+   "guide-shoe-counterweight-shoe-white",
+   "guide-shoe-car-shoe"
+  ]
+ },
+ "limit-switch": {
+  "desc": "an industrial roller-lever limit switch: metal body with a pivoting arm and a black rubber roller",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an industrial roller-lever limit switch: metal body with a pivoting arm and a black rubber roller.",
+  "parts": [
+   "switchgear-limit-switch-bracket-no-nc",
+   "switchgear-cntd-limit-switch-no-and-nc",
+   "switchgear-schmersal-limit-switch-no-and-nc",
+   "switchgear-honeywell-limit-switch-no-and-nc",
+   "switchgear-limit-switch-o"
+  ]
+ },
+ "osg": {
+  "desc": "an elevator overspeed governor: grooved cast iron sheave about 200 mm diameter with centrifugal flyweights, mounted on a grey painted steel base with a trip switch",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator overspeed governor: grooved cast iron sheave about 200 mm diameter with centrifugal flyweights, mounted on a grey painted steel base with a trip switch.",
+  "parts": [
+   "switchgear-osg-limit-switch-blue",
+   "switchgear-osg-limit-switch-box",
+   "osg-osg-regular",
+   "osg-osg-200-mm-dia"
+  ]
+ },
+ "scissor-switch": {
+  "desc": "an elevator shaft safety switch: zinc-plated steel box with a lever arm and roller",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator shaft safety switch: zinc-plated steel box with a lever arm and roller.",
+  "parts": [
+   "switchgear-element-switch",
+   "switchgear-scissor-switch-o",
+   "switchgear-cargate-bracket-roller",
+   "switchgear-cargate-switch-o",
+   "switchgear-safety-switch-o"
+  ]
+ },
+ "osg-double-groove": {
+  "desc": "an elevator overspeed governor with a double-groove cast sheave, yellow painted, mounted on a steel base frame with a centrifugal flyweight mechanism",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator overspeed governor with a double-groove cast sheave, yellow painted, mounted on a steel base frame with a centrifugal flyweight mechanism.",
+  "parts": [
+   "osg-osg-double-groove"
+  ]
+ },
+ "osg-rubber-roller": {
+  "desc": "an elevator overspeed governor tension roller: grooved rubber-lined pulley wheel with a steel bearing hub",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator overspeed governor tension roller: grooved rubber-lined pulley wheel with a steel bearing hub.",
+  "parts": [
+   "osg-osg-roller",
+   "osg-osg-rubber-roller"
+  ]
+ },
+ "diverter-pulley": {
+  "desc": "an elevator diverter sheave: large cast iron grooved pulley wheel with spokes and a central bearing hub, painted yellow",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator diverter sheave: large cast iron grooved pulley wheel with spokes and a central bearing hub, painted yellow.",
+  "parts": [
+   "osg-diverter-pulley"
+  ]
+ },
+ "oil-tank": {
+  "desc": "an elevator counterweight guide rail oil can collector: small white plastic oil tank with a felt wick holder and mounting bracket",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator counterweight guide rail oil can collector: small white plastic oil tank with a felt wick holder and mounting bracket.",
+  "parts": [
+   "osg-oil-tank-and-collector"
+  ]
+ },
+ "buffer-spring": {
+  "desc": "an elevator pit buffer: heavy coil spring in black steel welded to a square steel base plate",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: an elevator pit buffer: heavy coil spring in black steel welded to a square steel base plate.",
+  "parts": [
+   "osg-buffer-spring"
+  ]
+ },
+ "roller": {
+  "desc": "a collapsible gate track roller: grooved steel wheel with a vertical bolt",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a collapsible gate track roller: grooved steel wheel with a vertical bolt.",
+  "parts": [
+   "collapsible-roller"
+  ]
+ },
+ "ms-bearing": {
+  "desc": "a steel ball bearing roller wheel for a collapsible gate",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a steel ball bearing roller wheel for a collapsible gate.",
+  "parts": [
+   "collapsible-ms-bearing",
+   "collapsible-ms-bearing-double"
+  ]
+ },
+ "door-handle": {
+  "desc": "a blue powder-coated steel pull handle",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a blue powder-coated steel pull handle.",
+  "parts": [
+   "collapsible-door-handle"
+  ]
+ },
+ "fan": {
+  "desc": "a 12 inch axial ventilation fan with a wire guard",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a 12 inch axial ventilation fan with a wire guard.",
+  "parts": [
+   "fan-fan-12in"
+  ]
+ },
+ "blower": {
+  "desc": "a cross-flow tangential blower fan for an elevator car roof",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a cross-flow tangential blower fan for an elevator car roof.",
+  "parts": [
+   "fan-blower-300-mm"
+  ]
+ },
+ "blower-grill": {
+  "desc": "a black plastic ventilation fan grille cover",
+  "prompt": "Professional e-commerce catalogue product photograph, single object centred, three-quarter view, isolated on a seamless pure white background, soft even studio lighting, subtle contact shadow, sharp focus, realistic materials, no text, no logo, no watermark, no hands, no people. Subject: a black plastic ventilation fan grille cover.",
+  "parts": [
+   "fan-fan-grill-round",
+   "fan-fan-grill-square",
+   "fan-blower-grill"
+  ]
+ }
+}
