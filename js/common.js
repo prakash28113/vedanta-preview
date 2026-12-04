@@ -47,7 +47,7 @@ window.VD = (() => {
    try { const r = await fetch("https://api.web3forms.com/submit", {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({access_key: SITE.web3formsKey, subject, from_name: "Website enquiry", message: text})});
     const j = await r.json(); if (j.success) { out.innerHTML = "<b>Thank you. Your enquiry has reached our team.</b> We'll call you back shortly."; form.reset(); return true; } } catch {} }
   const mail = `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
-  out.innerHTML = `<b>Your enquiry is ready.</b> Send it from your email app, or copy it and send it any way you like. You can also call +91 77020 01596.<pre></pre><div class="acts"><a class="btn gold sm" href="${mail}">Open email app</a><button type="button" class="btn line sm cp">Copy enquiry</button></div>`;
+  out.innerHTML = `<b>Your enquiry is ready.</b> Send it from your email app, or copy it and send it any way you like. You can also <a href="https://wa.me/917702001596" target="_blank" rel="noopener">message us on WhatsApp</a>.<pre></pre><div class="acts"><a class="btn gold sm" href="${mail}">Open email app</a><button type="button" class="btn line sm cp">Copy enquiry</button></div>`;
   out.querySelector("pre").textContent = text;
   out.querySelector(".cp").onclick = async e => { try { await navigator.clipboard.writeText(text); e.target.textContent = "Copied"; } catch { e.target.textContent = "Select the text above to copy"; } };
   return false;
