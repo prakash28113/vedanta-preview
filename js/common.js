@@ -42,10 +42,17 @@ window.VD = (() => {
  if (tp) tp.innerHTML = TOPICS.map((t, i) => `<label class="tp"><input type="radio" name="topic" value="${esc(t)}"${i === (document.body.dataset.page === "parts" ? 0 : 1) ? " checked" : ""}><span>${esc(t)}</span></label>`).join("");
  $$("[data-topic]").forEach(a => a.addEventListener("click", () => { const r = $(`#topics input[value="${a.dataset.topic}"]`); if (r) r.checked = true; }));
  function validate(f) { let ok = true; f.querySelectorAll("[required]").forEach(i => { const bad = !i.value.trim() || (i.type === "tel" && i.value.replace(/\D/g, "").length < 10); i.classList.toggle("invalid", bad); if (bad && ok) { i.focus(); ok = false; } }); return ok; }
- async function deliver(subject, text, out, form) {
-  if (SITE.web3formsKey) { out.textContent = "Sending…";
+ async function deliver(subject, text, out, form, d) {
+  const ok = () => { out.innerHTML = "<b>Thank you. Your enquiry has reached our team.</b> We'll call you back shortly."; form.reset(); return true; };
+  const btn = form.querySelector("button[type=submit]"); if (btn) btn.disabled = true; out.textContent = "Sending…";
+  try { if (location.protocol.startsWith("http")) {
+    const body = new URLSearchParams({"form-name": "enquiry", subject, topic: d.topic || "", name: d.name || "", phone: d.phone || "", company: d.company || "", email: d.email || "", message: text, "bot-field": d["bot-field"] || ""});
+    const r = await fetch("/", {method: "POST", headers: {"Content-Type": "application/x-www-form-urlencoded"}, body: body.toString()});
+    if (r.ok) { if (btn) btn.disabled = false; return ok(); } } } catch {}
+  if (SITE.web3formsKey) {
    try { const r = await fetch("https://api.web3forms.com/submit", {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({access_key: SITE.web3formsKey, subject, from_name: "Website enquiry", message: text})});
-    const j = await r.json(); if (j.success) { out.innerHTML = "<b>Thank you. Your enquiry has reached our team.</b> We'll call you back shortly."; form.reset(); return true; } } catch {} }
+    const j = await r.json(); if (j.success) { if (btn) btn.disabled = false; return ok(); } } catch {} }
+  if (btn) btn.disabled = false;
   const mail = `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
   out.innerHTML = `<b>Your enquiry is ready.</b> Send it from your email app, or copy it and send it any way you like. You can also <a href="https://wa.me/917702001596" target="_blank" rel="noopener">message us on WhatsApp</a>.<pre></pre><div class="acts"><a class="btn gold sm" href="${mail}">Open email app</a><button type="button" class="btn line sm cp">Copy enquiry</button></div>`;
   out.querySelector("pre").textContent = text;
@@ -56,7 +63,7 @@ window.VD = (() => {
  if (ef) ef.addEventListener("submit", async e => { e.preventDefault(); if (!validate(ef)) return; const d = Object.fromEntries(new FormData(ef)); const ids = Object.keys(cart);
   const parts = ids.length ? `\n\nSpare parts:\n${ids.map((k, i) => { const p = BYID[k]; return `${i + 1}. ${p.name}${p.variant ? ` (${p.variant})` : ""} [${p.code}] × ${cart[k]}`; }).join("\n")}` : "";
   const text = `Enquiry: ${d.topic}\nName: ${d.name}\nPhone: ${d.phone}\nCompany: ${d.company || "-"}\nEmail: ${d.email || "-"}\n\n${d.message}${parts}`;
-  if (await deliver(`Website enquiry: ${d.topic} (${d.name})`, text, $("#enqResult"), ef) && ids.length) cartApi.clear(); });
+  if (await deliver(`Website enquiry: ${d.topic} (${d.name})`, text, $("#enqResult"), ef, d) && ids.length) cartApi.clear(); });
 
  /* reveal on scroll */
  const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); ro.unobserve(e.target); } }), {rootMargin: "0px 0px -8% 0px"});

@@ -73,7 +73,8 @@
   </div>
   <div class="fcard">
    <h3>Send an enquiry</h3><p>We'll call you back with a solution and a quote.</p>
-   <form class="form" id="enqForm" novalidate>
+   <form name="enquiry" data-netlify="true" netlify-honeypot="bot-field" hidden><input name="subject"><input name="topic"><input name="name"><input name="phone"><input name="company"><input name="email"><textarea name="message"></textarea><input name="bot-field"></form>
+   <form class="form" id="enqForm" novalidate><p style="position:absolute;left:-9999px" aria-hidden="true"><input name="bot-field" tabindex="-1" autocomplete="off"></p>
     <div class="row2"><label>Name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label></div>
     <div class="row2"><label>Company<input name="company" autocomplete="organization"></label><label>Email<input name="email" type="email" autocomplete="email"></label></div>
     <fieldset class="topics"><legend>I'm interested in</legend><div class="tps" id="topics"></div></fieldset>
