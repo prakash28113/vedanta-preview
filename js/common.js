@@ -45,10 +45,8 @@ window.VD = (() => {
  async function deliver(subject, text, out, form, d) {
   const ok = () => { out.innerHTML = "<b>Thank you. Your enquiry has reached our team.</b> We'll call you back shortly."; form.reset(); return true; };
   const btn = form.querySelector("button[type=submit]"); if (btn) btn.disabled = true; out.textContent = "Sending…";
-  try { if (location.protocol.startsWith("http")) {
-    const body = new URLSearchParams({"form-name": "enquiry", subject, topic: d.topic || "", name: d.name || "", phone: d.phone || "", company: d.company || "", email: d.email || "", message: text, "bot-field": d["bot-field"] || ""});
-    const r = await fetch("/", {method: "POST", headers: {"Content-Type": "application/x-www-form-urlencoded"}, body: body.toString()});
-    if (r.ok) { if (btn) btn.disabled = false; return ok(); } } } catch {}
+  try { const r = await fetch("https://formsubmit.co/ajax/" + SITE.email, {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({_subject: subject, _template: "box", _captcha: "false", _honey: d["bot-field"] || "", Topic: d.topic, Name: d.name, Phone: d.phone, Company: d.company || "-", Email: d.email || "-", Enquiry: text})});
+   const j = await r.json(); if (r.ok && String(j.success) === "true") { if (btn) btn.disabled = false; return ok(); } } catch {}
   if (SITE.web3formsKey) {
    try { const r = await fetch("https://api.web3forms.com/submit", {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({access_key: SITE.web3formsKey, subject, from_name: "Website enquiry", message: text})});
     const j = await r.json(); if (j.success) { if (btn) btn.disabled = false; return ok(); } } catch {} }
