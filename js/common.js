@@ -45,11 +45,11 @@ window.VD = (() => {
  async function deliver(subject, text, out, form, d) {
   const ok = () => { out.innerHTML = "<b>Thank you. Your enquiry has reached our team.</b> We'll call you back shortly."; form.reset(); return true; };
   const btn = form.querySelector("button[type=submit]"); if (btn) btn.disabled = true; out.textContent = "Sending…";
+  if (SITE.web3formsKey) {
+   try { const r = await fetch("https://api.web3forms.com/submit", {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({access_key: SITE.web3formsKey, subject, from_name: "Vedanta website", name: d.name, phone: d.phone, email: d.email || undefined, replyto: d.email || undefined, botcheck: d["bot-field"] || "", message: text})});
+    const j = await r.json(); if (j.success) { if (btn) btn.disabled = false; return ok(); } } catch {} }
   try { const r = await fetch("https://formsubmit.co/ajax/" + SITE.email, {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({_subject: subject, _template: "box", _captcha: "false", _honey: d["bot-field"] || "", Topic: d.topic, Name: d.name, Phone: d.phone, Company: d.company || "-", Email: d.email || "-", Enquiry: text})});
    const j = await r.json(); if (r.ok && String(j.success) === "true") { if (btn) btn.disabled = false; return ok(); } } catch {}
-  if (SITE.web3formsKey) {
-   try { const r = await fetch("https://api.web3forms.com/submit", {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({access_key: SITE.web3formsKey, subject, from_name: "Website enquiry", message: text})});
-    const j = await r.json(); if (j.success) { if (btn) btn.disabled = false; return ok(); } } catch {} }
   if (btn) btn.disabled = false;
   const mail = `mailto:${SITE.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
   out.innerHTML = `<b>Your enquiry is ready.</b> Send it from your email app, or copy it and send it any way you like. You can also <a href="https://wa.me/917702001596" target="_blank" rel="noopener">message us on WhatsApp</a>.<pre></pre><div class="acts"><a class="btn gold sm" href="${mail}">Open email app</a><button type="button" class="btn line sm cp">Copy enquiry</button></div>`;
