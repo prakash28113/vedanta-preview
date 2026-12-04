@@ -41,12 +41,13 @@ window.VD = (() => {
  const tp = $("#topics");
  if (tp) tp.innerHTML = TOPICS.map((t, i) => `<label class="tp"><input type="radio" name="topic" value="${esc(t)}"${i === (document.body.dataset.page === "parts" ? 0 : 1) ? " checked" : ""}><span>${esc(t)}</span></label>`).join("");
  $$("[data-topic]").forEach(a => a.addEventListener("click", () => { const r = $(`#topics input[value="${a.dataset.topic}"]`); if (r) r.checked = true; }));
- function validate(f) { let ok = true; f.querySelectorAll("[required]").forEach(i => { const bad = !i.value.trim() || (i.type === "tel" && i.value.replace(/\D/g, "").length < 10); i.classList.toggle("invalid", bad); if (bad && ok) { i.focus(); ok = false; } }); return ok; }
+ function validate(f) { let ok = true; f.querySelectorAll("[required], input[type=email]").forEach(i => { const v = i.value.trim(); const bad = (i.required && !v) || (i.type === "tel" && v.replace(/\D/g, "").length < 10) || (i.type === "email" && v && !EM(v)); i.classList.toggle("invalid", bad); if (bad && ok) { i.focus(); ok = false; } }); return ok; }
+ const EM = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test((v || "").trim());
  async function deliver(subject, text, out, form, d) {
   const ok = () => { out.innerHTML = "<b>Thank you. Your enquiry has reached our team.</b> We'll call you back shortly."; form.reset(); return true; };
   const btn = form.querySelector("button[type=submit]"); if (btn) btn.disabled = true; out.textContent = "Sending…";
   if (SITE.web3formsKey) {
-   try { const r = await fetch("https://api.web3forms.com/submit", {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({access_key: SITE.web3formsKey, subject, from_name: "Vedanta website", name: d.name, phone: d.phone, email: d.email || undefined, replyto: d.email || undefined, botcheck: d["bot-field"] || "", message: text})});
+   try { const r = await fetch("https://api.web3forms.com/submit", {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({access_key: SITE.web3formsKey, subject, from_name: "Vedanta website", name: d.name, phone: d.phone, email: EM(d.email) ? d.email : undefined, replyto: EM(d.email) ? d.email : undefined, botcheck: d["bot-field"] || "", message: text})});
     const j = await r.json(); if (j.success) { if (btn) btn.disabled = false; return ok(); } } catch {} }
   try { const r = await fetch("https://formsubmit.co/ajax/" + SITE.email, {method: "POST", headers: {"Content-Type": "application/json", Accept: "application/json"}, body: JSON.stringify({_subject: subject, _template: "box", _captcha: "false", _honey: d["bot-field"] || "", Topic: d.topic, Name: d.name, Phone: d.phone, Company: d.company || "-", Email: d.email || "-", Enquiry: text})});
    const j = await r.json(); if (r.ok && String(j.success) === "true") { if (btn) btn.disabled = false; return ok(); } } catch {}
