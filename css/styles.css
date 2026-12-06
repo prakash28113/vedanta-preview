@@ -332,3 +332,15 @@ input:focus,textarea:focus,select:focus{border-color:var(--g1);outline:none;box-
 .wa-float:hover{transform:translateY(-2px)}.wa-float .wai{fill:#fff;width:24px;height:24px}
 @media(max-width:560px){.wa-float span{display:none}.wa-float{padding:13px;right:14px;bottom:14px}body[data-page=parts] .wa-float{bottom:84px}}
 body[data-page=parts] .wa-float{bottom:90px}
+/* FAQ */
+.faq-list{max-width:860px;margin:0 auto;display:grid;gap:12px}
+.fq{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 22px;transition:box-shadow .2s}
+.fq[open]{box-shadow:0 10px 30px -18px rgba(36,34,31,.35)}
+.fq summary{cursor:pointer;list-style:none;padding:18px 34px 18px 0;font-weight:600;font-size:1.05rem;color:var(--ink);position:relative}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-weight:700;line-height:1}
+.fq[open] summary::after{content:"−"}
+.fq p{margin:0 0 20px;color:var(--mute);line-height:1.65}
+/* crawlable fallbacks, replaced by scripts on load */
+#stage>article,#svc>article,#catalog>section,#catalog>p{padding:16px 20px}
+#catalog>section ul{columns:2;color:var(--mute)}

@@ -30,43 +30,10 @@ tools/              image generator + parts list
 ```
 
 ## Deploy
+Hosted on GitHub Pages (branch `gh-pages`, custom domain in `CNAME`, HTTPS enforced). Push the site files to `main` and `gh-pages`.
 
-Upload everything except `tools/` and this README to the site's public folder (`public_html` on cPanel).
-On Netlify you can drag and drop the folder at app.netlify.com/drop.
+## SEO and GEO
+Run `node tools/seo_build.js` after editing content (`js/data.js`, `js/home.js`). It rewrites the head tags and JSON-LD in both pages, the FAQ section, crawlable fallbacks for the lifts, services and parts sections, and `robots.txt`, `sitemap.xml`, `llms.txt` and `site.webmanifest`. Edit FAQ answers in the script.
 
-## Make the forms deliver to the inbox (free, 2 minutes)
-
-1. Go to https://web3forms.com and create an access key for **vedantaengineering.01@gmail.com**.
-2. Open `js/config.js` and paste the key into `web3formsKey: ""`.
-3. Upload `js/config.js` again.
-
-Without a key, both forms still work: they open the visitor's email app with the enquiry already written,
-and they offer a Copy button.
-
-## Spare part photos
-
-The supplier brochure's photos carry the Marck Industries watermark and belong to Marck, so the site does not use them.
-`tools/generate_images.py` makes a clean white-background photo for every part with free Hugging Face models
-(Qwen-Image, falling back to FLUX.1-schnell). Every part has a written description of what the real part looks like.
-
-```
-pip install gradio_client pillow
-python tools/generate_images.py --dry            # preview the prompts
-python tools/generate_images.py                  # make all missing images
-python tools/generate_images.py --redo <part-id> # remake one that looks wrong
-```
-
-Free GPU time is limited per day. If the quota runs out, the script stops and keeps what it made; run it again later.
-A free Hugging Face read token, set in your own terminal as `HF_TOKEN`, raises the limit. Never paste a token into a chat or commit it.
-Part IDs are listed in `tools/parts.json`.
-
-**Check every generated image against the real part before going live.** AI images of niche lift parts can be wrong in detail,
-and the client's customers will notice. Remake any that look wrong, or replace them with the client's own photos.
-To use your own photos, save them as `img/parts/<part-id>.webp` and run the script with `--dry`, which also refreshes `js/images.js`.
-Until a part has a photo, the site shows a line drawing for it.
-
-## Content to confirm with the client
-
-- Logo: the header uses a vector redraw of the VD logo. Swap in the original vector file if they have one.
-- Which lift and crane types to feature, and any client logos or certifications they can show.
-- Whether to show "Fermator-compatible" style brand names. Brand names identify fit only, and the page carries a trademark note.
+## Enquiry form
+Enquiries go to vedantaengineering.01@gmail.com through Web3Forms (key in `js/config.js`), with FormSubmit as a backup.
