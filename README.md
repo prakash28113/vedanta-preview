@@ -7,6 +7,7 @@ cPanel/Hostinger, Netlify, Vercel, GitHub Pages or Cloudflare Pages.
 
 - `index.html`: home page (slider, about, lifts and cranes, services, spare parts teaser, manufacturing, projects, enquiry)
 - `parts.html`: the full spare parts catalogue with search, family filters and an enquiry list
+- `fermator-door-parts.html`, `lift-guide-shoes.html` and 14 more: one landing page per spare part family (8+ parts), written by `tools/seo_build.js` from `parts.html`. Don't edit them by hand; edit `js/data.js` or the `FAM` list in the script and rebuild.
 
 Stock photos load straight from Unsplash's servers (free licence; see CREDITS.md), so the site needs internet to show them.
 To swap a photo, change its `photo-...` id.
