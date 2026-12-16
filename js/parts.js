@@ -4,9 +4,9 @@ const IMGS = new Set(window.PART_IMAGES || []);
 const QUICK = {rollers: "roller", locks: "lock", shoes: "shoe", switches: "switch", cables: "cable", osg: "osg"};
 
 /* ---------- family chips & search ---------- */
-let group = "all";
-$("#chips").innerHTML = `<button class="chip2" data-g="all" aria-pressed="true">All parts<em>${ALL.length}</em></button>` +
- GROUPS.map(g => `<button class="chip2" data-g="${g.id}" aria-pressed="false">${esc(g.short)}<em>${g.parts.length}</em></button>`).join("");
+let group = document.body.dataset.family || "all";
+$("#chips").innerHTML = `<button class="chip2" data-g="all" aria-pressed="${group === "all"}">All parts<em>${ALL.length}</em></button>` +
+ GROUPS.map(g => `<button class="chip2" data-g="${g.id}" aria-pressed="${g.id === group}">${esc(g.short)}<em>${g.parts.length}</em></button>`).join("");
 function setGroup(g) { group = g; $$(".chip2").forEach(c => c.setAttribute("aria-pressed", c.dataset.g === g)); }
 $("#chips").addEventListener("click", e => { const c = e.target.closest(".chip2"); if (!c) return; setGroup(c.dataset.g); render(); c.scrollIntoView({block: "nearest", inline: "center", behavior: RM ? "auto" : "smooth"}); jump(); });
 const jump = () => { const t = $("#catalog").getBoundingClientRect().top + scrollY - 200; if (scrollY > t) scrollTo({top: t, behavior: RM ? "auto" : "smooth"}); };

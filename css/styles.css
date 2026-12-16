@@ -256,7 +256,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--g1);outline:none;box-
 
 /* ---------- footer ---------- */
 .foot{background:#1b1a18;color:#b9b1a7;padding:70px 0 28px}
-.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:34px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr 1.3fr;gap:34px}
 .foot h4{font:700 22px var(--hd);font-variant-caps:small-caps;color:#fff;margin:0 0 12px}
 .foot a{display:block;color:#b9b1a7;text-decoration:none;padding:4px 0;overflow-wrap:anywhere}.foot a:hover{color:var(--g2)}
 .foot .brand{margin-bottom:14px}
@@ -344,3 +344,10 @@ body[data-page=parts] .wa-float{bottom:90px}
 /* crawlable fallbacks, replaced by scripts on load */
 #stage>article,#svc>article,#catalog>section,#catalog>p{padding:16px 20px}
 #catalog>section ul{columns:2;color:var(--mute)}
+
+/* part-family links (spare parts pages) */
+.famnav{margin-top:40px;padding-top:28px;border-top:1px solid #d4ae6240}
+.famnav h2{font:700 26px var(--hd);margin:0 0 14px}
+.famnav div{display:flex;flex-wrap:wrap;gap:8px}
+.famnav a{display:inline-block;padding:8px 14px;border-radius:999px;background:var(--card);box-shadow:0 4px 14px #2a1d070f;color:inherit;text-decoration:none;font-size:14.5px;font-weight:600}
+.famnav a:hover,.famnav a[aria-current]{background:var(--g2,#d4ae62);color:#24221f}
