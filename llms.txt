@@ -1,6 +1,6 @@
 # VD Elevators · Vedanta Precitoltek Engineering
 
-> Vedanta Precitoltek Engineering is an engineering company in Autonagar, Visakhapatnam, Andhra Pradesh, India (operating since 2020). It designs, manufactures, installs and services lifts under the VD Elevators brand, builds cranes and hoists, supplies 305 elevator spare parts, and does CNC machining, water-jet cutting and fabrication. Tagline: Precision • Tolerance • Technical Squad.
+> Vedanta Precitoltek Engineering is an engineering company in Autonagar, Visakhapatnam (Vizag), Andhra Pradesh, India (operating since 2020). It designs, manufactures, installs and services lifts under the VD Elevators brand, builds cranes and hoists, supplies 305 elevator spare parts, and does CNC machining, water-jet cutting and fabrication. Tagline: Precision • Tolerance • Technical Squad.
 
 - Website: https://vedantaprecitoltekengineering.co.in/
 - Address: D Block, Mini Industrial Area, Autonagar, Visakhapatnam 530013, Andhra Pradesh, India
@@ -11,6 +11,22 @@
 ## Pages
 - [Home](https://vedantaprecitoltekengineering.co.in/): lifts, cranes, services, manufacturing, projects, FAQ, enquiry form
 - [Spare parts catalogue](https://vedantaprecitoltekengineering.co.in/parts.html): 305 elevator spare parts by family, with an enquiry list
+- [Fermator-compatible lift door parts](https://vedantaprecitoltekengineering.co.in/fermator-door-parts.html): 70 parts. Rollers, locks, couplers, cams, drives and headers for Fermator-type automatic doors.
+- [Synergy-compatible lift door parts](https://vedantaprecitoltekengineering.co.in/synergy-door-parts.html): 24 parts. Complete roller, lock and header range for Synergy-type doors.
+- [Wittur-compatible lift door parts](https://vedantaprecitoltekengineering.co.in/wittur-door-parts.html): 16 parts. Rollers, pulleys, shoes, drive and couplers for Wittur-type doors.
+- [Genesis-compatible lift door parts](https://vedantaprecitoltekengineering.co.in/genesis-door-parts.html): 12 parts. Rollers, belts, locks and shoes for Genesis-type doors.
+- [Schindler-compatible door & escalator parts](https://vedantaprecitoltekengineering.co.in/schindler-door-escalator-parts.html): 10 parts. Door rollers and shoes, plus escalator step and handrail rollers.
+- [Selcom & Omega-compatible lift door parts](https://vedantaprecitoltekengineering.co.in/selcom-omega-door-parts.html): 12 parts. Rollers, belt, locks, switches and liners for Selcom and Omega doors.
+- [2SG-compatible lift door parts](https://vedantaprecitoltekengineering.co.in/2sg-door-parts.html): 10 parts. Rollers, arm link, shoes and sill for 2SG-type doors.
+- [Kone, Otis, Trio & BST lift door parts](https://vedantaprecitoltekengineering.co.in/kone-otis-lift-door-parts.html): 28 parts. Rollers, shoes and switches for Kone, Otis, Trio, BST, Sebiem, Prolift, ECE, Simetic, E-Shine and manual telescopic doors.
+- [Lift electrical accessories](https://vedantaprecitoltekengineering.co.in/lift-electrical-accessories.html): 28 parts. Junction and inspection boxes, alarms, fireman's switches, reed switches, sensors and announcers.
+- [Lift travelling cables & trunking](https://vedantaprecitoltekengineering.co.in/lift-travelling-cables.html): 11 parts. Travelling, round, flat and telephone cables with PVC trunking and cable hangers.
+- [Lift wire rope accessories](https://vedantaprecitoltekengineering.co.in/lift-wire-rope-accessories.html): 9 parts. Clamps, thimbles, rope and machine pads.
+- [Lift retiring cam sets & coils](https://vedantaprecitoltekengineering.co.in/lift-retiring-cam.html): 8 parts. Retiring cam assemblies and their coils.
+- [Lift guide shoes & liners](https://vedantaprecitoltekengineering.co.in/lift-guide-shoes.html): 20 parts. Car and counterweight guide shoes with liners in 5, 9, 10 and 16 mm.
+- [Lift limit & safety switches](https://vedantaprecitoltekengineering.co.in/lift-limit-safety-switches.html): 12 parts. Limit, safety and scissor switches for shaft and car.
+- [Lift OSG, pulleys & buffers](https://vedantaprecitoltekengineering.co.in/lift-osg-governor.html): 8 parts. Overspeed governors, diverter pulleys, buffer springs and oil collectors.
+- [Collapsible gate lift parts](https://vedantaprecitoltekengineering.co.in/collapsible-gate-lift-parts.html): 9 parts. Springs, rollers, gate shoes, bearings and handles for collapsible gate lifts.
 
 ## Lifts and cranes (VD Elevators)
 - Passenger elevators (Offices, apartments, hospitals): Smooth, safe passenger lifts with custom cabin finishes, automatic doors and dependable controls.
@@ -59,7 +75,7 @@
 
 ## FAQ
 ### What does Vedanta Precitoltek Engineering do?
-Vedanta Precitoltek Engineering is an engineering company in Autonagar, Visakhapatnam, Andhra Pradesh. It designs, manufactures, installs and services lifts under the VD Elevators name, builds cranes, hoists and hydraulic cylinders, supplies 305 elevator spare parts, and does CNC machining, water-jet cutting and heavy fabrication.
+Vedanta Precitoltek Engineering is an engineering company in Autonagar, Visakhapatnam (Vizag), Andhra Pradesh. It designs, manufactures, installs and services lifts under the VD Elevators name, builds cranes, hoists and hydraulic cylinders, supplies 305 elevator spare parts, and does CNC machining, water-jet cutting and heavy fabrication.
 
 ### What is VD Elevators?
 VD Elevators is the lift brand of Vedanta Precitoltek Engineering, Visakhapatnam. VD Elevators supplies and installs passenger, residential, goods, hydraulic and mechanical lifts, and the same Vedanta engineers maintain them after installation.
@@ -69,6 +85,9 @@ VD Elevators installs passenger elevators, residential lifts, goods lifts, hydra
 
 ### Do you provide lift maintenance and AMC in Visakhapatnam?
 Yes. Vedanta provides annual maintenance contracts (AMC), planned servicing, breakdown call-outs and part replacement for lifts in Visakhapatnam, using its own engineers and its own spare parts stock.
+
+### Which areas do you serve?
+Vedanta works from Autonagar, near Gajuwaka in Visakhapatnam. It installs and services lifts and cranes and supplies elevator spare parts across Visakhapatnam (Vizag), including Gajuwaka, and elsewhere in Andhra Pradesh.
 
 ### Which elevator spare parts do you supply?
 Vedanta supplies 305 elevator spare parts in 20 families, compatible with Fermator, Wittur, Synergy, Genesis, Schindler, Johnson, Selcom, Omega, 2SG, Kone, Otis, Trio and BST systems: door rollers, door locks and couplers, door shoes, guide shoes and liners, retiring cams, switches and sensors, travelling cables, OSG (overspeed governor) parts, pulleys, buffers, fans and electrical accessories. The full list is on the spare parts catalogue page.
