@@ -48,6 +48,7 @@ const FAQ = [
  ["What is VD Elevators?", "VD Elevators is the lift brand of Vedanta Precitoltek Engineering, Visakhapatnam. VD Elevators supplies and installs passenger, residential, goods, hydraulic and mechanical lifts, and the same Vedanta engineers maintain them after installation."],
  ["Which types of lifts does VD Elevators install?", `VD Elevators installs ${LIFTS.filter(l => !/crane|hoist/i.test(l.t)).map(l => l.t.toLowerCase()).join(", ")}. Each lift is designed for its load, shaft and site. Hydraulic lifts use cylinders and power packs that Vedanta manufactures in-house.`],
  ["Do you provide lift maintenance and AMC in Visakhapatnam?", "Yes. Vedanta provides annual maintenance contracts (AMC), planned servicing, breakdown call-outs and part replacement for lifts in Visakhapatnam, using its own engineers and its own spare parts stock."],
+ ["Which areas do you serve?", "Vedanta works from Autonagar, near Gajuwaka in Visakhapatnam. It installs and services lifts and cranes and supplies elevator spare parts across Visakhapatnam (Vizag), including Gajuwaka, and elsewhere in Andhra Pradesh."],
  ["Which elevator spare parts do you supply?", `Vedanta supplies ${NPARTS} elevator spare parts in ${CATALOG.length} families, compatible with ${BRANDS} systems: door rollers, door locks and couplers, door shoes, guide shoes and liners, retiring cams, switches and sensors, travelling cables, OSG (overspeed governor) parts, pulleys, buffers, fans and electrical accessories. The full list is on the spare parts catalogue page.`],
  ["Do you manufacture cranes and hoists?", "Yes. Vedanta fabricates gantry cranes, overhead cranes, pillar and wall-mounted jib cranes, chain hoists, motorised goods hoists and winch assemblies in its Autonagar works, and erects them on site."],
  ["What manufacturing and machining work do you do?", "CNC machining, water-jet cutting, high-precision engraving, structural and heavy fabrication, piping, pressure vessels and marine work. Vedanta also makes hydraulic cylinders, power packs, cut gears, machinery spare parts and special bolts and nuts."],
@@ -64,7 +65,7 @@ const org = {
  url: SITE + "/", logo: SITE + "/img/logo-full.jpg", image: [SITE + "/img/og-image.jpg", SITE + "/img/work/goods-lift.jpg", SITE + "/img/work/gantry-crane.jpg"],
  email: "vedantaengineering.01@gmail.com", foundingDate: "2020", address: ADDRESS,
  hasMap: "https://www.google.com/maps/search/?api=1&query=D+Block+Mini+Industrial+Area+Autonagar+Visakhapatnam+530013",
- areaServed: [{"@type": "City", name: "Visakhapatnam", alternateName: "Vizag"}, {"@type": "State", name: "Andhra Pradesh"}],
+ areaServed: [{"@type": "Place", name: "Gajuwaka, Visakhapatnam"}, {"@type": "City", name: "Visakhapatnam", alternateName: "Vizag"}, {"@type": "State", name: "Andhra Pradesh"}],
  employee: {"@type": "Person", name: "Sri Sarvasuddhi Likith Sai", jobTitle: "Managing Director"},
  contactPoint: [{"@type": "ContactPoint", contactType: "sales", email: "vedantaengineering.01@gmail.com", url: "https://wa.me/917702001596", availableLanguage: ["English", "Telugu", "Hindi"], areaServed: "IN"}],
  knowsAbout: ["Elevators", "Lift installation", "Lift AMC", "Hydraulic lifts", "Goods lifts", "Elevator spare parts", "Gantry cranes", "Jib cranes", "Hoists", "Hydraulic cylinders", "CNC machining", "Water-jet cutting", "Fabrication"],
@@ -77,7 +78,7 @@ const website = {"@type": "WebSite", "@id": SITE + "/#website", url: SITE + "/",
 function head(page) {
  if (typeof page === "object") return headTags(page.p, page.graph);
  const p = page === "index"
-  ? {url: SITE + "/", title: "Lifts, Lift AMC & Spare Parts in Visakhapatnam | VD Elevators", desc: `VD Elevators by Vedanta Precitoltek Engineering, Autonagar, Vizag: passenger, goods and hydraulic lifts, lift AMC, cranes and ${NPARTS} elevator spare parts.`}
+  ? {url: SITE + "/", title: "Lifts, Lift AMC & Spare Parts in Visakhapatnam | VD Elevators", desc: `VD Elevators by Vedanta Precitoltek, Autonagar (Gajuwaka), Vizag: passenger, goods and hydraulic lifts, lift AMC, cranes and ${NPARTS} elevator spare parts.`}
   : {url: SITE + "/parts.html", title: `Elevator Spare Parts in Visakhapatnam (${NPARTS} parts) | VD Elevators`, desc: `${NPARTS} lift spare parts for Fermator, Wittur, Synergy, Schindler, Kone, Otis and more: rollers, locks, shoes, switches, cables, OSG. Enquire from Vizag.`};
  const graph = page === "index"
   ? [{...org, hasOfferCatalog: {"@type": "OfferCatalog", name: "Elevator spare parts", url: SITE + "/parts.html", numberOfItems: NPARTS}}, website, {"@type": "WebPage", "@id": p.url + "#webpage", url: p.url, name: p.title, description: p.desc, isPartOf: {"@id": SITE + "/#website"}, about: {"@id": ORG_ID}, primaryImageOfPage: SITE + "/img/og-image.jpg", dateModified: TODAY, inLanguage: "en-IN"},
@@ -162,7 +163,7 @@ for (const g of FAMS) {
  f = between(pp, "<!--seo:start-->", "<!--seo:end-->", f);
  f = f.replace('<body data-page="parts">', `<body data-page="parts" data-family="${g.id}">`)
   .replace(/<p class="crumbs">[\s\S]*?<\/p>/, `<p class="crumbs"><a href="index.html">Home</a> / <a href="parts.html">Spare parts</a> / ${esc(label)}</p>`)
-  .replace(/<h1>[\s\S]*?<\/h1>\s*<p>[\s\S]*?<\/p>/, `<h1>${esc(label)}</h1>\n  <p>${esc(g.note)} Supplied by Vedanta Precitoltek Engineering (VD Elevators) from Autonagar, Visakhapatnam (Vizag). Add parts to your list and send one enquiry for stock and prices, or <a href="${wa(`Hi Vedanta, I need ${label}`)}" target="_blank" rel="noopener" style="color:var(--g2)">ask on WhatsApp</a>.</p>`)
+  .replace(/<h1>[\s\S]*?<\/h1>\s*<p>[\s\S]*?<\/p>/, `<h1>${esc(label)}</h1>\n  <p>${esc(g.note)} Supplied by Vedanta Precitoltek Engineering (VD Elevators) from Autonagar, near Gajuwaka, Visakhapatnam (Vizag), to customers across Andhra Pradesh. Add parts to your list and send one enquiry for stock and prices, or <a href="${wa(`Hi Vedanta, I need ${label}`)}" target="_blank" rel="noopener" style="color:var(--g2)">ask on WhatsApp</a>.</p>`)
   .replace(/<div class="pstats">[\s\S]*?<\/div><\/div>\s*\n/, m => `<div class="pstats"><div><b>${n}</b><span>parts here</span></div><div><b>${NPARTS}</b><span>parts in the catalogue</span></div><div><b>${CATALOG.length}</b><span>part families</span></div></div>\n`);
  f = fill(f, "catalog", `<section class="grp"><h2>${esc(g.name)}: ${n} parts</h2><p>${esc(g.note)}</p><div class="cards">${parts.map(card).join("")}</div></section>`);
  f = setFam(f, g.id);
