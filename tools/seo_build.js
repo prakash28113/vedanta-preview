@@ -94,7 +94,7 @@ function headTags(p, graph) {
 <title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-${p.url === SITE + "/" ? '<meta name="google-site-verification" content="vOXaD1HASU-fzFw_RLYTx6BnUgmBMTd3gwCH13ieBqc">\n' : ""}<link rel="canonical" href="${p.url}">
+${p.url === SITE + "/" ? '<meta name="google-site-verification" content="vOXaD1HASU-fzFw_RLYTx6BnUgmBMTd3gwCH13ieBqc">\n<meta name="msvalidate.01" content="5F26F7EC688E248ADA27597D1870A32F">\n' : ""}<link rel="canonical" href="${p.url}">
 <meta name="author" content="Vedanta Precitoltek Engineering">
 <meta name="theme-color" content="#24221f">
 <meta name="geo.region" content="IN-AP"><meta name="geo.placename" content="Visakhapatnam">
