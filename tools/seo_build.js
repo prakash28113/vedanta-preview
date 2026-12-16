@@ -40,7 +40,7 @@ const slug = s => s.toLowerCase().replace(/["″]/g, "in").replace(/×/g, "x").r
 const famParts = g => { const ab = g.id.replace(/[^a-z0-9]/g, "").slice(0, 3).toUpperCase();
  return g.parts.map((p, i) => { const [name, variant = ""] = Array.isArray(p) ? p : [p]; return {id: slug(`${g.id} ${name} ${variant}`), name, variant, code: `VPE-${ab}-${String(i + 1).padStart(3, "0")}`}; }); };
 const fit = (s, n = 155) => s.length <= n ? s : s.slice(0, s.lastIndexOf(",", n - 1)) + ".";
-const ADDRESS = {"@type": "PostalAddress", streetAddress: "D Block, Mini Industrial Area, Autonagar", addressLocality: "Visakhapatnam", postalCode: "530013", addressRegion: "Andhra Pradesh", addressCountry: "IN"};
+const ADDRESS = {"@type": "PostalAddress", streetAddress: "Near Ashok Reddy Servicing, Autonagar, Gajuwaka", addressLocality: "Visakhapatnam", postalCode: "530012", addressRegion: "Andhra Pradesh", addressCountry: "IN"};
 const BRANDS = "Fermator, Wittur, Synergy, Genesis, Schindler, Johnson, Selcom, Omega, 2SG, Kone, Otis, Trio and BST";
 
 const FAQ = [
@@ -53,7 +53,7 @@ const FAQ = [
  ["Do you manufacture cranes and hoists?", "Yes. Vedanta fabricates gantry cranes, overhead cranes, pillar and wall-mounted jib cranes, chain hoists, motorised goods hoists and winch assemblies in its Autonagar works, and erects them on site."],
  ["What manufacturing and machining work do you do?", "CNC machining, water-jet cutting, high-precision engraving, structural and heavy fabrication, piping, pressure vessels and marine work. Vedanta also makes hydraulic cylinders, power packs, cut gears, machinery spare parts and special bolts and nuts."],
  ["Do you repair industrial machinery?", `Yes. ${SVC.slice(2).map(s => s.p.replace(/\.$/, "")).join(". ")}.`],
- ["How do I get a quote or contact Vedanta?", "Send an enquiry through the form on this website, message the team on WhatsApp, or email vedantaengineering.01@gmail.com. Engineers reply the same working day. The works is at D Block, Mini Industrial Area, Autonagar, Visakhapatnam 530013."],
+ ["How do I get a quote or contact Vedanta?", "Send an enquiry through the form on this website, message the team on WhatsApp, or email vedantaengineering.01@gmail.com. Engineers reply the same working day. The works is at Near Ashok Reddy Servicing, Autonagar, Gajuwaka, Visakhapatnam 530012."],
  ["When was Vedanta Precitoltek Engineering founded and who leads it?", "Vedanta Precitoltek Engineering has operated since 2020 and is led by Managing Director Sri Sarvasuddhi Likith Sai. Its founders bring both electrical and mechanical engineering to lift technology."]
 ];
 
@@ -64,7 +64,7 @@ const org = {
  description: "Visakhapatnam engineering company: VD Elevators lifts (passenger, residential, goods, hydraulic), cranes and hoists, lift AMC, elevator spare parts, CNC machining, water-jet cutting and fabrication.",
  url: SITE + "/", logo: SITE + "/img/logo-full.jpg", image: [SITE + "/img/og-image.jpg", SITE + "/img/work/goods-lift.jpg", SITE + "/img/work/gantry-crane.jpg"],
  email: "vedantaengineering.01@gmail.com", foundingDate: "2020", address: ADDRESS,
- hasMap: "https://www.google.com/maps/search/?api=1&query=D+Block+Mini+Industrial+Area+Autonagar+Visakhapatnam+530013",
+ hasMap: "https://www.google.com/maps/search/?api=1&query=Vedanta+Precitoltek+Engineering+Ashok+Reddy+Servicing+Autonagar+Gajuwaka+Visakhapatnam+530012",
  areaServed: [{"@type": "Place", name: "Gajuwaka, Visakhapatnam"}, {"@type": "City", name: "Visakhapatnam", alternateName: "Vizag"}, {"@type": "State", name: "Andhra Pradesh"}],
  employee: {"@type": "Person", name: "Sri Sarvasuddhi Likith Sai", jobTitle: "Managing Director"},
  contactPoint: [{"@type": "ContactPoint", contactType: "sales", email: "vedantaengineering.01@gmail.com", url: "https://wa.me/917702001596", availableLanguage: ["English", "Telugu", "Hindi"], areaServed: "IN"}],
@@ -213,7 +213,7 @@ fs.writeFileSync("llms.txt", `# VD Elevators · Vedanta Precitoltek Engineering
 > Vedanta Precitoltek Engineering is an engineering company in Autonagar, Visakhapatnam (Vizag), Andhra Pradesh, India (operating since 2020). It designs, manufactures, installs and services lifts under the VD Elevators brand, builds cranes and hoists, supplies ${NPARTS} elevator spare parts, and does CNC machining, water-jet cutting and fabrication. Tagline: Precision • Tolerance • Technical Squad.
 
 - Website: ${SITE}/
-- Address: D Block, Mini Industrial Area, Autonagar, Visakhapatnam 530013, Andhra Pradesh, India
+- Address: Near Ashok Reddy Servicing, Autonagar, Gajuwaka, Visakhapatnam 530012, Andhra Pradesh, India
 - Email: vedantaengineering.01@gmail.com
 - WhatsApp: https://wa.me/917702001596 (sales), https://wa.me/917032831498 (engineering)
 - Managing Director: Sri Sarvasuddhi Likith Sai
